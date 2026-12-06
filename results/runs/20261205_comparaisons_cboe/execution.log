@@ -1,5 +1,0 @@
-Études Cboe interrompues. GARCH(1,1) Gaussian-QMLE calibration failed: Singular matrix E in LSQ subproblem; Singular matrix E in LSQ subproblem; Singular matrix E in LSQ subproblem
-real 2.18
-user 1.56
-sys 0.43
-time: sysctl kern.clockrate: Operation not permitted

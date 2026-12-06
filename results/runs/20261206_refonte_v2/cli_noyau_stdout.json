@@ -1,1 +1,0 @@
-{"etat": "VALIDE", "archive": "results/runs/20261206_refonte_v2/cli_noyau", "compteurs": {"attendus": 890, "nouveaux_valides": 806, "reutilisations": 84, "facteurs_analytiques": 117, "garch_valides_incluant_ancres": 113, "estimateurs_fits_sans_facteurs": 689, "echecs": 0, "bloques": 0}}
