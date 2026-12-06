@@ -1,0 +1,55 @@
+{
+  "selected": {
+    "ridge": 100,
+    "rf": 50,
+    "hgb": 3
+  },
+  "validation": {
+    "ridge": [
+      {
+        "parameter": 0.1,
+        "mean_qlike": 1.0451696449701948,
+        "validation_dates": 37
+      },
+      {
+        "parameter": 1,
+        "mean_qlike": 1.043614231899544,
+        "validation_dates": 37
+      },
+      {
+        "parameter": 10,
+        "mean_qlike": 1.030132610122127,
+        "validation_dates": 37
+      },
+      {
+        "parameter": 100,
+        "mean_qlike": 0.961192628924955,
+        "validation_dates": 37
+      }
+    ],
+    "rf": [
+      {
+        "parameter": 20,
+        "mean_qlike": 1.742716237593279,
+        "validation_dates": 37
+      },
+      {
+        "parameter": 50,
+        "mean_qlike": 1.2971317943189484,
+        "validation_dates": 37
+      }
+    ],
+    "hgb": [
+      {
+        "parameter": 3,
+        "mean_qlike": 1.2939596241399198,
+        "validation_dates": 37
+      },
+      {
+        "parameter": 7,
+        "mean_qlike": 1.9055364621986948,
+        "validation_dates": 37
+      }
+    ]
+  }
+}

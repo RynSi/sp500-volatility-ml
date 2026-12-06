@@ -1,0 +1,3 @@
+[20261206_profondeur_spx_vix_reconstruit] etendu / validation: 20 contrats
+[20261206_profondeur_spx_vix_reconstruit] etendu / evaluation: 60 contrats
+{"etat": "VALIDE", "archive": "results/runs/20261206_profondeur_spx_vix_reconstruit", "compteurs": {"attendus": 80, "nouveaux_valides": 80, "reutilisations": 0, "facteurs_analytiques": 20, "garch_valides_incluant_ancres": 20, "estimateurs_fits_sans_facteurs": 60, "echecs": 0, "bloques": 0}}

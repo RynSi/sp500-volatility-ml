@@ -1,0 +1,116 @@
+{
+  "mode": "PORTEFEUILLE_EXPLORATOIRE_SPY_BND_GLD",
+  "proofs": {
+    "config_sha256": "9092d9cd5115ff4fd9667ed583ab7cd7470d5c3ff7f5787865c55383b3c75c0e",
+    "forecasts_sha256": "1a397e42a112acfcf0e8a1d7fe3f406a05ab91a568863abcd2fac1b9fe383f8d",
+    "prices_sha256": {
+      "SPY": "f3965be9bfdf484a1d9f06926b69e831406e7683cc4d5be217673096029d4ca9",
+      "BND": "9dfa0080c03d26162ae863b30a4c8865d8851fe77db2f22278ba3426d20d88c9",
+      "GLD": "c8c409d26d51c5ec425e849903171331a7e3462a311737b2cb632940d9d3fb45"
+    },
+    "n_sessions": 1476
+  },
+  "comparison": {
+    "status": "GAIN_NON_ETABLI",
+    "decision": {
+      "n_origins": 61,
+      "n_changed": 16,
+      "max_difference": 0.0209366508037806,
+      "first_signal": "2022-01-03",
+      "first_open": "2022-01-05",
+      "last_open": "2026-11-16",
+      "portfolio_weights": {
+        "vix_calibrated": {
+          "SPY": {
+            "target_mean": 0.3085672036011415,
+            "at_lower_bound": 46,
+            "at_upper_bound": 0
+          },
+          "BND": {
+            "target_mean": 0.588639826630934,
+            "at_lower_bound": 0,
+            "at_upper_bound": 50
+          },
+          "GLD": {
+            "target_mean": 0.10279296976792474,
+            "at_lower_bound": 8,
+            "at_upper_bound": 5
+          }
+        },
+        "ridge_direct_h1_vix": {
+          "SPY": {
+            "target_mean": 0.30880614730030637,
+            "at_lower_bound": 46,
+            "at_upper_bound": 0
+          },
+          "BND": {
+            "target_mean": 0.5885855648602875,
+            "at_lower_bound": 0,
+            "at_upper_bound": 51
+          },
+          "GLD": {
+            "target_mean": 0.10260828783940643,
+            "at_lower_bound": 8,
+            "at_upper_bound": 4
+          }
+        }
+      }
+    },
+    "economic": {
+      "metrics": {
+        "vix_calibrated": {
+          "terminal_wealth": 1.2812948207181045,
+          "volatility": 0.07617980858572859,
+          "drawdown": -0.18315778389029547,
+          "turnover_total": 4.397067191191437,
+          "fees_per_initial_capital": 0.002357971106489,
+          "days_outside_target_bounds_before_trade": 598,
+          "ce_ann": 0.045398682611209
+        },
+        "ridge_direct_h1_vix": {
+          "terminal_wealth": 1.2776316659853706,
+          "volatility": 0.076122951373275,
+          "drawdown": -0.18310251754474371,
+          "turnover_total": 4.440438894828507,
+          "fees_per_initial_capital": 0.0023777445756596642,
+          "days_outside_target_bounds_before_trade": 601,
+          "ce_ann": 0.04481581506992617
+        },
+        "fixed_60_30_10": {
+          "terminal_wealth": 1.4837178608420778,
+          "volatility": 0.1144131115967158,
+          "drawdown": -0.21201063433881673,
+          "turnover_total": 3.0065583038332804,
+          "fees_per_initial_capital": 0.0018089681736775227,
+          "days_outside_target_bounds_before_trade": 0,
+          "ce_ann": 0.06841528349967953
+        }
+      },
+      "primary": {
+        "ce_gain_bps": -5.828675412828319,
+        "interval_descriptive_bps": [
+          -18.83734176414802,
+          2.9685373035674223
+        ],
+        "annual_bps": {
+          "2022": 0.6792707416700128,
+          "2023": -4.227108148604497,
+          "2024": 9.964617993764996,
+          "2025": -3.354574675739075,
+          "2026": -36.044158876574194
+        },
+        "without_year_bps": {
+          "2022": -7.5022388754568405,
+          "2023": -6.241069806644448,
+          "2024": -9.936649766151099,
+          "2025": -6.465410773847519,
+          "2026": 0.7843921169661816
+        }
+      },
+      "cost_checks_bps": {
+        "0": -5.783897338960051,
+        "10": -5.873299922019015
+      }
+    }
+  }
+}

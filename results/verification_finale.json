@@ -1,0 +1,2366 @@
+{
+  "date": "2026-12-05",
+  "statut": "REMISE_HISTORIQUE_CONSOLIDEE_ET_CONTROLEE",
+  "archive_historique": "remise/finale-2026-12-05",
+  "preuves": {
+    "causalite": {
+      "etude": "longueur du train",
+      "validation": 12,
+      "evaluation_principale": 35,
+      "evaluation_quotidienne": 711,
+      "garde": "Fin de cible strictement avant la coupure du 2 janvier 2024",
+      "controle": "Clés historiques indépendantes et tests sur les fins à la coupure ou après"
+    },
+    "controle_scientifique": {
+      "origine_y20": "2022-01-03",
+      "maturite_y20": "2022-02-01",
+      "qlike_ridge_hybride_vix": 0.21619881731328125,
+      "controle": "Calcul direct de la cible et de la QLIKE moyenne avec les prévisions attestées"
+    },
+    "consultation": {
+      "cli_copie_propre_sans_captures": true,
+      "cellules_jupyter_executees": 25,
+      "figures_integrees": 15,
+      "figures_regenerees_identiques": 15,
+      "notebook_sha256": "0a308054295092a0e84fee2e4dc8053c176017a4b76ee06a745202224db1d1da"
+    },
+    "technique": {
+      "commande": "python -B -m pytest -o pythonpath=src -q",
+      "python": "3.11.16",
+      "blas": "OpenBLAS",
+      "xgboost_optionnel_teste": "2.1.1",
+      "passes": 104,
+      "echecs": 0,
+      "ignores": 0,
+      "contexte": "Copie propre, sans captures de marché dans l’arbre de tests"
+    },
+    "economie": {
+      "commande_budget": "python run.py --budget-spx FICHIER",
+      "commande_spy_cash": "python run.py --portefeuille MANIFESTE",
+      "commande_multi_actifs": "python run.py --multi-actifs MANIFESTE",
+      "concorde_sortie_notebook_archive": [
+        "budget SPX",
+        "SPY–cash",
+        "SPY–BND–GLD"
+      ],
+      "flux_spy_cash_sha256": "319bdc9847a4c05d617d0231760b96775349749ffd110ff70f3efa7a363e5e56",
+      "decisions_par_backtest": 61,
+      "intervalles_nets_par_backtest": 1220,
+      "nouveaux_fits": 0
+    },
+    "presentation": {
+      "nombre_slides": 10,
+      "pdf_inspecte": true,
+      "pdf_sha256": "0ae5f361740e24a303b1a22c288d039f2b7151bc042527f73960a850ee3eb9f9",
+      "equations_nouvelles_composees_et_inspectees": true
+    },
+    "non_regression": {
+      "resultats_historiques_et_configurations_inchanges": true,
+      "recalcul_ml_sur_marche": {
+        "contexte": "Clone GitHub du commit 21f455d2331531ab3f7e75e66a537fb1c2514d24. Le correctif de documentation conserve le même code, les mêmes entrées et les mêmes cellules de calcul. La sortie du registre a été actualisée.",
+        "entrees": "Trois captures historiques locales et manifestes économiques d’origine contrôlés par les deux parcours.",
+        "parcours": [
+          "python run.py --tout DOSSIER",
+          "projet.ipynb avec DOSSIER_REPRODUCTION dans un noyau neuf"
+        ],
+        "statut": "REPRODUCTION_VERIFIEE",
+        "origines_principales": 61,
+        "origines_quotidiennes": 1212,
+        "previsions_identiques_sha256": "1a397e42a112acfcf0e8a1d7fe3f406a05ab91a568863abcd2fac1b9fe383f8d",
+        "sorties_cli_et_notebook_identiques_hors_chronometrages": true,
+        "cellules_jupyter_executees": 25,
+        "figures_rendues_localement": 16
+      }
+    }
+  },
+  "limites": {
+    "nouveaux_fits": "Dans la remise 8672318, les nouveaux fits étaient absents. Les six comparaisons ont depuis été exécutées sur Cboe. Voir audit_cboe.",
+    "entrees_marche": "Les captures SPX, VIX et ETF restent locales. Les deux réponses SOFR utilisées sont suivies dans Git.",
+    "remise": "Le groupe transfère le commit vérifié vers son fork et transmet manuellement le lien."
+  },
+  "portee_preuves_historiques": "Les preuves de la première remise ci-dessus sont celles de 86723181f1058651dc6c7805aede4e4f0a9b69b1. Les empreintes actualisées figurent dans audit_cboe.",
+  "audit_cboe": {
+    "statut": "SIX_COMPARAISONS_EXECUTEES_AUCUNE_PROMOTION",
+    "cli": "python run.py --etudes-cboe DOSSIER",
+    "capture": {
+      "sha256": {
+        "SPX_History.csv": "3d3d75c9b34838c37e9be1cf71ae8c3eeb1af2dd3c3e11f8d1e5c266d53c901d",
+        "VIX_History.csv": "768a06929407201bd6e943863f641ff3572bce7ef07453bd6728ef6bc95cb0c6"
+      },
+      "start": "2011-10-06",
+      "end": "2026-11-30",
+      "sessions": 3809,
+      "vix_hors_xnys": 34,
+      "manifest_sha256": "12042084ea94f914ea32f555df65eba5cc0ed08fb6f927737e5b359dabfcc50b"
+    },
+    "sortie_locale_sha256": "73d802c0be5bd59d1851d8e8c220ba6017ddd41e0f3aa087c6e51b9325739008",
+    "parite_json_cli_notebook": true,
+    "consultation_sans_capture": true,
+    "cellules": 26,
+    "figures_integrees": 16,
+    "notebook_sha256": "1fa017f22c5047d93a94e5b67aac2b075a58d2f45cd85f6f9e34b258b1c43f7a",
+    "slides": 10,
+    "pdf_sha256": "6d6e37591a0709a1a9501ace8c4a725884fd9f5a13464b539e4cdba922b94c06",
+    "tableaux_sha256": "ea40a2172280d9408aaf4245cb4168eea874cc694c6a712bad280c00de3df488",
+    "ajustements_comparaisons": 97,
+    "estimations_references": 50,
+    "facteurs_analytiques_references": 10,
+    "garch_departs_admis": 27,
+    "environnement": "Conda propre au projet universitaire. OpenBLAS à un thread.",
+    "tests": {
+      "passes": 106,
+      "echecs": 0,
+      "ignores": 0
+    },
+    "liens_locaux": 287,
+    "slides_inspectees": 10,
+    "figure_cboe_inspectee": true,
+    "equations_garch_rendues_hors_ligne": true,
+    "cible_scalaire": {
+      "origine": "2022-01-03",
+      "maturite": "2022-02-01",
+      "conforme": true
+    },
+    "pdf_regenere_identique": true
+  },
+  "audit_profondeur": {
+    "date": "2026-12-06",
+    "parite": {
+      "noyau": {
+        "clefs_et_agregats": true,
+        "sorties_prevision_sha256": "7a6a3baadf06b9e00c9be1b5ff6edcfcee0d4c67afa719d41eacec50aaa51464",
+        "compteurs_reproduction": {
+          "attendus": 890,
+          "nouveaux_valides": 806,
+          "reutilisations": 84,
+          "facteurs_analytiques": 117,
+          "garch_valides_incluant_ancres": 113,
+          "estimateurs_fits_sans_facteurs": 689,
+          "echecs": 0,
+          "bloques": 0
+        },
+        "sources_finales_identiques": true
+      },
+      "post_lancement": {
+        "clefs_et_agregats": true,
+        "sorties_prevision_sha256": "b84ceb7f55b51b203d44504280fd73be69b14380d5b3dc514835e531bb8591d7",
+        "compteurs_reproduction": {
+          "attendus": 64,
+          "nouveaux_valides": 64,
+          "reutilisations": 0,
+          "facteurs_analytiques": 16,
+          "garch_valides_incluant_ancres": 16,
+          "estimateurs_fits_sans_facteurs": 48,
+          "echecs": 0,
+          "bloques": 0
+        },
+        "sources_finales_identiques": true
+      },
+      "vix_reconstruit": {
+        "clefs_et_agregats": true,
+        "sorties_prevision_sha256": "629b8e6e6060ac8349630f35184082e5e4d4b96eb1d3207f2ce64cff76d7cf6e",
+        "compteurs_reproduction": {
+          "attendus": 80,
+          "nouveaux_valides": 80,
+          "reutilisations": 0,
+          "facteurs_analytiques": 20,
+          "garch_valides_incluant_ancres": 20,
+          "estimateurs_fits_sans_facteurs": 60,
+          "echecs": 0,
+          "bloques": 0
+        },
+        "sources_finales_identiques": true
+      }
+    },
+    "y20_scalaire": {
+      "origine": "2024-01-02",
+      "fin": "2024-01-31",
+      "ecart_absolu": 2.812149384884277e-18
+    },
+    "retirés_volontairement_détectés": [
+      "prévision Ridge QLIKE VIX 10 ans",
+      "un contraste de la matrice"
+    ],
+    "garde_fichier_absent_et_altere": true,
+    "archive_cboe_historique_sha256": "73d802c0be5bd59d1851d8e8c220ba6017ddd41e0f3aa087c6e51b9325739008",
+    "notebooks": {
+      "cellules": 64,
+      "code": 34,
+      "figures_consultation": 22,
+      "figures_locales": 26,
+      "cellules_de_mode_distinctes": [
+        2,
+        3,
+        49
+      ],
+      "consultation_sha256": "4b37061e17f3c79da602392d7bd6e1c17c968d6d28752411c1bc151f6e4104e0",
+      "local_sha256": "9c19cc49add965af8d075f4657f76d0865b5ade37770670ed34b80ae2ff2cb08",
+      "consultation_copie_propre_sans_captures": true,
+      "figures_copie_propre_identiques": 22
+    },
+    "historique_cli": {
+      "champs_verifies": [
+        "execution_capture",
+        "forecast",
+        "mode",
+        "multi_asset",
+        "risk_budget",
+        "spy_cash"
+      ],
+      "sortie_sha256": "6f358f09b5be55977d38584c606766e555b1de0648f5d7d3ad65c4300eab85fc"
+    },
+    "tests": {
+      "passed": 116,
+      "failed": 0,
+      "skipped": 0,
+      "commande": "python -B -m pytest -o pythonpath=src -q"
+    },
+    "configuration_retrospective_sha256": "c6c25cc24e116965fb77e8c2fb77706a151dd416a5d0ffc1884bb466fd406f01",
+    "rendu": {
+      "pdf": "b4de3b4cd69d3ccd9330b9a2cf8d570ed6253801736997525ca6a1cfb49bf96d",
+      "slides_inspectees": 10,
+      "equations_blocs_inspectes": 7,
+      "source_des_equations_sha256": "fa2306c195a0d150c859436c285014dd4d6cfde2fbaa5fc699a8903be0126a8f",
+      "rendu_equations_sha256": "ab1053c6a810a04e074f3ff85124d6fc8263043ab28ce1ef5b5cc9553f3ab376",
+      "figures_profondeur_inspectees": 6
+    },
+    "liens_locaux": 344,
+    "git": {
+      "base": "6c56dc5c0595e35870fa0193eee6073b982895c1",
+      "branche": "revision/profondeur-spx-2026-12-06",
+      "projet_local_ignore_et_absent_index": true,
+      "captures_et_previsions_absentes_index": true,
+      "tags_historiques": {
+        "archive/cours-2026-12-01": "e2009a362974bf1486a26290251e6b2642a5645b",
+        "remise/finale-2026-12-05": "c5735b5ae5e191ae8cd0904bf3cd617139e94020"
+      }
+    }
+  },
+  "refonte_v2": {
+    "base": "9338fdeb76802f8f037082973aa88ab2cf04e7a6",
+    "environnement": {
+      "python": "3.11.16",
+      "blas": "openblas",
+      "xgboost": "2.1.1",
+      "threads": 1
+    },
+    "notebooks": {
+      "sha256": {
+        "projet.ipynb": "e68702d4e9708970db727d01d622dfe1c2b01d9d46e18bda3f1db7173af178dc",
+        "projet_local.ipynb": "193e8f3053780b70e59e24025a90ee5f11e8aca8e0e713ab405fa15f690d3509"
+      },
+      "cellules": 113,
+      "figures": {
+        "archives": 22,
+        "local": 30
+      },
+      "sources_identiques_hors_affectation": true,
+      "captures_absentes": "BLOQUE_SANS_SUBSTITUTION"
+    },
+    "parite": {
+      "historique": {
+        "ecarts_exacts": 0
+      },
+      "budget": {
+        "ecarts_exacts": 0
+      },
+      "spy_cash": {
+        "ecarts_exacts": 0
+      },
+      "multi_asset": {
+        "ecarts_exacts": 0
+      },
+      "verification_execution": {
+        "ecarts_exacts": 0
+      },
+      "etudes_cboe": {
+        "ecarts_exacts": 0,
+        "ecarts_archive": 0
+      },
+      "noyau": {
+        "ecarts_exacts": 0,
+        "octets_identiques": {
+          "matrice_avant_fit.json": true,
+          "previsions_locales.csv": true,
+          "validation_locale.csv": true,
+          "validation_avant_evaluation.json": true
+        },
+        "previsions_sha256": "7a6a3baadf06b9e00c9be1b5ff6edcfcee0d4c67afa719d41eacec50aaa51464",
+        "compteurs": {
+          "attendus": 890,
+          "nouveaux_valides": 806,
+          "reutilisations": 84,
+          "facteurs_analytiques": 117,
+          "garch_valides_incluant_ancres": 113,
+          "estimateurs_fits_sans_facteurs": 689,
+          "echecs": 0,
+          "bloques": 0
+        },
+        "ecarts_archive_compteurs_execution_seulement": 5
+      },
+      "etendu": {
+        "ecarts_exacts": 0,
+        "octets_identiques": {
+          "matrice_avant_fit.json": true,
+          "previsions_locales.csv": true,
+          "validation_locale.csv": true,
+          "validation_avant_evaluation.json": true
+        },
+        "previsions_sha256": "b84ceb7f55b51b203d44504280fd73be69b14380d5b3dc514835e531bb8591d7",
+        "compteurs": {
+          "attendus": 64,
+          "nouveaux_valides": 64,
+          "reutilisations": 0,
+          "facteurs_analytiques": 16,
+          "garch_valides_incluant_ancres": 16,
+          "estimateurs_fits_sans_facteurs": 48,
+          "echecs": 0,
+          "bloques": 0
+        },
+        "ecarts_archive": 0
+      },
+      "vix_reconstruit": {
+        "ecarts_exacts": 0,
+        "octets_identiques": {
+          "matrice_avant_fit.json": true,
+          "previsions_locales.csv": true,
+          "validation_locale.csv": true,
+          "validation_avant_evaluation.json": true
+        },
+        "previsions_sha256": "629b8e6e6060ac8349630f35184082e5e4d4b96eb1d3207f2ce64cff76d7cf6e",
+        "compteurs": {
+          "attendus": 80,
+          "nouveaux_valides": 80,
+          "reutilisations": 0,
+          "facteurs_analytiques": 20,
+          "garch_valides_incluant_ancres": 20,
+          "estimateurs_fits_sans_facteurs": 60,
+          "echecs": 0,
+          "bloques": 0
+        },
+        "ecarts_archive": 0
+      }
+    },
+    "controle_scalaire": {
+      "origines_y20_et_vix": 1212,
+      "maturites_exactes": 1212,
+      "pas_origines_principales": 20,
+      "ecart_y20_max": 1.3335686721571705e-17,
+      "ecart_vix_max": 5.421010862427522e-20,
+      "qlike_scalaire": {
+        "ridge_h1": 0.23194026302060372,
+        "ridge_h1_vix": 0.21619881731328122,
+        "vix_calibrated": 0.20335922598614206,
+        "ridge_direct_h1_vix": 0.20196073220097394,
+        "hgb_h1_vix": 0.2343726991998195,
+        "rf_h1_vix": 0.22024815889221888
+      }
+    },
+    "tests": {
+      "commande": "python -m pytest -o pythonpath=src -q",
+      "reussis": 118,
+      "echoues": 0,
+      "ignores": 0
+    },
+    "presentation": {
+      "pages": 10,
+      "sha256": "7546b2bafb8f71a25837803e171e4e1afd43b73ddd8ee26adf13f6bd4c8b04bd",
+      "resultats_arbres_page_7": true
+    },
+    "preuves_locales_sha256": {
+      "cli_historique_final.json": "a8e8a158f71522f5fc35caa7a1ad2ec7c3fb7491f02b166dda0f7624ff5f1212",
+      "cli_cboe_final.json": "b2d03c2313fd10749092090f0f6cd1978c2dfae2974c62311de22f2b304af487",
+      "parite_v2.json": "2b4ed2efb3b15caf0b0dc4064eef18d77e0b0000a168b797fc6274e8094cbf3d",
+      "controle_scalaire.json": "f53c1a8a7c6caa1dedcee535e84d73f4e5c6a318ef8db4bec5c20005c6f571ff"
+    },
+    "limites": [
+      "Versions et données exactes requises pour la reproduction de marché.",
+      "Dates déjà consultées et absence d’attestation des millésimes VIX rétrospectifs.",
+      "Archive ZIP ChatGPT non disponible. Notebook exécuté et son audit intégré examinés."
+    ]
+  },
+  "recontrole_presentation": {
+    "base_evaluee": "98c2f41ecb24a41ce56de6ad9a235c736ff274aa",
+    "pages": 10,
+    "corrections": {
+      "4": "exposant de Y20",
+      "5": "ancre GARCH",
+      "7": "OLS et études Cboe dont Ridge–GARCH",
+      "9": "VIX rétrospectif",
+      "10": "deux backtests de marché"
+    },
+    "pdf_sha256": "b7ae373bb4c729584559085fb9df01fa9d46cfdc74a2cccb176aae540e502cf5",
+    "tests_reussis": 118,
+    "reproduction": "REPRODUCTION_COMPLETE",
+    "previsions_historiques_identiques": true,
+    "cli_etudes_cboe_identique_hors_durees": true,
+    "ridge_garch_cboe": {
+      "n": 61,
+      "qlike_ancre_garch_avec_vix": 0.5929932340622197,
+      "qlike_ancre_ewma_avec_vix": 0.22558868857430944,
+      "gain": -0.36740454548791024,
+      "intervalle_descriptif_95": [
+        -0.4563142373985544,
+        -0.27152365660978256
+      ]
+    }
+  },
+  "consolidation_cboe": {
+    "statut": "VALIDATED_REVIEW_READY_NO_ADOPTION",
+    "base_main_protegee": "7daf33125f02e713c4a9dfa4d74f73263f236490",
+    "branche": "revision/refonte-notebook-spx-v2",
+    "matrice_experiences": [
+      {
+        "experience": "rv20",
+        "code": "src/volatility_ml/pipeline.py; src/volatility_ml/models.py; src/course_research/garch_box.py",
+        "donnees": "Cboe SPX/VIX, préfixe2016, configuration experiment.json",
+        "impact": "direct",
+        "ancien_QLIKE_FRED": 0.3282643446161077,
+        "QLIKE_Cboe": 0.3282643446161077,
+        "statut": "RECALCULE_VERIFIE",
+        "notebooks": "cellules20–46 (mêmes sources)",
+        "cours": "§§5–7",
+        "slides": "5–8, ou ablation détaillée notebook/cours pour H0/downside/EWMA recalibrée",
+        "preuve": "prévisions principales communes CLI/notebook, SHA 7cdc59d0933060713e0c9a3321be3925803257dc6d8915b0f5c885f1081596d7"
+      },
+      {
+        "experience": "ewma",
+        "code": "src/volatility_ml/pipeline.py; src/volatility_ml/models.py; src/course_research/garch_box.py",
+        "donnees": "Cboe SPX/VIX, préfixe2016, configuration experiment.json",
+        "impact": "direct",
+        "ancien_QLIKE_FRED": 0.298213579788009,
+        "QLIKE_Cboe": 0.29821357978803426,
+        "statut": "RECALCULE_VERIFIE",
+        "notebooks": "cellules20–46 (mêmes sources)",
+        "cours": "§§5–7",
+        "slides": "5–8, ou ablation détaillée notebook/cours pour H0/downside/EWMA recalibrée",
+        "preuve": "prévisions principales communes CLI/notebook, SHA 7cdc59d0933060713e0c9a3321be3925803257dc6d8915b0f5c885f1081596d7"
+      },
+      {
+        "experience": "ewma_calibrated",
+        "code": "src/volatility_ml/pipeline.py; src/volatility_ml/models.py; src/course_research/garch_box.py",
+        "donnees": "Cboe SPX/VIX, préfixe2016, configuration experiment.json",
+        "impact": "direct",
+        "ancien_QLIKE_FRED": 0.3212911886603531,
+        "QLIKE_Cboe": 0.3213197908960448,
+        "statut": "RECALCULE_VERIFIE",
+        "notebooks": "cellules20–46 (mêmes sources)",
+        "cours": "§§5–7",
+        "slides": "5–8, ou ablation détaillée notebook/cours pour H0/downside/EWMA recalibrée",
+        "preuve": "prévisions principales communes CLI/notebook, SHA 7cdc59d0933060713e0c9a3321be3925803257dc6d8915b0f5c885f1081596d7"
+      },
+      {
+        "experience": "garch",
+        "code": "src/volatility_ml/pipeline.py; src/volatility_ml/models.py; src/course_research/garch_box.py",
+        "donnees": "Cboe SPX/VIX, préfixe2016, configuration experiment.json",
+        "impact": "direct",
+        "ancien_QLIKE_FRED": 0.2132941602092639,
+        "QLIKE_Cboe": 0.21327681055124817,
+        "statut": "RECALCULE_VERIFIE",
+        "notebooks": "cellules20–46 (mêmes sources)",
+        "cours": "§§5–7",
+        "slides": "5–8, ou ablation détaillée notebook/cours pour H0/downside/EWMA recalibrée",
+        "preuve": "prévisions principales communes CLI/notebook, SHA 7cdc59d0933060713e0c9a3321be3925803257dc6d8915b0f5c885f1081596d7"
+      },
+      {
+        "experience": "vix_raw",
+        "code": "src/volatility_ml/pipeline.py; src/volatility_ml/models.py; src/course_research/garch_box.py",
+        "donnees": "Cboe SPX/VIX, préfixe2016, configuration experiment.json",
+        "impact": "direct",
+        "ancien_QLIKE_FRED": 0.2192259461314011,
+        "QLIKE_Cboe": 0.2192259461314011,
+        "statut": "RECALCULE_VERIFIE",
+        "notebooks": "cellules20–46 (mêmes sources)",
+        "cours": "§§5–7",
+        "slides": "5–8, ou ablation détaillée notebook/cours pour H0/downside/EWMA recalibrée",
+        "preuve": "prévisions principales communes CLI/notebook, SHA 7cdc59d0933060713e0c9a3321be3925803257dc6d8915b0f5c885f1081596d7"
+      },
+      {
+        "experience": "vix_calibrated",
+        "code": "src/volatility_ml/pipeline.py; src/volatility_ml/models.py; src/course_research/garch_box.py",
+        "donnees": "Cboe SPX/VIX, préfixe2016, configuration experiment.json",
+        "impact": "direct",
+        "ancien_QLIKE_FRED": 0.20335922598614203,
+        "QLIKE_Cboe": 0.20329254136848482,
+        "statut": "RECALCULE_VERIFIE",
+        "notebooks": "cellules20–46 (mêmes sources)",
+        "cours": "§§5–7",
+        "slides": "5–8, ou ablation détaillée notebook/cours pour H0/downside/EWMA recalibrée",
+        "preuve": "prévisions principales communes CLI/notebook, SHA 7cdc59d0933060713e0c9a3321be3925803257dc6d8915b0f5c885f1081596d7"
+      },
+      {
+        "experience": "ridge_h0",
+        "code": "src/volatility_ml/pipeline.py; src/volatility_ml/models.py; src/course_research/garch_box.py",
+        "donnees": "Cboe SPX/VIX, préfixe2016, configuration experiment.json",
+        "impact": "direct",
+        "ancien_QLIKE_FRED": 0.24470507109203127,
+        "QLIKE_Cboe": 0.24471272541695002,
+        "statut": "RECALCULE_VERIFIE",
+        "notebooks": "cellules20–46 (mêmes sources)",
+        "cours": "§§5–7",
+        "slides": "5–8, ou ablation détaillée notebook/cours pour H0/downside/EWMA recalibrée",
+        "preuve": "prévisions principales communes CLI/notebook, SHA 7cdc59d0933060713e0c9a3321be3925803257dc6d8915b0f5c885f1081596d7"
+      },
+      {
+        "experience": "ridge_h0_vix",
+        "code": "src/volatility_ml/pipeline.py; src/volatility_ml/models.py; src/course_research/garch_box.py",
+        "donnees": "Cboe SPX/VIX, préfixe2016, configuration experiment.json",
+        "impact": "direct",
+        "ancien_QLIKE_FRED": 0.2186619903081372,
+        "QLIKE_Cboe": 0.2184866928353425,
+        "statut": "RECALCULE_VERIFIE",
+        "notebooks": "cellules20–46 (mêmes sources)",
+        "cours": "§§5–7",
+        "slides": "5–8, ou ablation détaillée notebook/cours pour H0/downside/EWMA recalibrée",
+        "preuve": "prévisions principales communes CLI/notebook, SHA 7cdc59d0933060713e0c9a3321be3925803257dc6d8915b0f5c885f1081596d7"
+      },
+      {
+        "experience": "ridge_no_signed",
+        "code": "src/volatility_ml/pipeline.py; src/volatility_ml/models.py; src/course_research/garch_box.py",
+        "donnees": "Cboe SPX/VIX, préfixe2016, configuration experiment.json",
+        "impact": "direct",
+        "ancien_QLIKE_FRED": 0.24496435950079284,
+        "QLIKE_Cboe": 0.2449499901874675,
+        "statut": "RECALCULE_VERIFIE",
+        "notebooks": "cellules20–46 (mêmes sources)",
+        "cours": "§§5–7",
+        "slides": "5–8, ou ablation détaillée notebook/cours pour H0/downside/EWMA recalibrée",
+        "preuve": "prévisions principales communes CLI/notebook, SHA 7cdc59d0933060713e0c9a3321be3925803257dc6d8915b0f5c885f1081596d7"
+      },
+      {
+        "experience": "ridge_h1",
+        "code": "src/volatility_ml/pipeline.py; src/volatility_ml/models.py; src/course_research/garch_box.py",
+        "donnees": "Cboe SPX/VIX, préfixe2016, configuration experiment.json",
+        "impact": "direct",
+        "ancien_QLIKE_FRED": 0.2319402630206037,
+        "QLIKE_Cboe": 0.2318862842830031,
+        "statut": "RECALCULE_VERIFIE",
+        "notebooks": "cellules20–46 (mêmes sources)",
+        "cours": "§§5–7",
+        "slides": "5–8, ou ablation détaillée notebook/cours pour H0/downside/EWMA recalibrée",
+        "preuve": "prévisions principales communes CLI/notebook, SHA 7cdc59d0933060713e0c9a3321be3925803257dc6d8915b0f5c885f1081596d7"
+      },
+      {
+        "experience": "ridge_h1_vix",
+        "code": "src/volatility_ml/pipeline.py; src/volatility_ml/models.py; src/course_research/garch_box.py",
+        "donnees": "Cboe SPX/VIX, préfixe2016, configuration experiment.json",
+        "impact": "direct",
+        "ancien_QLIKE_FRED": 0.21619881731328125,
+        "QLIKE_Cboe": 0.21602046372374226,
+        "statut": "RECALCULE_VERIFIE",
+        "notebooks": "cellules20–46 (mêmes sources)",
+        "cours": "§§5–7",
+        "slides": "5–8, ou ablation détaillée notebook/cours pour H0/downside/EWMA recalibrée",
+        "preuve": "prévisions principales communes CLI/notebook, SHA 7cdc59d0933060713e0c9a3321be3925803257dc6d8915b0f5c885f1081596d7"
+      },
+      {
+        "experience": "ridge_direct_h1_vix",
+        "code": "src/volatility_ml/pipeline.py; src/volatility_ml/models.py; src/course_research/garch_box.py",
+        "donnees": "Cboe SPX/VIX, préfixe2016, configuration experiment.json",
+        "impact": "direct",
+        "ancien_QLIKE_FRED": 0.20196073220097396,
+        "QLIKE_Cboe": 0.20185375561367033,
+        "statut": "RECALCULE_VERIFIE",
+        "notebooks": "cellules20–46 (mêmes sources)",
+        "cours": "§§5–7",
+        "slides": "5–8, ou ablation détaillée notebook/cours pour H0/downside/EWMA recalibrée",
+        "preuve": "prévisions principales communes CLI/notebook, SHA 7cdc59d0933060713e0c9a3321be3925803257dc6d8915b0f5c885f1081596d7"
+      },
+      {
+        "experience": "ols_h1_vix",
+        "code": "src/volatility_ml/pipeline.py; src/volatility_ml/models.py; src/course_research/garch_box.py",
+        "donnees": "Cboe SPX/VIX, préfixe2016, configuration experiment.json",
+        "impact": "direct",
+        "ancien_QLIKE_FRED": 0.20955130097802416,
+        "QLIKE_Cboe": 0.20936642574165937,
+        "statut": "RECALCULE_VERIFIE",
+        "notebooks": "cellules20–46 (mêmes sources)",
+        "cours": "§§5–7",
+        "slides": "5–8, ou ablation détaillée notebook/cours pour H0/downside/EWMA recalibrée",
+        "preuve": "prévisions principales communes CLI/notebook, SHA 7cdc59d0933060713e0c9a3321be3925803257dc6d8915b0f5c885f1081596d7"
+      },
+      {
+        "experience": "rf_h1_vix",
+        "code": "src/volatility_ml/pipeline.py; src/volatility_ml/models.py; src/course_research/garch_box.py",
+        "donnees": "Cboe SPX/VIX, préfixe2016, configuration experiment.json",
+        "impact": "direct",
+        "ancien_QLIKE_FRED": 0.22024815889221885,
+        "QLIKE_Cboe": 0.2201235971182893,
+        "statut": "RECALCULE_VERIFIE",
+        "notebooks": "cellules20–46 (mêmes sources)",
+        "cours": "§§5–7",
+        "slides": "5–8, ou ablation détaillée notebook/cours pour H0/downside/EWMA recalibrée",
+        "preuve": "prévisions principales communes CLI/notebook, SHA 7cdc59d0933060713e0c9a3321be3925803257dc6d8915b0f5c885f1081596d7"
+      },
+      {
+        "experience": "hgb_h1_vix",
+        "code": "src/volatility_ml/pipeline.py; src/volatility_ml/models.py; src/course_research/garch_box.py",
+        "donnees": "Cboe SPX/VIX, préfixe2016, configuration experiment.json",
+        "impact": "direct",
+        "ancien_QLIKE_FRED": 0.2343726991998195,
+        "QLIKE_Cboe": 0.22617675982966268,
+        "statut": "RECALCULE_VERIFIE",
+        "notebooks": "cellules20–46 (mêmes sources)",
+        "cours": "§§5–7",
+        "slides": "5–8, ou ablation détaillée notebook/cours pour H0/downside/EWMA recalibrée",
+        "preuve": "prévisions principales communes CLI/notebook, SHA 7cdc59d0933060713e0c9a3321be3925803257dc6d8915b0f5c885f1081596d7"
+      },
+      {
+        "experience": "fenetres",
+        "code": "src/course_research/model_studies.py:compare_training_windows",
+        "donnees": "mêmes captures Cboe, protocoles et préfixes gelés",
+        "impact": "inchangé après audit entrées/code/choix100/50/3",
+        "statut": "REUTILISE_ET_REPRODUIT",
+        "notebooks": "cellules73–86",
+        "cours": "§8",
+        "slides": "7/9",
+        "preuve": "12 modules scientifiques AST inchangés,28 références appariées, six études CLI/notebook"
+      },
+      {
+        "experience": "direct",
+        "code": "src/course_research/model_studies.py:compare_direct_vix",
+        "donnees": "mêmes captures Cboe, protocoles et préfixes gelés",
+        "impact": "inchangé après audit entrées/code/choix100/50/3",
+        "statut": "REUTILISE_ET_REPRODUIT",
+        "notebooks": "cellules73–86",
+        "cours": "§5.4/7.3",
+        "slides": "7/9",
+        "preuve": "12 modules scientifiques AST inchangés,28 références appariées, six études CLI/notebook"
+      },
+      {
+        "experience": "har",
+        "code": "src/course_research/model_studies.py:compare_har",
+        "donnees": "mêmes captures Cboe, protocoles et préfixes gelés",
+        "impact": "inchangé après audit entrées/code/choix100/50/3",
+        "statut": "REUTILISE_ET_REPRODUIT",
+        "notebooks": "cellules73–86",
+        "cours": "§5.8/7.3",
+        "slides": "7/9",
+        "preuve": "12 modules scientifiques AST inchangés,28 références appariées, six études CLI/notebook"
+      },
+      {
+        "experience": "garch",
+        "code": "src/course_research/model_studies.py:compare_garch_anchors",
+        "donnees": "mêmes captures Cboe, protocoles et préfixes gelés",
+        "impact": "inchangé après audit entrées/code/choix100/50/3",
+        "statut": "REUTILISE_ET_REPRODUIT",
+        "notebooks": "cellules73–86",
+        "cours": "§5.9/7.3",
+        "slides": "7/9",
+        "preuve": "12 modules scientifiques AST inchangés,28 références appariées, six études CLI/notebook"
+      },
+      {
+        "experience": "qlike",
+        "code": "src/course_research/model_studies.py:compare_qlike",
+        "donnees": "mêmes captures Cboe, protocoles et préfixes gelés",
+        "impact": "inchangé après audit entrées/code/choix100/50/3",
+        "statut": "REUTILISE_ET_REPRODUIT",
+        "notebooks": "cellules73–86",
+        "cours": "§5.11/7.3",
+        "slides": "7/9",
+        "preuve": "12 modules scientifiques AST inchangés,28 références appariées, six études CLI/notebook"
+      },
+      {
+        "experience": "xgboost",
+        "code": "src/course_research/model_studies.py:compare_xgboost",
+        "donnees": "mêmes captures Cboe, protocoles et préfixes gelés",
+        "impact": "inchangé après audit entrées/code/choix100/50/3",
+        "statut": "REUTILISE_ET_REPRODUIT",
+        "notebooks": "cellules73–86",
+        "cours": "§5.10/7.3",
+        "slides": "7/9",
+        "preuve": "12 modules scientifiques AST inchangés,28 références appariées, six études CLI/notebook"
+      },
+      {
+        "experience": "noyau",
+        "code": "src/course_research/depth*.py",
+        "donnees": "Cboe, préfixes2011/2003/2000 et configs conservés",
+        "impact": "strictement inchangé",
+        "contrats": 890,
+        "statut": "REUTILISE_ET_REPRODUIT",
+        "notebooks": "88–110",
+        "cours": "§8",
+        "slides": "9, détails récence/fréquence/combinaison dans cours et notebook pour respecter10pages",
+        "preuve": "CSV de prévisions/validation/matrice et choix identiques à l’octet près"
+      },
+      {
+        "experience": "etendu",
+        "code": "src/course_research/depth*.py",
+        "donnees": "Cboe, préfixes2011/2003/2000 et configs conservés",
+        "impact": "strictement inchangé",
+        "contrats": 64,
+        "statut": "REUTILISE_ET_REPRODUIT",
+        "notebooks": "88–110",
+        "cours": "§8",
+        "slides": "9, détails récence/fréquence/combinaison dans cours et notebook pour respecter10pages",
+        "preuve": "CSV de prévisions/validation/matrice et choix identiques à l’octet près"
+      },
+      {
+        "experience": "vix_reconstruit",
+        "code": "src/course_research/depth*.py",
+        "donnees": "Cboe, préfixes2011/2003/2000 et configs conservés",
+        "impact": "strictement inchangé",
+        "contrats": 80,
+        "statut": "REUTILISE_ET_REPRODUIT",
+        "notebooks": "88–110",
+        "cours": "§8",
+        "slides": "9, détails récence/fréquence/combinaison dans cours et notebook pour respecter10pages",
+        "preuve": "CSV de prévisions/validation/matrice et choix identiques à l’octet près"
+      },
+      {
+        "experience": "budget_spx",
+        "code": "src/course_research/risk_budget.py; consolidation.py",
+        "donnees": "prévisions Cboe courantes, flux ETF/SOFR et configurations préservés",
+        "impact": "indirect",
+        "statut": "RECALCULE_VERIFIE",
+        "notebooks": "54–70",
+        "cours": "§9",
+        "slides": "10",
+        "preuve": "résultats CLI/notebook et poids/frais/trajectoires avant-après contrôlés ; détail ETF local"
+      },
+      {
+        "experience": "spy_cash",
+        "code": "src/course_research/portfolio.py; consolidation.py",
+        "donnees": "prévisions Cboe courantes, flux ETF/SOFR et configurations préservés",
+        "impact": "indirect",
+        "statut": "RECALCULE_VERIFIE",
+        "notebooks": "54–70",
+        "cours": "§9",
+        "slides": "10",
+        "preuve": "résultats CLI/notebook et poids/frais/trajectoires avant-après contrôlés ; détail ETF local"
+      },
+      {
+        "experience": "multi_asset",
+        "code": "src/course_research/multi_asset.py; consolidation.py",
+        "donnees": "prévisions Cboe courantes, flux ETF/SOFR et configurations préservés",
+        "impact": "indirect",
+        "statut": "RECALCULE_VERIFIE",
+        "notebooks": "54–70",
+        "cours": "§9",
+        "slides": "10",
+        "preuve": "résultats CLI/notebook et poids/frais/trajectoires avant-après contrôlés ; détail ETF local"
+      },
+      {
+        "experience": "FRED principal et économie",
+        "impact": "hors périmètre actif, aucune activation",
+        "statut": "ARCHIVES_PRESERVEES",
+        "notebooks": "71–72 et références",
+        "cours": "§10 et cours historique7daf331",
+        "slides": "omission justifiée : aucun résultat actif à publier"
+      },
+      {
+        "experience": "H4 corrigé et H13 développement",
+        "impact": "hors périmètre actif, aucune activation",
+        "statut": "ARCHIVES_HORS_CLASSEMENT_ACTIF",
+        "notebooks": "71–72 et références",
+        "cours": "§10 et cours historique7daf331",
+        "slides": "omission justifiée : aucun résultat actif à publier"
+      },
+      {
+        "experience": "A20",
+        "impact": "hors périmètre actif, aucune activation",
+        "statut": "IMPLEMENTE_TESTE_SANS_SCORE_MARCHE",
+        "notebooks": "71–72 et références",
+        "cours": "§10 et cours historique7daf331",
+        "slides": "omission justifiée : aucun résultat actif à publier"
+      },
+      {
+        "experience": "courbe implicite PCA",
+        "impact": "hors périmètre actif, aucune activation",
+        "statut": "PROTOCOLE_NON_EXECUTE",
+        "notebooks": "71–72 et références",
+        "cours": "§10 et cours historique7daf331",
+        "slides": "omission justifiée : aucun résultat actif à publier"
+      }
+    ],
+    "impact_source": {
+      "SPX_identiques": 2482,
+      "SPX_differents": 30,
+      "VIX_differents": 0,
+      "metrics_before_after": {
+        "main_metrics.rv20": {
+          "QLIKE": {
+            "old": 0.3282643446161077,
+            "current": 0.3282643446161077,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "MAE": {
+            "old": 6.891892930790287e-05,
+            "current": 6.891892930790287e-05,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "RMSE": {
+            "old": 0.00014887163626763856,
+            "current": 0.00014887163626763856,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "R2": {
+            "old": -0.28251303649291315,
+            "current": -0.28251303649291315,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "R2_vs_EWMA": {
+            "old": 0.09028383088576764,
+            "current": 0.09028383088578684,
+            "absolute": 1.9206858326015208e-14,
+            "relative": 2.1273862814169732e-13
+          },
+          "ann_MAE_pp": {
+            "old": 4.42081136026605,
+            "current": 4.42081136026605,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "calibration_ratio": {
+            "old": 0.9882595906447893,
+            "current": 0.9882595906447893,
+            "absolute": 0.0,
+            "relative": 0.0
+          }
+        },
+        "daily_metrics.rv20": {
+          "QLIKE": {
+            "old": 0.36205191077233595,
+            "current": 0.36205191077233595,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "MAE": {
+            "old": 7.211890193791284e-05,
+            "current": 7.211890193791284e-05,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "RMSE": {
+            "old": 0.00015044375940874416,
+            "current": 0.00015044375940874416,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "R2": {
+            "old": -0.2802751232646514,
+            "current": -0.2802751232646514,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "R2_vs_EWMA": {
+            "old": -0.17765590393614272,
+            "current": -0.17765590393611785,
+            "absolute": 2.4868995751603507e-14,
+            "relative": 1.399840658295404e-13
+          },
+          "ann_MAE_pp": {
+            "old": 4.639779524356855,
+            "current": 4.639779524356855,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "calibration_ratio": {
+            "old": 0.9817836509908059,
+            "current": 0.9817836509908059,
+            "absolute": 0.0,
+            "relative": 0.0
+          }
+        },
+        "main_metrics.ewma": {
+          "QLIKE": {
+            "old": 0.298213579788009,
+            "current": 0.29821357978803426,
+            "absolute": 2.525757381022231e-14,
+            "relative": 8.469625638167503e-14
+          },
+          "MAE": {
+            "old": 7.432954578798811e-05,
+            "current": 7.432954578799252e-05,
+            "absolute": 4.404571325722362e-18,
+            "relative": 5.925734213801902e-14
+          },
+          "RMSE": {
+            "old": 0.00015608422231187718,
+            "current": 0.0001560842223118788,
+            "absolute": 1.6263032587282567e-18,
+            "relative": 1.0419395597068645e-14
+          },
+          "R2": {
+            "old": -0.409794703046406,
+            "current": -0.4097947030464355,
+            "absolute": -2.9531932455029164e-14,
+            "relative": -7.206518833818334e-14
+          },
+          "R2_vs_EWMA": {
+            "old": 0.0,
+            "current": 0.0,
+            "absolute": 0.0,
+            "relative": null
+          },
+          "ann_MAE_pp": {
+            "old": 4.647842559262525,
+            "current": 4.64784255926288,
+            "absolute": 3.552713678800501e-13,
+            "relative": 7.643790927729298e-14
+          },
+          "calibration_ratio": {
+            "old": 1.0288159654100433,
+            "current": 1.0288159654100004,
+            "absolute": -4.285460875053104e-14,
+            "relative": -4.1654299885841073e-14
+          }
+        },
+        "daily_metrics.ewma": {
+          "QLIKE": {
+            "old": 0.3153102725964178,
+            "current": 0.31531027259643785,
+            "absolute": 2.0039525594484076e-14,
+            "relative": 6.355494043840975e-14
+          },
+          "MAE": {
+            "old": 6.986122512050514e-05,
+            "current": 6.98612251205078e-05,
+            "absolute": 2.656295322589486e-18,
+            "relative": 3.8022455489544944e-14
+          },
+          "RMSE": {
+            "old": 0.00013863247302093305,
+            "current": 0.0001386324730209345,
+            "absolute": 1.463672932855431e-18,
+            "relative": 1.0557937119353134e-14
+          },
+          "R2": {
+            "old": -0.08713854274879362,
+            "current": -0.0871385427488165,
+            "absolute": -2.2870594307278225e-14,
+            "relative": -2.624624372387138e-13
+          },
+          "R2_vs_EWMA": {
+            "old": 0.0,
+            "current": 0.0,
+            "absolute": 0.0,
+            "relative": null
+          },
+          "ann_MAE_pp": {
+            "old": 4.55227230829352,
+            "current": 4.552272308293727,
+            "absolute": 2.0694557179012918e-13,
+            "relative": 4.545984022377288e-14
+          },
+          "calibration_ratio": {
+            "old": 0.9846381436657189,
+            "current": 0.9846381436656936,
+            "absolute": -2.531308496145357e-14,
+            "relative": -2.5708007682106688e-14
+          }
+        },
+        "main_metrics.ewma_calibrated": {
+          "QLIKE": {
+            "old": 0.3212911886603531,
+            "current": 0.3213197908960448,
+            "absolute": 2.860223569167708e-05,
+            "relative": 8.902278276269005e-05
+          },
+          "MAE": {
+            "old": 0.00012619670194342414,
+            "current": 0.00012621594982851038,
+            "absolute": 1.9247885086237822e-08,
+            "relative": 0.00015252288522458324
+          },
+          "RMSE": {
+            "old": 0.00023704114905676285,
+            "current": 0.0002370681036430286,
+            "absolute": 2.6954586265749095e-08,
+            "relative": 0.00011371268816830802
+          },
+          "R2": {
+            "old": -2.251511932970589,
+            "current": -2.2522514513395278,
+            "absolute": -0.0007395183689387075,
+            "relative": -0.00032845411925621254
+          },
+          "R2_vs_EWMA": {
+            "old": -1.3063726413104275,
+            "current": -1.3068971987990268,
+            "absolute": -0.0005245574885992532,
+            "relative": -0.0004015374113109622
+          },
+          "ann_MAE_pp": {
+            "old": 7.040571935697668,
+            "current": 7.041460391855611,
+            "absolute": 0.000888456157943196,
+            "relative": 0.00012619090694016987
+          },
+          "calibration_ratio": {
+            "old": 1.7668440124005775,
+            "current": 1.7670413885748013,
+            "absolute": 0.0001973761742237734,
+            "relative": 0.00011171114871402944
+          }
+        },
+        "daily_metrics.ewma_calibrated": {
+          "QLIKE": {
+            "old": 0.333273403856422,
+            "current": 0.3333012097946991,
+            "absolute": 2.7805938277114528e-05,
+            "relative": 8.343281508623966e-05
+          },
+          "MAE": {
+            "old": 0.00012049784830321863,
+            "current": 0.00012051612243017156,
+            "absolute": 1.8274126952933932e-08,
+            "relative": 0.0001516552138503689
+          },
+          "RMSE": {
+            "old": 0.00020365337575243916,
+            "current": 0.00020367720033329442,
+            "absolute": 2.3824580855266427e-08,
+            "relative": 0.00011698593635996274
+          },
+          "R2": {
+            "old": -1.3460549431066728,
+            "current": -1.346603886082641,
+            "absolute": -0.0005489429759681919,
+            "relative": -0.00040781617331402565
+          },
+          "R2_vs_EWMA": {
+            "old": -1.1580091688909775,
+            "current": -1.1585141118714102,
+            "absolute": -0.0005049429804326877,
+            "relative": -0.0004360440262457251
+          },
+          "ann_MAE_pp": {
+            "old": 6.989725072795859,
+            "current": 6.9905708378754,
+            "absolute": 0.0008457650795410387,
+            "relative": 0.00012100119400014348
+          },
+          "calibration_ratio": {
+            "old": 1.6943784305484462,
+            "current": 1.6945683763813018,
+            "absolute": 0.00018994583285558697,
+            "relative": 0.00011210354749033498
+          }
+        },
+        "main_metrics.garch": {
+          "QLIKE": {
+            "old": 0.2132941602092639,
+            "current": 0.21327681055124817,
+            "absolute": -1.7349658015725078e-05,
+            "relative": -8.134145819418238e-05
+          },
+          "MAE": {
+            "old": 7.80266412352086e-05,
+            "current": 7.808453691959793e-05,
+            "absolute": 5.789568438933099e-08,
+            "relative": 0.0007419989310421098
+          },
+          "RMSE": {
+            "old": 0.00019745343928523148,
+            "current": 0.0001977787169973746,
+            "absolute": 3.252777121431254e-07,
+            "relative": 0.0016473641245278352
+          },
+          "R2": {
+            "old": -1.2561463634421703,
+            "current": -1.263585875349118,
+            "absolute": -0.007439511906947693,
+            "relative": -0.005922488114013625
+          },
+          "R2_vs_EWMA": {
+            "old": -0.6003368139821315,
+            "current": -0.6056138318988709,
+            "absolute": -0.005277017916739402,
+            "relative": -0.00879009548279421
+          },
+          "ann_MAE_pp": {
+            "old": 4.584441766542991,
+            "current": 4.586683884390178,
+            "absolute": 0.002242117847186975,
+            "relative": 0.0004890710715424134
+          },
+          "calibration_ratio": {
+            "old": 1.1103706863568408,
+            "current": 1.1119123735870575,
+            "absolute": 0.0015416872302167484,
+            "relative": 0.0013884437414995797
+          }
+        },
+        "daily_metrics.garch": {
+          "QLIKE": {
+            "old": 0.25216586043602857,
+            "current": 0.25223964588622977,
+            "absolute": 7.378545020120253e-05,
+            "relative": 0.000292606818677269
+          },
+          "MAE": {
+            "old": 7.107275287694017e-05,
+            "current": 7.114407835999174e-05,
+            "absolute": 7.132548305156892e-08,
+            "relative": 0.0010035559361977486
+          },
+          "RMSE": {
+            "old": 0.00014098379143256119,
+            "current": 0.00014108127855223769,
+            "absolute": 9.748711967650053e-08,
+            "relative": 0.0006914775002567083
+          },
+          "R2": {
+            "old": -0.12432876948473681,
+            "current": -0.12588420316654902,
+            "absolute": -0.0015554336818122128,
+            "relative": -0.012510649693216542
+          },
+          "R2_vs_EWMA": {
+            "old": -0.03420927993400835,
+            "current": -0.035640039327245576,
+            "absolute": -0.0014307593932372242,
+            "relative": -0.04182372139949279
+          },
+          "ann_MAE_pp": {
+            "old": 4.669334848309499,
+            "current": 4.67368318761428,
+            "absolute": 0.004348339304780957,
+            "relative": 0.0009312545461063353
+          },
+          "calibration_ratio": {
+            "old": 1.0436455928382538,
+            "current": 1.045186791986252,
+            "absolute": 0.001541199147998329,
+            "relative": 0.0014767457061807255
+          }
+        },
+        "main_metrics.vix_raw": {
+          "QLIKE": {
+            "old": 0.2192259461314011,
+            "current": 0.2192259461314011,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "MAE": {
+            "old": 7.33939721483044e-05,
+            "current": 7.33939721483044e-05,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "RMSE": {
+            "old": 0.00011590803030700828,
+            "current": 0.00011590803030700828,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "R2": {
+            "old": 0.2225635186842685,
+            "current": 0.2225635186842685,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "R2_vs_EWMA": {
+            "old": 0.44854631696673297,
+            "current": 0.44854631696674463,
+            "absolute": 1.1657341758564144e-14,
+            "relative": 2.5989159463834648e-14
+          },
+          "ann_MAE_pp": {
+            "old": 5.035786516890858,
+            "current": 5.035786516890858,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "calibration_ratio": {
+            "old": 1.314840464178213,
+            "current": 1.314840464178213,
+            "absolute": 0.0,
+            "relative": 0.0
+          }
+        },
+        "daily_metrics.vix_raw": {
+          "QLIKE": {
+            "old": 0.255782815057191,
+            "current": 0.255782815057191,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "MAE": {
+            "old": 7.98422534897678e-05,
+            "current": 7.98422534897678e-05,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "RMSE": {
+            "old": 0.00012748622535154738,
+            "current": 0.00012748622535154738,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "R2": {
+            "old": 0.08064873639830394,
+            "current": 0.08064873639830394,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "R2_vs_EWMA": {
+            "old": 0.154338451401836,
+            "current": 0.15433845140185398,
+            "absolute": 1.7985612998927536e-14,
+            "relative": 1.16533584700161e-13
+          },
+          "ann_MAE_pp": {
+            "old": 5.384854738324535,
+            "current": 5.384854738324535,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "calibration_ratio": {
+            "old": 1.3207091153420765,
+            "current": 1.3207091153420765,
+            "absolute": 0.0,
+            "relative": 0.0
+          }
+        },
+        "main_metrics.vix_calibrated": {
+          "QLIKE": {
+            "old": 0.20335922598614203,
+            "current": 0.20329254136848482,
+            "absolute": -6.668461765721445e-05,
+            "relative": -0.00032791537897453786
+          },
+          "MAE": {
+            "old": 6.796241533856549e-05,
+            "current": 6.79396699767114e-05,
+            "absolute": -2.274536185408653e-08,
+            "relative": -0.0003346755959272037
+          },
+          "RMSE": {
+            "old": 0.0001132913609906682,
+            "current": 0.00011327405530612039,
+            "absolute": -1.730568454780723e-08,
+            "relative": -0.00015275378807773967
+          },
+          "R2": {
+            "old": 0.25726916738770467,
+            "current": 0.25749605995343894,
+            "absolute": 0.0002268925657342713,
+            "relative": 0.0008819267696868789
+          },
+          "R2_vs_EWMA": {
+            "old": 0.47316383654489647,
+            "current": 0.47332477669118855,
+            "absolute": 0.00016094014629208786,
+            "relative": 0.00034013619355886034
+          },
+          "ann_MAE_pp": {
+            "old": 4.667055198188067,
+            "current": 4.665529784338178,
+            "absolute": -0.0015254138498894676,
+            "relative": -0.00032684718416908646
+          },
+          "calibration_ratio": {
+            "old": 1.2403763511771821,
+            "current": 1.2399597700290101,
+            "absolute": -0.00041658114817200165,
+            "relative": -0.00033585060516241243
+          }
+        },
+        "daily_metrics.vix_calibrated": {
+          "QLIKE": {
+            "old": 0.24143554807882922,
+            "current": 0.24137666561259583,
+            "absolute": -5.8882466233395325e-05,
+            "relative": -0.00024388482434314137
+          },
+          "MAE": {
+            "old": 7.34909443510545e-05,
+            "current": 7.346157180867157e-05,
+            "absolute": -2.9372542382924763e-08,
+            "relative": -0.00039967566946230574
+          },
+          "RMSE": {
+            "old": 0.00012378264814406393,
+            "current": 0.00012376335493017934,
+            "absolute": -1.929321388459697e-08,
+            "relative": -0.00015586363819056965
+          },
+          "R2": {
+            "old": 0.133288635423787,
+            "current": 0.13355879194144538,
+            "absolute": 0.000270156517658382,
+            "relative": 0.0020268533532467182
+          },
+          "R2_vs_EWMA": {
+            "old": 0.2027590500243306,
+            "current": 0.2030075524065511,
+            "absolute": 0.0002485023822205168,
+            "relative": 0.0012256043919652273
+          },
+          "ann_MAE_pp": {
+            "old": 4.96391762054895,
+            "current": 4.962094855265761,
+            "absolute": -0.0018227652831894758,
+            "relative": -0.00036720296800330453
+          },
+          "calibration_ratio": {
+            "old": 1.2440647140014813,
+            "current": 1.2436492528973346,
+            "absolute": -0.0004154611041466971,
+            "relative": -0.00033395457605286797
+          }
+        },
+        "main_metrics.ridge_h0": {
+          "QLIKE": {
+            "old": 0.24470507109203127,
+            "current": 0.24471272541695002,
+            "absolute": 7.654324918754396e-06,
+            "relative": 3.1279796877914624e-05
+          },
+          "MAE": {
+            "old": 7.956165959026817e-05,
+            "current": 7.954332380614583e-05,
+            "absolute": -1.8335784122334954e-08,
+            "relative": -0.00023046005094365518
+          },
+          "RMSE": {
+            "old": 0.0001428942241753438,
+            "current": 0.0001428371186427603,
+            "absolute": -5.710553258351592e-08,
+            "relative": -0.0003996349951376789
+          },
+          "R2": {
+            "old": -0.18159110904441023,
+            "current": -0.18064688743988078,
+            "absolute": 0.0009442216045294494,
+            "relative": 0.005199712747492109
+          },
+          "R2_vs_EWMA": {
+            "old": 0.1618700889632183,
+            "current": 0.16253984719291936,
+            "absolute": 0.0006697582297010563,
+            "relative": 0.004137628106532055
+          },
+          "ann_MAE_pp": {
+            "old": 5.204858194644477,
+            "current": 5.204374690023325,
+            "absolute": -0.00048350462115198667,
+            "relative": -9.28948691915348e-05
+          },
+          "calibration_ratio": {
+            "old": 1.2511758496764847,
+            "current": 1.2506999150311153,
+            "absolute": -0.0004759346453693247,
+            "relative": -0.0003803898912310262
+          }
+        },
+        "daily_metrics.ridge_h0": {
+          "QLIKE": {
+            "old": 0.2679546323049152,
+            "current": 0.2678969684427667,
+            "absolute": -5.766386214844932e-05,
+            "relative": -0.00021520009433101178
+          },
+          "MAE": {
+            "old": 7.715724223291528e-05,
+            "current": 7.713391401787076e-05,
+            "absolute": -2.3328215044521555e-08,
+            "relative": -0.0003023464080546121
+          },
+          "RMSE": {
+            "old": 0.0001283079071868352,
+            "current": 0.0001282777475715429,
+            "absolute": -3.015961529229485e-08,
+            "relative": -0.00023505656006358213
+          },
+          "R2": {
+            "old": 0.06875962991746198,
+            "current": 0.06919736678092214,
+            "absolute": 0.0004377368634601586,
+            "relative": 0.006366189928386922
+          },
+          "R2_vs_EWMA": {
+            "old": 0.1434023047992321,
+            "current": 0.1438049552860533,
+            "absolute": 0.00040265048682119886,
+            "relative": 0.0028078383216010557
+          },
+          "ann_MAE_pp": {
+            "old": 5.2627742676503795,
+            "current": 5.261556781731637,
+            "absolute": -0.001217485918742156,
+            "relative": -0.00023133918667686185
+          },
+          "calibration_ratio": {
+            "old": 1.224494281825977,
+            "current": 1.2239843817981444,
+            "absolute": -0.0005099000278325772,
+            "relative": -0.00041641683052387116
+          }
+        },
+        "main_metrics.ridge_h0_vix": {
+          "QLIKE": {
+            "old": 0.2186619903081372,
+            "current": 0.2184866928353425,
+            "absolute": -0.00017529747279471097,
+            "relative": -0.0008016824165355981
+          },
+          "MAE": {
+            "old": 7.357693103284041e-05,
+            "current": 7.352083725523243e-05,
+            "absolute": -5.6093777607980726e-08,
+            "relative": -0.0007623826764797211
+          },
+          "RMSE": {
+            "old": 0.00013071707554037943,
+            "current": 0.00013063423600097231,
+            "absolute": -8.283953940711351e-08,
+            "relative": -0.0006337315845283258
+          },
+          "R2": {
+            "old": 0.011213539659684857,
+            "current": 0.01246639296804064,
+            "absolute": 0.0012528533083557836,
+            "relative": 0.11172683616218587
+          },
+          "R2_vs_EWMA": {
+            "old": 0.2986308870336509,
+            "current": 0.2995195648714023,
+            "absolute": 0.0008886778377513727,
+            "relative": 0.0029758403311149553
+          },
+          "ann_MAE_pp": {
+            "old": 4.878927096257448,
+            "current": 4.875713430978623,
+            "absolute": -0.003213665278825495,
+            "relative": -0.0006586827832067115
+          },
+          "calibration_ratio": {
+            "old": 1.2245592552521065,
+            "current": 1.2237481883114378,
+            "absolute": -0.000811066940668681,
+            "relative": -0.0006623337639154933
+          }
+        },
+        "daily_metrics.ridge_h0_vix": {
+          "QLIKE": {
+            "old": 0.24535296262100229,
+            "current": 0.2451681953629708,
+            "absolute": -0.00018476725803148741,
+            "relative": -0.0007530671570365267
+          },
+          "MAE": {
+            "old": 7.192826346098083e-05,
+            "current": 7.18758641322837e-05,
+            "absolute": -5.239932869713587e-08,
+            "relative": -0.0007284942827176845
+          },
+          "RMSE": {
+            "old": 0.00012557097900775,
+            "current": 0.00012554562441688145,
+            "absolute": -2.535459086856328e-08,
+            "relative": -0.00020191441580620664
+          },
+          "R2": {
+            "old": 0.10806437079865472,
+            "current": 0.10842452375796008,
+            "absolute": 0.00036015295930535984,
+            "relative": 0.003332763209961181
+          },
+          "R2_vs_EWMA": {
+            "old": 0.1795566120339035,
+            "current": 0.1798878972796769,
+            "absolute": 0.0003312852457734161,
+            "relative": 0.0018450183595069367
+          },
+          "ann_MAE_pp": {
+            "old": 4.89222238750564,
+            "current": 4.8885402146773,
+            "absolute": -0.003682172828340491,
+            "relative": -0.0007526585131829815
+          },
+          "calibration_ratio": {
+            "old": 1.2025221536701762,
+            "current": 1.2017187119254806,
+            "absolute": -0.0008034417446955988,
+            "relative": -0.0006681305140561794
+          }
+        },
+        "main_metrics.ridge_no_signed": {
+          "QLIKE": {
+            "old": 0.24496435950079284,
+            "current": 0.2449499901874675,
+            "absolute": -1.4369313325351962e-05,
+            "relative": -5.865879164885394e-05
+          },
+          "MAE": {
+            "old": 8.018453210042158e-05,
+            "current": 8.015738015074045e-05,
+            "absolute": -2.7151949681127573e-08,
+            "relative": -0.0003386182966949659
+          },
+          "RMSE": {
+            "old": 0.0001427729616454058,
+            "current": 0.00014269472521730945,
+            "absolute": -7.823642809634741e-08,
+            "relative": -0.0005479779027814608
+          },
+          "R2": {
+            "old": -0.17958652233768624,
+            "current": -0.17829410184634997,
+            "absolute": 0.0012924204913362658,
+            "relative": 0.007196645241039067
+          },
+          "R2_vs_EWMA": {
+            "old": 0.16329198869258488,
+            "current": 0.16420873244865664,
+            "absolute": 0.0009167437560717584,
+            "relative": 0.005614137983202773
+          },
+          "ann_MAE_pp": {
+            "old": 5.239280753072973,
+            "current": 5.238457360008265,
+            "absolute": -0.0008233930647074672,
+            "relative": -0.0001571576526462198
+          },
+          "calibration_ratio": {
+            "old": 1.2546846260251545,
+            "current": 1.2541652597513882,
+            "absolute": -0.000519366273766364,
+            "relative": -0.00041394168940422763
+          }
+        },
+        "daily_metrics.ridge_no_signed": {
+          "QLIKE": {
+            "old": 0.2679653294399432,
+            "current": 0.2678729738368055,
+            "absolute": -9.235560313775037e-05,
+            "relative": -0.00034465504672106937
+          },
+          "MAE": {
+            "old": 7.766783834241604e-05,
+            "current": 7.763332504301473e-05,
+            "absolute": -3.4513299401308446e-08,
+            "relative": -0.0004443705417569219
+          },
+          "RMSE": {
+            "old": 0.00012849434656762867,
+            "current": 0.00012844887515618943,
+            "absolute": -4.54714114392395e-08,
+            "relative": -0.0003538786931400687
+          },
+          "R2": {
+            "old": 0.06605136318588234,
+            "current": 0.06671225527348523,
+            "absolute": 0.0006608920876028934,
+            "relative": 0.010005729718900805
+          },
+          "R2_vs_EWMA": {
+            "old": 0.14091111657888633,
+            "current": 0.1415190354978051,
+            "absolute": 0.0006079189189187595,
+            "relative": 0.004314201275798052
+          },
+          "ann_MAE_pp": {
+            "old": 5.290169779821016,
+            "current": 5.288404601619996,
+            "absolute": -0.0017651782010199568,
+            "relative": -0.0003336713705773879
+          },
+          "calibration_ratio": {
+            "old": 1.2276946650060363,
+            "current": 1.2271519418885797,
+            "absolute": -0.0005427231174566227,
+            "relative": -0.00044206685336858925
+          }
+        },
+        "main_metrics.ridge_h1": {
+          "QLIKE": {
+            "old": 0.2319402630206037,
+            "current": 0.2318862842830031,
+            "absolute": -5.397873760060179e-05,
+            "relative": -0.00023272689656218403
+          },
+          "MAE": {
+            "old": 8.072078554805063e-05,
+            "current": 8.069226628885442e-05,
+            "absolute": -2.851925919620873e-08,
+            "relative": -0.00035330750317379015
+          },
+          "RMSE": {
+            "old": 0.000146684481645097,
+            "current": 0.00014665901197675302,
+            "absolute": -2.546966834397128e-08,
+            "relative": -0.0001736357388206554
+          },
+          "R2": {
+            "old": -0.24510565530791806,
+            "current": -0.2446733031663304,
+            "absolute": 0.0004323521415876552,
+            "relative": 0.0017639419255524955
+          },
+          "R2_vs_EWMA": {
+            "old": 0.11681775182061149,
+            "current": 0.1171244291975938,
+            "absolute": 0.0003066773769823117,
+            "relative": 0.0026252634741101145
+          },
+          "ann_MAE_pp": {
+            "old": 5.227994392954146,
+            "current": 5.2267527670402565,
+            "absolute": -0.0012416259138898766,
+            "relative": -0.0002374956475782063
+          },
+          "calibration_ratio": {
+            "old": 1.2848931583599064,
+            "current": 1.2845761113887615,
+            "absolute": -0.00031704697114487423,
+            "relative": -0.00024674967648638334
+          }
+        },
+        "daily_metrics.ridge_h1": {
+          "QLIKE": {
+            "old": 0.265901034603164,
+            "current": 0.26583850880738025,
+            "absolute": -6.252579578375217e-05,
+            "relative": -0.0002351468691239465
+          },
+          "MAE": {
+            "old": 7.841467944227813e-05,
+            "current": 7.839535558883074e-05,
+            "absolute": -1.9323853447383312e-08,
+            "relative": -0.00024643158123993614
+          },
+          "RMSE": {
+            "old": 0.00013017395175472438,
+            "current": 0.00013015548847466153,
+            "absolute": -1.8463280062843606e-08,
+            "relative": -0.00014183544260554047
+          },
+          "R2": {
+            "old": 0.041475693263053004,
+            "current": 0.04174757941872731,
+            "absolute": 0.00027188615567430574,
+            "relative": 0.006555313107123031
+          },
+          "R2_vs_EWMA": {
+            "old": 0.1183052858071334,
+            "current": 0.11855537918990244,
+            "absolute": 0.00025009338276904547,
+            "relative": 0.0021139662616322906
+          },
+          "ann_MAE_pp": {
+            "old": 5.306909793348625,
+            "current": 5.305782909388899,
+            "absolute": -0.0011268839597260438,
+            "relative": -0.00021234277641922898
+          },
+          "calibration_ratio": {
+            "old": 1.2686246653593383,
+            "current": 1.2683818307058081,
+            "absolute": -0.000242834653530144,
+            "relative": -0.00019141568043008292
+          }
+        },
+        "main_metrics.ridge_h1_vix": {
+          "QLIKE": {
+            "old": 0.21619881731328125,
+            "current": 0.21602046372374226,
+            "absolute": -0.00017835358953899316,
+            "relative": -0.0008249517354230076
+          },
+          "MAE": {
+            "old": 7.656339055994115e-05,
+            "current": 7.650457641347069e-05,
+            "absolute": -5.881414647046035e-08,
+            "relative": -0.0007681758349561989
+          },
+          "RMSE": {
+            "old": 0.00013801371821485872,
+            "current": 0.00013793882076776736,
+            "absolute": -7.489744709135893e-08,
+            "relative": -0.0005426811773504946
+          },
+          "R2": {
+            "old": -0.10225576108209489,
+            "current": -0.10105973879123842,
+            "absolute": 0.0011960222908564688,
+            "relative": 0.011696380509028296
+          },
+          "R2_vs_EWMA": {
+            "old": 0.21814448678219212,
+            "current": 0.21899285306438554,
+            "absolute": 0.0008483662821934246,
+            "relative": 0.0038890108785581265
+          },
+          "ann_MAE_pp": {
+            "old": 4.989586221152424,
+            "current": 4.986475643501265,
+            "absolute": -0.0031105776511584082,
+            "relative": -0.0006234139492312394
+          },
+          "calibration_ratio": {
+            "old": 1.2572988579709248,
+            "current": 1.2565960294235994,
+            "absolute": -0.0007028285473253959,
+            "relative": -0.0005589987956082666
+          }
+        },
+        "daily_metrics.ridge_h1_vix": {
+          "QLIKE": {
+            "old": 0.25161480757698274,
+            "current": 0.2514502905899282,
+            "absolute": -0.00016451698705455264,
+            "relative": -0.0006538446152626287
+          },
+          "MAE": {
+            "old": 7.506433157618782e-05,
+            "current": 7.501433059563202e-05,
+            "absolute": -5.000098055580704e-08,
+            "relative": -0.0006661083833812293
+          },
+          "RMSE": {
+            "old": 0.00012967479777753704,
+            "current": 0.00012965306351357165,
+            "absolute": -2.173426396539016e-08,
+            "relative": -0.00016760592141177864
+          },
+          "R2": {
+            "old": 0.04881255135638907,
+            "current": 0.04913137393340439,
+            "absolute": 0.0003188225770153208,
+            "relative": 0.00653156960978214
+          },
+          "R2_vs_EWMA": {
+            "old": 0.12505406510695016,
+            "current": 0.12534733276741727,
+            "absolute": 0.0002932676604671114,
+            "relative": 0.0023451269674144514
+          },
+          "ann_MAE_pp": {
+            "old": 5.044038751195271,
+            "current": 5.040656059044585,
+            "absolute": -0.0033826921506863172,
+            "relative": -0.0006706316738515799
+          },
+          "calibration_ratio": {
+            "old": 1.243603459820159,
+            "current": 1.2429838441642154,
+            "absolute": -0.000619615655943706,
+            "relative": -0.0004982421454772331
+          }
+        },
+        "main_metrics.ridge_direct_h1_vix": {
+          "QLIKE": {
+            "old": 0.20196073220097396,
+            "current": 0.20185375561367033,
+            "absolute": -0.00010697658730363102,
+            "relative": -0.0005296900349775773
+          },
+          "MAE": {
+            "old": 7.19421215090835e-05,
+            "current": 7.188014861685519e-05,
+            "absolute": -6.197289222831172e-08,
+            "relative": -0.0008614270878915762
+          },
+          "RMSE": {
+            "old": 0.00012084280876584174,
+            "current": 0.00012072411084942459,
+            "absolute": -1.186979164171509e-07,
+            "relative": -0.00098225055863401
+          },
+          "R2": {
+            "old": 0.15495568008206695,
+            "current": 0.15661495528027092,
+            "absolute": 0.0016592751982039688,
+            "relative": 0.01070806308826621
+          },
+          "R2_vs_EWMA": {
+            "old": 0.40059051286553393,
+            "current": 0.40176747515276356,
+            "absolute": 0.0011769622872296326,
+            "relative": 0.0029380683002462995
+          },
+          "ann_MAE_pp": {
+            "old": 4.813428878374012,
+            "current": 4.810855809432823,
+            "absolute": -0.0025730689411886942,
+            "relative": -0.0005345604985978069
+          },
+          "calibration_ratio": {
+            "old": 1.2472740417730233,
+            "current": 1.24672871614404,
+            "absolute": -0.0005453256289833508,
+            "relative": -0.00043721396479009557
+          }
+        },
+        "daily_metrics.ridge_direct_h1_vix": {
+          "QLIKE": {
+            "old": 0.2455848886947218,
+            "current": 0.24546581372091145,
+            "absolute": -0.00011907497381036247,
+            "relative": -0.00048486278794775725
+          },
+          "MAE": {
+            "old": 7.487501939855922e-05,
+            "current": 7.484350689265422e-05,
+            "absolute": -3.1512505904997506e-08,
+            "relative": -0.00042086808334908937
+          },
+          "RMSE": {
+            "old": 0.00012456656423792236,
+            "current": 0.0001245355580447389,
+            "absolute": -3.1006193183471696e-08,
+            "relative": -0.000248912646609164
+          },
+          "R2": {
+            "old": 0.12227609996538968,
+            "current": 0.12271299874170583,
+            "absolute": 0.0004368987763161414,
+            "relative": 0.003573051286717566
+          },
+          "R2_vs_EWMA": {
+            "old": 0.1926292137381913,
+            "current": 0.1930310933139352,
+            "absolute": 0.0004018795757438909,
+            "relative": 0.0020862857089273003
+          },
+          "ann_MAE_pp": {
+            "old": 5.064637250006302,
+            "current": 5.062582255948315,
+            "absolute": -0.0020549940579872583,
+            "relative": -0.0004057534541066492
+          },
+          "calibration_ratio": {
+            "old": 1.2609042909222223,
+            "current": 1.2604945480081073,
+            "absolute": -0.00040974291411499664,
+            "relative": -0.00032495956835495554
+          }
+        },
+        "main_metrics.ols_h1_vix": {
+          "QLIKE": {
+            "old": 0.20955130097802416,
+            "current": 0.20936642574165937,
+            "absolute": -0.00018487523636478986,
+            "relative": -0.0008822433241976288
+          },
+          "MAE": {
+            "old": 7.549836367610041e-05,
+            "current": 7.542172712238958e-05,
+            "absolute": -7.663655371082853e-08,
+            "relative": -0.001015075691436322
+          },
+          "RMSE": {
+            "old": 0.00013822538205547085,
+            "current": 0.00013812117090573932,
+            "absolute": -1.0421114973152676e-07,
+            "relative": -0.0007539219511052324
+          },
+          "R2": {
+            "old": -0.10563928840323178,
+            "current": -0.10397278538766952,
+            "absolute": 0.0016665030155622595,
+            "relative": 0.015775409326889
+          },
+          "R2_vs_EWMA": {
+            "old": 0.215744472571736,
+            "current": 0.21692656171704516,
+            "absolute": 0.0011820891453091509,
+            "relative": 0.005479116712554946
+          },
+          "ann_MAE_pp": {
+            "old": 4.885506995195811,
+            "current": 4.881534119956712,
+            "absolute": -0.003972875239099061,
+            "relative": -0.0008131961008357593
+          },
+          "calibration_ratio": {
+            "old": 1.2470910518144604,
+            "current": 1.2461890570719152,
+            "absolute": -0.0009019947425452646,
+            "relative": -0.0007232789788948477
+          }
+        },
+        "daily_metrics.ols_h1_vix": {
+          "QLIKE": {
+            "old": 0.25033605106478213,
+            "current": 0.25015495801896226,
+            "absolute": -0.00018109304581986896,
+            "relative": -0.0007233997862058053
+          },
+          "MAE": {
+            "old": 7.549171518296135e-05,
+            "current": 7.544518995454639e-05,
+            "absolute": -4.6525228414965604e-08,
+            "relative": -0.0006162958187160973
+          },
+          "RMSE": {
+            "old": 0.00013332789873684483,
+            "current": 0.00013333699203663826,
+            "absolute": 9.093299793434383e-09,
+            "relative": 6.820252834991596e-05
+          },
+          "R2": {
+            "old": -0.005534605381812607,
+            "current": -0.00567177006400299,
+            "absolute": -0.0001371646821903827,
+            "relative": -0.024783100641849312
+          },
+          "R2_vs_EWMA": {
+            "old": 0.07506305236924815,
+            "current": 0.07493688199005966,
+            "absolute": -0.00012617037918849494,
+            "relative": -0.0016808586275953847
+          },
+          "ann_MAE_pp": {
+            "old": 5.011013163086753,
+            "current": 5.007201210925991,
+            "absolute": -0.0038119521607624662,
+            "relative": -0.0007607148567964103
+          },
+          "calibration_ratio": {
+            "old": 1.2370910550588436,
+            "current": 1.2362698834315715,
+            "absolute": -0.0008211716272721326,
+            "relative": -0.000663792389342814
+          }
+        },
+        "main_metrics.rf_h1_vix": {
+          "QLIKE": {
+            "old": 0.22024815889221885,
+            "current": 0.2201235971182893,
+            "absolute": -0.0001245617739295546,
+            "relative": -0.0005655519417554379
+          },
+          "MAE": {
+            "old": 6.740800963825318e-05,
+            "current": 6.735454294437068e-05,
+            "absolute": -5.346669388250815e-08,
+            "relative": -0.0007931801305132511
+          },
+          "RMSE": {
+            "old": 0.00012038521481992905,
+            "current": 0.00012043057787496451,
+            "absolute": 4.5363055035460976e-08,
+            "relative": 0.0003768158332675201
+          },
+          "R2": {
+            "old": 0.1613434004114661,
+            "current": 0.16071124315967267,
+            "absolute": -0.0006321572517934415,
+            "relative": -0.003918085587518808
+          },
+          "R2_vs_EWMA": {
+            "old": 0.4051214706820132,
+            "current": 0.4046730669176851,
+            "absolute": -0.00044840376432808693,
+            "relative": -0.0011068378172433293
+          },
+          "ann_MAE_pp": {
+            "old": 4.407331455860216,
+            "current": 4.402982539456522,
+            "absolute": -0.004348916403694503,
+            "relative": -0.0009867459362313126
+          },
+          "calibration_ratio": {
+            "old": 0.9644224838699837,
+            "current": 0.9608915876237694,
+            "absolute": -0.003530896246214388,
+            "relative": -0.0036611509014657074
+          }
+        },
+        "daily_metrics.rf_h1_vix": {
+          "QLIKE": {
+            "old": 0.25911855260897537,
+            "current": 0.25918274836787875,
+            "absolute": 6.41957589033737e-05,
+            "relative": 0.0002477466713865477
+          },
+          "MAE": {
+            "old": 6.64232877912411e-05,
+            "current": 6.628610104187018e-05,
+            "absolute": -1.371867493709202e-07,
+            "relative": -0.002065341146648425
+          },
+          "RMSE": {
+            "old": 0.00012214478191436968,
+            "current": 0.00012221715769349665,
+            "absolute": 7.237577912696754e-08,
+            "relative": 0.0005925409009916363
+          },
+          "R2": {
+            "old": 0.15607317999306514,
+            "current": 0.15507276136978,
+            "absolute": -0.0010004186232851486,
+            "relative": -0.0064099329771431625
+          },
+          "R2_vs_EWMA": {
+            "old": 0.22371732137001232,
+            "current": 0.22279709033787742,
+            "absolute": -0.0009202310321348994,
+            "relative": -0.004113365145351904
+          },
+          "ann_MAE_pp": {
+            "old": 4.465841593276176,
+            "current": 4.452601582679698,
+            "absolute": -0.013240010596478058,
+            "relative": -0.0029647291154286295
+          },
+          "calibration_ratio": {
+            "old": 0.9429207362122182,
+            "current": 0.9404970265156769,
+            "absolute": -0.0024237096965412652,
+            "relative": -0.002570427824376294
+          }
+        },
+        "main_metrics.hgb_h1_vix": {
+          "QLIKE": {
+            "old": 0.2343726991998195,
+            "current": 0.22617675982966268,
+            "absolute": -0.008195939370156835,
+            "relative": -0.03496968460123084
+          },
+          "MAE": {
+            "old": 6.793317523425471e-05,
+            "current": 6.596249927073352e-05,
+            "absolute": -1.9706759635211834e-06,
+            "relative": -0.029009036552842996
+          },
+          "RMSE": {
+            "old": 0.0001271325426015126,
+            "current": 0.0001257708146869616,
+            "absolute": -1.3617279145509986e-06,
+            "relative": -0.010711088496194341
+          },
+          "R2": {
+            "old": 0.06469914714922698,
+            "current": 0.08462802290937499,
+            "absolute": 0.019928875760148013,
+            "relative": 0.30802377833795175
+          },
+          "R2_vs_EWMA": {
+            "old": 0.3365694658735102,
+            "current": 0.3507054785263478,
+            "absolute": 0.014136012652837593,
+            "relative": 0.042000282515675974
+          },
+          "ann_MAE_pp": {
+            "old": 4.434932909059267,
+            "current": 4.294923303765897,
+            "absolute": -0.14000960529337014,
+            "relative": -0.03156972341281006
+          },
+          "calibration_ratio": {
+            "old": 0.9325377013549236,
+            "current": 0.9191835632902119,
+            "absolute": -0.013354138064711751,
+            "relative": -0.014320212518280985
+          }
+        },
+        "daily_metrics.hgb_h1_vix": {
+          "QLIKE": {
+            "old": 0.2660210640152267,
+            "current": 0.26149344162730787,
+            "absolute": -0.004527622387918817,
+            "relative": -0.01701978903317093
+          },
+          "MAE": {
+            "old": 6.840357559768346e-05,
+            "current": 6.758859049350062e-05,
+            "absolute": -8.149851041828473e-07,
+            "relative": -0.01191436408202099
+          },
+          "RMSE": {
+            "old": 0.000124260091313927,
+            "current": 0.00012349889993808574,
+            "absolute": -7.611913758412555e-07,
+            "relative": -0.00612579121576697
+          },
+          "R2": {
+            "old": 0.12658974064670203,
+            "current": 0.13725762343797288,
+            "absolute": 0.010667882791270844,
+            "relative": 0.08427130616408897
+          },
+          "R2_vs_EWMA": {
+            "old": 0.1965970987056449,
+            "current": 0.20640990762723432,
+            "absolute": 0.009812808921589422,
+            "relative": 0.04991329468336486
+          },
+          "ann_MAE_pp": {
+            "old": 4.614204771879736,
+            "current": 4.558199836612403,
+            "absolute": -0.05600493526733352,
+            "relative": -0.012137505385249344
+          },
+          "calibration_ratio": {
+            "old": 0.9573297475500417,
+            "current": 0.956442809523915,
+            "absolute": -0.0008869380261267157,
+            "relative": -0.0009264707676707324
+          }
+        }
+      },
+      "rankings": {
+        "main_metrics": {
+          "old": [
+            "ridge_direct_h1_vix",
+            "vix_calibrated",
+            "ols_h1_vix",
+            "garch",
+            "ridge_h1_vix",
+            "ridge_h0_vix",
+            "vix_raw",
+            "rf_h1_vix",
+            "ridge_h1",
+            "hgb_h1_vix",
+            "ridge_h0",
+            "ridge_no_signed",
+            "ewma",
+            "ewma_calibrated",
+            "rv20"
+          ],
+          "current": [
+            "ridge_direct_h1_vix",
+            "vix_calibrated",
+            "ols_h1_vix",
+            "garch",
+            "ridge_h1_vix",
+            "ridge_h0_vix",
+            "vix_raw",
+            "rf_h1_vix",
+            "hgb_h1_vix",
+            "ridge_h1",
+            "ridge_h0",
+            "ridge_no_signed",
+            "ewma",
+            "ewma_calibrated",
+            "rv20"
+          ]
+        },
+        "daily_metrics": {
+          "old": [
+            "vix_calibrated",
+            "ridge_h0_vix",
+            "ridge_direct_h1_vix",
+            "ols_h1_vix",
+            "ridge_h1_vix",
+            "garch",
+            "vix_raw",
+            "rf_h1_vix",
+            "ridge_h1",
+            "hgb_h1_vix",
+            "ridge_h0",
+            "ridge_no_signed",
+            "ewma",
+            "ewma_calibrated",
+            "rv20"
+          ],
+          "current": [
+            "vix_calibrated",
+            "ridge_h0_vix",
+            "ridge_direct_h1_vix",
+            "ols_h1_vix",
+            "ridge_h1_vix",
+            "garch",
+            "vix_raw",
+            "rf_h1_vix",
+            "hgb_h1_vix",
+            "ridge_h1",
+            "ridge_no_signed",
+            "ridge_h0",
+            "ewma",
+            "ewma_calibrated",
+            "rv20"
+          ]
+        }
+      },
+      "GARCH": "Source et solveur changent ensemble; effet source seul non identifié.",
+      "seances_chevauchement": 2512
+    },
+    "preuves_locales_sha256": {
+      "validation_livrables/cli/resultat.json": "dfc29872b739b84b8a66bca778028efe6c19a30ebcbb6dcf71afc2cbdf67a60e",
+      "validation_livrables/notebook/audit_local.json": "32422a5c42717c92f273457e112818d885fe4cae0f6ee413af921fb6b03d73fc",
+      "parite_finale.json": "479541a07d8086e60c85d70beef5828ba57fda0adbfacfe93a6dffd808091683",
+      "impact_economique.json": "fb2f88f658470a628aa4aeaef0c36c958737a254fad69681a77d97d1a6ff2d8c",
+      "parametres_avant_apres/comparaison.json": "8cc9eeac0dec057c138d3b450f1717cfa1ed17ea817e014453f137da4a8037e6",
+      "impact_variables.json": "678e779567693376cf0b85d0042f16dfdeaba19f1ecf968404d20228f0d8316f"
+    },
+    "parite": {
+      "previsions_principales_sha256": "7cdc59d0933060713e0c9a3321be3925803257dc6d8915b0f5c885f1081596d7",
+      "sources_notebooks_hors_chemin": true,
+      "principale": 61,
+      "quotidienne": 1212,
+      "six_etudes": 6,
+      "contrats_profondeur": 1034,
+      "Y20_scalaire_erreur_max": 1.3335686721571705e-17,
+      "moments_train_only": 170
+    },
+    "notebooks": {
+      "cellules": 113,
+      "figures_publiques": 22,
+      "figures_locales": 30,
+      "noyaux_neufs": true,
+      "public_sans_captures_privees": true,
+      "principal_sans_FRED": true,
+      "absence_captures": "9 lots BLOQUÉ, aucun score de substitution; essai réel en noyau neuf"
+    },
+    "tests": {
+      "reussis": 123,
+      "echecs": 0,
+      "ignores": 0,
+      "commande": "python -m pytest -o pythonpath=src -q",
+      "mutations": "modèle, paire entière, bloc6 retirés détectés; trou après date de modèle détecté; altération prévisions/source/clés/positivité refusée",
+      "copie_propre_sans_captures": "123 passed, 0 failed, 0 skipped"
+    },
+    "review_independante": {
+      "agent": "final_cboe_review",
+      "portee": "lecture code, formules et comparaison JSON finaux; aucun fit ni accès réseau, ni inspection slides",
+      "corrections": "contraste absent, audit jusqu’à fin réelle des fichiers, second moment/variance, sensibilités2/3/6, datation SPY–cash",
+      "aucun_autre_defaut_substantiel_identifie": true
+    },
+    "limites": [
+      "Pseudo-test rétrospectif sur dates déjà consultées.",
+      "Pas de preuve des millésimes VIX reçus aux anciennes coupures.",
+      "Les agrégats ETF nouveaux et trajectoires restent locaux selon leurs contrats; les conclusions qualitatives ne certifient pas un profit.",
+      "ZIP ChatGPT nommé antérieurement non retrouvé; ses notebooks locaux disponibles ont été examinés."
+    ],
+    "conditions_pr": "Branche de travail uniquement; aucune fusion; review personnelle requise.",
+    "migration_parametres": {
+      "statut": "RECONSTRUCTION_HISTORIQUE_CONFORME_ET_COMPARAISON_CONTROLEE",
+      "contrats_modele_annee": 45,
+      "previsions_FRED_reconstruites_identiques_sha256": "1a397e42a112acfcf0e8a1d7fe3f406a05ab91a568863abcd2fac1b9fe383f8d",
+      "comparaison_smearing_scalers_coefficients": true,
+      "nature": "Reconstruction ciblée pour compléter le reçu original; aucune trace historique fictive."
+    },
+    "rendu": {
+      "pages_pdf": 10,
+      "pages_pdf_inspectees": 10,
+      "blocs_mathematiques": 71,
+      "composition_KaTeX_sans_erreur": true,
+      "figures_notebooks_inspectees": {
+        "public": 22,
+        "local": 30
+      },
+      "liens_locaux": 212,
+      "equations_Y20_et_Ridge_GARCH_verifiees": true
+    },
+    "exigences_cahier": [
+      {
+        "sections": "0–1",
+        "statut": "VERIFIE",
+        "preuve": "base7daf331, manifeste initial privé, branche existante, main/tag préservés, périmètre sans ajout scientifique"
+      },
+      {
+        "sections": "2–4",
+        "statut": "VERIFIE_AVEC_LIMITES_SOURCE_DECLAREES",
+        "preuve": "inventaire31 ensembles, tableaux avant/après, sources+9colonnes+paramètres45contrats et3applications économiques"
+      },
+      {
+        "sections": "5",
+        "statut": "VERIFIE",
+        "preuve": "CLI actuel Cboe, historiques explicitement étiquetés, fonctions scientifiques communes et gardes testées"
+      },
+      {
+        "sections": "6",
+        "statut": "VERIFIE",
+        "preuve": "deux noyaux neufs,113cellules identiques saufchemin,30/22figures, parité, consultation et manque de captures testés"
+      },
+      {
+        "sections": "7–8",
+        "statut": "VERIFIE",
+        "preuve": "cours12chapitres etguide,10slides,figures/71blocsMaths et212liens contrôlés; provenance etunités synchronisées"
+      },
+      {
+        "sections": "9",
+        "statut": "VERIFIE_DANS_PERIMETRE",
+        "preuve": "123tests en copie propre, mutations, parité, revue indépendante code/formules/JSON puis contrôle visuel distinct"
+      },
+      {
+        "sections": "10",
+        "statut": "GOAL_ACTIF",
+        "preuve": "CONTINUATION actualisé progressivement; incidents conservés, aucune nouvelle recherche"
+      },
+      {
+        "sections": "11",
+        "statut": "PR_PRETE_POUR_REVIEW_PERSONNELLE",
+        "preuve": "PR4 ouverte et branche publiée vérifiées; aucune fusion; Goal actif."
+      }
+    ],
+    "empreintes_version_review": {
+      "run.py": "a402a94f445cea2ee2f7bfc083f8cc2bf09b81af79d2ebf76148f22e9d395576",
+      "sync_notebook.py": "427ccf7dfb9bba7834598013460fb75dd039809b0825c97ca2a0c8fd4c01c203",
+      "requirements.txt": "43e58b3676753bfc2561e86f52c8904864b028926e8707a48af301cac3d6067b",
+      "environment.yml": "79af0fc3b9e889cb993f77ae0a0c9fd247702cb7e19f2dbee9a290bb75237e32",
+      "projet.ipynb": "cb41ac9f59594cd7bb3c0a6ba061020492e313b4106d77d9319d9bba10e9d428",
+      "COURS_PROJET.md": "96c501b101aff5a6507e3bcac207ca18d4db44c49668c4fa4f48005a0201da01",
+      "README.md": "c675f8d6ca4d7fb8a9863cc6ba1989c064bb0e87668c7bdcf7ec7a490afca32a",
+      "data/README.md": "46e8fcf720b084437a6ac453f6fe8f3d4c06a3db656fc3c6d79620a6e4d3b919",
+      "presentation/build.py": "ddf9719975fee0d54d12087951e58122101dc597f90e3e4f72a6c4c790e7fd4f",
+      "presentation/ORAL_ET_QUESTIONS.md": "045f4532ea08c391807149bc9ed54f5fa350afa0408db1985dbf6e5dafe8cf26",
+      "presentation/SP500_volatilite_ML.pdf": "a867bcc8c51ce88a15d2e77a61c2d297da356c16bd7e37fa714c15155d9420d6",
+      "results/cboe_principal.json": "04b29762d41397c8185bc67c50ec92075a1b5674e78aa0a5cda921ee61032be4",
+      "src/course_research/depth_retrospective.py": "c8152d2cc05628afeb976f9211b70babe93e2459c4de85eac96c2ca2766330a7",
+      "src/course_research/amplitude_shape.py": "fb2642b4556b887640d424df8ba97ed27d614615d3a107ddd222bf84c3f7125b",
+      "src/course_research/h13_memory.py": "e1f55ee11fa02c6c005c595190baac83f60145b77f0ed4cb0269dc5220cb38fb",
+      "src/course_research/spy_cash_capture.py": "68dedaa11aac65a6c689c075311180fd376a64de9a690ad1a83d78d0ae1aea8d",
+      "src/course_research/consolidation.py": "4e8816e0a211772962a57c38f74b38da4783ae8945bbae8f46a0acb4fe28bb94",
+      "src/course_research/multi_asset_input.py": "ce692ede3b93047ff65dad2b348e0272f5c64b3f19c15f6fdfd51304810c4a29",
+      "src/course_research/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/course_research/model_studies.py": "e55e65b3f4c190e93e6187a2085d68bd7df3024b7c09327ce38020b8b6c4e8cf",
+      "src/course_research/development.py": "08e85a2646d10c5ce77630836e3181499ce2a81bc2782c6a2d7e6603b67b635f",
+      "src/course_research/curve.py": "83e7d19cea868d2572983aac903f1fcd1c1a6b770e5d5090c9313cae0c7bcbfe",
+      "src/course_research/qlike_ridge.py": "8b7a8208a8b9c0fd8ce5925805c82298df752ca9b29caafcdc477f56ad433e59",
+      "src/course_research/depth_qlike.py": "5672250b09289f26340ad90597fd0b77a860bb7d27cc76a7d70cb8a9cec134e9",
+      "src/course_research/extension.py": "57f0a92ec4540e16b2b0475d78b7d1b3e7911f972d903dd7b128f7b50852aec7",
+      "src/course_research/depth.py": "a1345b75ad204ca7503d54a8bf5d148498716a98e15f9d86e66606e2e0ec1544",
+      "src/course_research/risk_budget.py": "7441d5f70237d028fa6485a476cd02ed6e5db74b721f8804ef5e218f3d9d6b1c",
+      "src/course_research/multi_asset.py": "d9252d020e084b4cee1f483aedb2479d8d47ff27e7a3dee8b92dd10f83597c74",
+      "src/course_research/licensed_data.py": "34e03a8f7bcc4dd7712e8209c3da0425124cf9c7058bb0162945dda354cd292c",
+      "src/course_research/evidence.py": "95c4a0fc75a035957dfcf1de6f114e99f463d03c4f09d552df7302829f22f4d4",
+      "src/course_research/portfolio.py": "89cb37f00bdbdced3827b18734fae3550f28f7ae49d44b6f560f5e5b01e25876",
+      "src/course_research/garch_box.py": "c4f5e1744a5e6707c8e472bad180bf58e17a990ae440ef32f03836a7e9331d00",
+      "src/course_research/depth_report.py": "6224bf693473bd2c061f0496a4328be41ee104106120c309da80036cff5a7449",
+      "src/course_research/depth_reuse.py": "c58ec35d17974bad0fc3c5e3fecb3e9ad94f2c2c1c2f8391a704d158ae9bc038",
+      "src/course_research/portfolio_input.py": "a5f58c816a638b587fd04b16a4c023527857a217e0cf6473915ef7d7e3d9d607",
+      "src/course_research/depth_input.py": "99e983dc3da5a873c46470e6f7f34a65499cc73930ad6152472055f6c3bf291a",
+      "src/course_research/depth_stats.py": "2660e34874c86f6a99c87d34422d6e8c122e9e88f05130fa05bc5b52bfb3eb50",
+      "src/course_research/reporting.py": "917ec32d3947b75dd47b43031907b73ddf4172cb7985381b2acf9b3ca342eef5",
+      "src/volatility_ml/models.py": "64b3ca1e3798d73891af6a4f076faad19be89983db1de6af6d143fbe202b7fe2",
+      "src/volatility_ml/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/volatility_ml/pipeline.py": "71b3b939cc9df86a17f2f666bd9f03d5b736508d368d79f339f16e1fb64c40e6",
+      "src/volatility_ml/garch.py": "fc25715297c52ca8f22791bc684f3ae882a328d9e3caab051ad4ef747836f575",
+      "src/volatility_ml/data.py": "f4869f4b8cf1cd21997c1c2fed1a1a1455785fa93fdd3627cb0cbd9553910427",
+      "configs/portfolio.json": "6a36e5e6dbf2da013686c1f8982285bc60118e34a55c772e31094d93f8b9ff23",
+      "configs/profondeur_retrospective.json": "c6c25cc24e116965fb77e8c2fb77706a151dd416a5d0ffc1884bb466fd406f01",
+      "configs/experiment.json": "a636e9e00ddc07e5c81a2e3351805ab4717b88a7622cee91d3c831b38a610dc8",
+      "configs/multi_asset.json": "9092d9cd5115ff4fd9667ed583ab7cd7470d5c3ff7f5787865c55383b3c75c0e",
+      "configs/profondeur.json": "4caf39b47bdc925a34e263f3b78b3c3749e1c21397d4363ed379108b2237d59a",
+      "tests/test_notebook_v2.py": "941ed240e1f1694d96101e7be589a690b7316b8328dc2260853e9e0bd0508c2d",
+      "tests/test_extension.py": "4922c71b5beae6a116da5cf7d876ec93dc51e9189ea0092785d15f242ccaccc1",
+      "tests/test_depth.py": "84ea65dec5ccd83838c1276db089bca486ab57a436b515b7ab0e2adb0054da02",
+      "tests/test_development.py": "e3519a9dc08a9cd0364e79126ad25812ebf4e1681db6657f908bdf778101738d",
+      "tests/test_original_data.py": "380ef143acd8ff7693b359a8a1b88c7b9577a50b03e2609b483be22b487a74b3",
+      "tests/test_portfolio.py": "d9a41c2ed4d45a3e0921b7f0647a1b185d6daa0d591e759016c41bc4df62a272",
+      "tests/test_consolidation.py": "2d85a6f3b70b3f98b81ae6f1b7b2bfd4397e686d74b75a98ece678ee1599bffc",
+      "tests/test_multi_asset.py": "ffd8827a952120ec334646de5b4f189e7f7b65deca514ab25c225e30935bf33b",
+      "tests/test_contract.py": "ab1a2cb722da964f41e664a541ef4bfaa7a02d67995c6ae50685b4f5efe919b3",
+      "tests/test_amplitude_shape.py": "cde619acf7ecad7b8c719b5c86d10c50f969eb05f3951575cbfa7f37bdee765a",
+      "tests/test_qlike_ridge.py": "cb5240dcf77f6f49a008e2bb100d56317c8819764d376358943e66fcc46e92fc",
+      "tests/test_reproduction_evidence.py": "de47b8fea3d1c07e7bb84f3c00992dcea641e53f39eee06669c072e885fc7531",
+      "tests/test_licensed_data.py": "a937c1ca087a15cdc6e0a2a0a50b7be67093f68f39269b4a53a38e674d4b5ced",
+      "tests/test_risk_budget.py": "ec503b10b4304af8507fa2c63cb4fa820a7695cf6110d2d7a46be330dcd67aa0"
+    },
+    "git_publication": {
+      "commit_scientifique": "2c1eebc32eda484a634a1230f02f7387ff5fc54b",
+      "branche": "revision/refonte-notebook-spx-v2",
+      "PR": "https://github.com/RynSi/sp500-volatility-ml-groupe/pull/4",
+      "main_verifiee_inchangee": "7daf33125f02e713c4a9dfa4d74f73263f236490",
+      "rendu_GitHub_notebook": {
+        "images": 22,
+        "images_chargees": 22,
+        "etat": "RENDU_VERIFIE_DANS_NAVIGATEUR"
+      },
+      "accord_integration": "Confirmation explicite dans le pop-up : Oui, j’autorise la fusion de la PR nº 4 dans main.",
+      "premiere_demande_refusee": "Aucun changement effectué ; absence d’accord explicite désormais levée."
+    }
+  }
+}
