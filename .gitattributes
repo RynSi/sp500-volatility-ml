@@ -1,0 +1,2 @@
+*.pdf binary
+src/volatility_ml/garch.py whitespace=-blank-at-eof
