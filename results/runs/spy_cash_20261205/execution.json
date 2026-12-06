@@ -1,0 +1,18 @@
+{
+  "status": "STARTED",
+  "utc": "2026-12-05T05:14:06.446020+00:00",
+  "git": "20edb314b8806459d7847434e868a9fee425dc33",
+  "source_sha256": {
+    "run.py": "5e672e6354a15699c7bf4c6dba844b7c0870a82bab1d8c10046890a066ed63df",
+    "configs/portfolio.json": "6a36e5e6dbf2da013686c1f8982285bc60118e34a55c772e31094d93f8b9ff23",
+    "src/course_research/portfolio.py": "7c16e614af3d57c0c71e6900c915dd66ca87a0aa84a39588a0540f74b47e7998",
+    "src/course_research/portfolio_input.py": "ec1cd3c389b0bf93d8271977db3cb40cbac750037dc40608b1725dd0ba28e086",
+    "src/course_research/evidence.py": "fb46d5eca3f3460f44cc1261909988540575e38e66c3181adec7f47425bc8afe",
+    "results/cles_historiques.json": "dcd30ebec4fc5339adc5c8e7bdf8551197e3ae1df3946ff708d42459be4c735b",
+    "results/reproduction_historique.json": "ef24a4ee9d377f8e5610a5cdd38fd5217e7b2c9339c254521c8e76948a00c57c"
+  },
+  "manifest_sha256": "32e00ad86848c3fa98d5bc5fbd7615f51b853ff28062db3e146ae6af455a7ea5",
+  "input_receipt_sha256": "8a5865d769810d04324b3369029baf7f2400dbfcb42bd4de755c330a0aa9d93a",
+  "invocation": "run.portfolio_study(manifest)",
+  "scope": "local"
+}

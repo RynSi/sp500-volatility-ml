@@ -1,0 +1,2225 @@
+{
+  "modeles": {
+    "ridge_h0": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ridge_h0_vix": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "log_vix_lag1"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ridge_no_signed": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ridge_h1": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ridge_h1_vix": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ridge_direct_h1_vix": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "direct",
+      "common_garch": false
+    },
+    "ols_h1_vix": {
+      "family": "ols",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "rf_h1_vix": {
+      "family": "rf",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "hgb_h1_vix": {
+      "family": "hgb",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ewma_calibrated": {
+      "family": "facteur",
+      "columns": [],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "vix_calibrated": {
+      "family": "facteur",
+      "columns": [
+        "log_vix_lag1"
+      ],
+      "offset": "vix_variance",
+      "common_garch": false
+    },
+    "garch": {
+      "family": "garch",
+      "columns": [],
+      "offset": "direct",
+      "common_garch": false
+    },
+    "ridge_direct_h1": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "direct",
+      "common_garch": false
+    },
+    "har_prix": {
+      "family": "ols",
+      "columns": [
+        "log_har1",
+        "log_har5",
+        "log_har22"
+      ],
+      "offset": "direct",
+      "common_garch": false
+    },
+    "har_vix": {
+      "family": "ols",
+      "columns": [
+        "log_har1",
+        "log_har5",
+        "log_har22",
+        "log_vix_lag1"
+      ],
+      "offset": "direct",
+      "common_garch": false
+    },
+    "ridge_qlike_prix": {
+      "family": "qlike",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ridge_qlike_vix": {
+      "family": "qlike",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ridge_no_signed_vix": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "log_vix_lag1"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ols_h1": {
+      "family": "ols",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "rf_h1": {
+      "family": "rf",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "hgb_h1": {
+      "family": "hgb",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "xgb_h1": {
+      "family": "xgb",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "xgb_h1_vix": {
+      "family": "xgb",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ridge_direct_commun": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "direct",
+      "common_garch": true
+    },
+    "ridge_direct_prix_commun": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "direct",
+      "common_garch": true
+    },
+    "ridge_ewma_prix_commun": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "ewma",
+      "common_garch": true
+    },
+    "ridge_ewma_vix_commun": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "ewma",
+      "common_garch": true
+    },
+    "ridge_garch_prix": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "garch_anchor",
+      "common_garch": true
+    },
+    "ridge_garch_vix": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "garch_anchor",
+      "common_garch": true
+    }
+  },
+  "non_applicables": {
+    "RV20, EWMA brute, VIX brut": "Références causales sans paramètre estimé. Aucune fenêtre à régler.",
+    "GARCH univarié, facteurs EWMA/VIX": "Contrats de référence distincts, sans variante VIX appariée.",
+    "H4": "Mélange de modèles et politique historique. L’essai isole la combinaison de fenêtres d’un modèle.",
+    "H13": "Nouvel ancrage VIX et mémoires supplémentaires, hors ablation de l’architecture comparable H0/H1.",
+    "Courbe implicite": "Contrat à cinq maturités distinctes. Les deux CSV du lot ne couvrent que SPX et VIX.",
+    "A20": "Fonction algébrique historiquement contrôlée, sans comparaison empirique homologuée."
+  },
+  "travaux": [
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|5|2023-01-03|vix_variance|annuelle|validation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "5",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2018-01-03",
+        "premiere_observation": "2018-01-03",
+        "derniere_observation": "2022-12-01",
+        "n": 1238,
+        "derniere_maturite": "2022-12-30",
+        "unite": "labels mûrs",
+        "sha256_train": "32b1e513e5ac7c6e1f0e01491dc1a424fbf32ba45a93e53a2543d27d622c74a4"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|5|2023-01-03|direct|annuelle|validation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "5",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2018-01-03",
+        "premiere_observation": "2018-01-03",
+        "derniere_observation": "2022-12-01",
+        "n": 1238,
+        "derniere_maturite": "2022-12-30",
+        "unite": "labels mûrs",
+        "sha256_train": "32b1e513e5ac7c6e1f0e01491dc1a424fbf32ba45a93e53a2543d27d622c74a4"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|5|2023-01-03|direct|annuelle|validation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "5",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2018-01-03",
+        "premiere_observation": "2018-01-03",
+        "derniere_observation": "2022-12-01",
+        "n": 1238,
+        "derniere_maturite": "2022-12-30",
+        "unite": "labels mûrs",
+        "sha256_train": "32b1e513e5ac7c6e1f0e01491dc1a424fbf32ba45a93e53a2543d27d622c74a4"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|5|2023-01-03|garch_filtre_depuis_train|annuelle|validation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "5",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2018-01-03",
+        "premiere_observation": "2018-01-03",
+        "derniere_observation": "2022-12-30",
+        "n": 1258,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "c6a61cb819325cff1486ed35b17d9ff081e0227b8aeb0776a425d82911924841"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|10|2023-01-03|vix_variance|annuelle|validation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "10",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2013-01-03",
+        "premiere_observation": "2013-01-03",
+        "derniere_observation": "2022-12-01",
+        "n": 2497,
+        "derniere_maturite": "2022-12-30",
+        "unite": "labels mûrs",
+        "sha256_train": "8bb48837ec8a707d9245cb12517e87212cbedaaf577d4d8750a4b79f7844b020"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|10|2023-01-03|direct|annuelle|validation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "10",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2013-01-03",
+        "premiere_observation": "2013-01-03",
+        "derniere_observation": "2022-12-01",
+        "n": 2497,
+        "derniere_maturite": "2022-12-30",
+        "unite": "labels mûrs",
+        "sha256_train": "8bb48837ec8a707d9245cb12517e87212cbedaaf577d4d8750a4b79f7844b020"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|10|2023-01-03|direct|annuelle|validation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "10",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2013-01-03",
+        "premiere_observation": "2013-01-03",
+        "derniere_observation": "2022-12-01",
+        "n": 2497,
+        "derniere_maturite": "2022-12-30",
+        "unite": "labels mûrs",
+        "sha256_train": "8bb48837ec8a707d9245cb12517e87212cbedaaf577d4d8750a4b79f7844b020"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|10|2023-01-03|garch_filtre_depuis_train|annuelle|validation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "10",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2013-01-03",
+        "premiere_observation": "2013-01-03",
+        "derniere_observation": "2022-12-30",
+        "n": 2517,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "b2aca79821d2356e7385ad07af33667970a9101379a576769b6764eab5af47ba"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|croissante|2023-01-03|vix_variance|annuelle|validation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "croissante",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2000-01-03",
+        "premiere_observation": "2000-03-29",
+        "derniere_observation": "2022-12-01",
+        "n": 5707,
+        "derniere_maturite": "2022-12-30",
+        "unite": "labels mûrs",
+        "sha256_train": "23f267e5bd086cefe1485948ef03c78d9639f0af2a9e81c1703c0bd691241770"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|croissante|2023-01-03|direct|annuelle|validation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "croissante",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2000-01-03",
+        "premiere_observation": "2000-03-29",
+        "derniere_observation": "2022-12-01",
+        "n": 5707,
+        "derniere_maturite": "2022-12-30",
+        "unite": "labels mûrs",
+        "sha256_train": "23f267e5bd086cefe1485948ef03c78d9639f0af2a9e81c1703c0bd691241770"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|croissante|2023-01-03|direct|annuelle|validation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "croissante",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2000-01-03",
+        "premiere_observation": "2000-03-29",
+        "derniere_observation": "2022-12-01",
+        "n": 5707,
+        "derniere_maturite": "2022-12-30",
+        "unite": "labels mûrs",
+        "sha256_train": "23f267e5bd086cefe1485948ef03c78d9639f0af2a9e81c1703c0bd691241770"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|croissante|2023-01-03|garch_filtre_depuis_train|annuelle|validation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "croissante",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2000-01-03",
+        "premiere_observation": "2000-01-04",
+        "derniere_observation": "2022-12-30",
+        "n": 5786,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "39541a95ed4103ab788cbc3aa1857365710f0158c85b2b06d0fb79b6ed4f914b"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|15|2023-01-03|vix_variance|annuelle|validation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "15",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2008-01-03",
+        "premiere_observation": "2008-01-03",
+        "derniere_observation": "2022-12-01",
+        "n": 3756,
+        "derniere_maturite": "2022-12-30",
+        "unite": "labels mûrs",
+        "sha256_train": "1db6b5327920db904f5a2cdac57176d9820322baf575c5f429a1eb7e62b0b0f6"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|15|2023-01-03|direct|annuelle|validation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "15",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2008-01-03",
+        "premiere_observation": "2008-01-03",
+        "derniere_observation": "2022-12-01",
+        "n": 3756,
+        "derniere_maturite": "2022-12-30",
+        "unite": "labels mûrs",
+        "sha256_train": "1db6b5327920db904f5a2cdac57176d9820322baf575c5f429a1eb7e62b0b0f6"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|15|2023-01-03|direct|annuelle|validation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "15",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2008-01-03",
+        "premiere_observation": "2008-01-03",
+        "derniere_observation": "2022-12-01",
+        "n": 3756,
+        "derniere_maturite": "2022-12-30",
+        "unite": "labels mûrs",
+        "sha256_train": "1db6b5327920db904f5a2cdac57176d9820322baf575c5f429a1eb7e62b0b0f6"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|15|2023-01-03|garch_filtre_depuis_train|annuelle|validation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "15",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2008-01-03",
+        "premiere_observation": "2008-01-03",
+        "derniere_observation": "2022-12-30",
+        "n": 3776,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "5f2feeaa3a5c6e82fa12e6919a2d48aaacde2f422ed5b63ce3811782651e489f"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|20|2023-01-03|vix_variance|annuelle|validation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "20",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2003-01-03",
+        "premiere_observation": "2003-01-03",
+        "derniere_observation": "2022-12-01",
+        "n": 5014,
+        "derniere_maturite": "2022-12-30",
+        "unite": "labels mûrs",
+        "sha256_train": "061ca9854c283f76f2f5870b5a72a74e83b237fd9a18e71c173e6b31d85aa806"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|20|2023-01-03|direct|annuelle|validation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "20",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2003-01-03",
+        "premiere_observation": "2003-01-03",
+        "derniere_observation": "2022-12-01",
+        "n": 5014,
+        "derniere_maturite": "2022-12-30",
+        "unite": "labels mûrs",
+        "sha256_train": "061ca9854c283f76f2f5870b5a72a74e83b237fd9a18e71c173e6b31d85aa806"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|20|2023-01-03|direct|annuelle|validation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "20",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2003-01-03",
+        "premiere_observation": "2003-01-03",
+        "derniere_observation": "2022-12-01",
+        "n": 5014,
+        "derniere_maturite": "2022-12-30",
+        "unite": "labels mûrs",
+        "sha256_train": "061ca9854c283f76f2f5870b5a72a74e83b237fd9a18e71c173e6b31d85aa806"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|20|2023-01-03|garch_filtre_depuis_train|annuelle|validation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "20",
+      "frequency": "annuelle",
+      "phase": "validation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2003-01-03",
+        "premiere_observation": "2003-01-03",
+        "derniere_observation": "2022-12-30",
+        "n": 5034,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "f2654c3e1b666dbc92ac2cc0144fb6280bbc2b4c6b79b55e60c531afd5f6e03a"
+      },
+      "cut": "2023-01-03",
+      "n_origins": 12,
+      "origins_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|5|2024-01-02|vix_variance|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "5",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2019-01-02",
+        "premiere_observation": "2019-01-02",
+        "derniere_observation": "2023-11-30",
+        "n": 1238,
+        "derniere_maturite": "2023-12-29",
+        "unite": "labels mûrs",
+        "sha256_train": "69422bd3a9c3d509c81049532f2ff2cf1de69faa3acd04d1833dec01f94ab9dc"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|5|2024-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "5",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2019-01-02",
+        "premiere_observation": "2019-01-02",
+        "derniere_observation": "2023-11-30",
+        "n": 1238,
+        "derniere_maturite": "2023-12-29",
+        "unite": "labels mûrs",
+        "sha256_train": "69422bd3a9c3d509c81049532f2ff2cf1de69faa3acd04d1833dec01f94ab9dc"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|5|2024-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "5",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2019-01-02",
+        "premiere_observation": "2019-01-02",
+        "derniere_observation": "2023-11-30",
+        "n": 1238,
+        "derniere_maturite": "2023-12-29",
+        "unite": "labels mûrs",
+        "sha256_train": "69422bd3a9c3d509c81049532f2ff2cf1de69faa3acd04d1833dec01f94ab9dc"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|5|2024-01-02|garch_filtre_depuis_train|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "5",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2019-01-02",
+        "premiere_observation": "2019-01-02",
+        "derniere_observation": "2023-12-29",
+        "n": 1258,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "8e76ac7dabd45d41cdd84a320d40341de5e576d14ac11b3200947c3444eb6b67"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|10|2024-01-02|vix_variance|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "10",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2014-01-02",
+        "premiere_observation": "2014-01-02",
+        "derniere_observation": "2023-11-30",
+        "n": 2496,
+        "derniere_maturite": "2023-12-29",
+        "unite": "labels mûrs",
+        "sha256_train": "a974e3d7670fff8cbdcee5800aed35c1b1c79c0c882d40e0f25b684b31a66a56"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|10|2024-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "10",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2014-01-02",
+        "premiere_observation": "2014-01-02",
+        "derniere_observation": "2023-11-30",
+        "n": 2496,
+        "derniere_maturite": "2023-12-29",
+        "unite": "labels mûrs",
+        "sha256_train": "a974e3d7670fff8cbdcee5800aed35c1b1c79c0c882d40e0f25b684b31a66a56"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|10|2024-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "10",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2014-01-02",
+        "premiere_observation": "2014-01-02",
+        "derniere_observation": "2023-11-30",
+        "n": 2496,
+        "derniere_maturite": "2023-12-29",
+        "unite": "labels mûrs",
+        "sha256_train": "a974e3d7670fff8cbdcee5800aed35c1b1c79c0c882d40e0f25b684b31a66a56"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|10|2024-01-02|garch_filtre_depuis_train|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "10",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2014-01-02",
+        "premiere_observation": "2014-01-02",
+        "derniere_observation": "2023-12-29",
+        "n": 2516,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "c5fe4e7eaa9dc3f8a1baa8764db645180fbd20b96e1dbc51bf1eeb76e5188720"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|croissante|2024-01-02|vix_variance|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "croissante",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2000-01-03",
+        "premiere_observation": "2000-03-29",
+        "derniere_observation": "2023-11-30",
+        "n": 5957,
+        "derniere_maturite": "2023-12-29",
+        "unite": "labels mûrs",
+        "sha256_train": "f506f7647665eefc1cdd61c9aad665371f1496e233f93673f24b047cd65f2bfb"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|croissante|2024-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "croissante",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2000-01-03",
+        "premiere_observation": "2000-03-29",
+        "derniere_observation": "2023-11-30",
+        "n": 5957,
+        "derniere_maturite": "2023-12-29",
+        "unite": "labels mûrs",
+        "sha256_train": "f506f7647665eefc1cdd61c9aad665371f1496e233f93673f24b047cd65f2bfb"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|croissante|2024-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "croissante",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2000-01-03",
+        "premiere_observation": "2000-03-29",
+        "derniere_observation": "2023-11-30",
+        "n": 5957,
+        "derniere_maturite": "2023-12-29",
+        "unite": "labels mûrs",
+        "sha256_train": "f506f7647665eefc1cdd61c9aad665371f1496e233f93673f24b047cd65f2bfb"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|croissante|2024-01-02|garch_filtre_depuis_train|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "croissante",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2000-01-03",
+        "premiere_observation": "2000-01-04",
+        "derniere_observation": "2023-12-29",
+        "n": 6036,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "9cbabd52d5635f528136a2bd03d936081f13c76c334a63259b0f2b629247fe66"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|15|2024-01-02|vix_variance|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "15",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2009-01-02",
+        "premiere_observation": "2009-01-02",
+        "derniere_observation": "2023-11-30",
+        "n": 3754,
+        "derniere_maturite": "2023-12-29",
+        "unite": "labels mûrs",
+        "sha256_train": "62c31e0efd9ea351f44909fe467b309391eb1c17b20a009344214ecf0ca6e1d1"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|15|2024-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "15",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2009-01-02",
+        "premiere_observation": "2009-01-02",
+        "derniere_observation": "2023-11-30",
+        "n": 3754,
+        "derniere_maturite": "2023-12-29",
+        "unite": "labels mûrs",
+        "sha256_train": "62c31e0efd9ea351f44909fe467b309391eb1c17b20a009344214ecf0ca6e1d1"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|15|2024-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "15",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2009-01-02",
+        "premiere_observation": "2009-01-02",
+        "derniere_observation": "2023-11-30",
+        "n": 3754,
+        "derniere_maturite": "2023-12-29",
+        "unite": "labels mûrs",
+        "sha256_train": "62c31e0efd9ea351f44909fe467b309391eb1c17b20a009344214ecf0ca6e1d1"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|15|2024-01-02|garch_filtre_depuis_train|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "15",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2009-01-02",
+        "premiere_observation": "2009-01-02",
+        "derniere_observation": "2023-12-29",
+        "n": 3774,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "3c0b88188d40b98a883d93a786ee4212cc7ca747ef7324713b2c34e5684844b5"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|20|2024-01-02|vix_variance|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "20",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2004-01-02",
+        "premiere_observation": "2004-01-02",
+        "derniere_observation": "2023-11-30",
+        "n": 5013,
+        "derniere_maturite": "2023-12-29",
+        "unite": "labels mûrs",
+        "sha256_train": "0914cf42cb251dbb107a75c55893603bbcf2ceaaa7c80255fdbcfc17b698fc57"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|20|2024-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "20",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2004-01-02",
+        "premiere_observation": "2004-01-02",
+        "derniere_observation": "2023-11-30",
+        "n": 5013,
+        "derniere_maturite": "2023-12-29",
+        "unite": "labels mûrs",
+        "sha256_train": "0914cf42cb251dbb107a75c55893603bbcf2ceaaa7c80255fdbcfc17b698fc57"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|20|2024-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "20",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2004-01-02",
+        "premiere_observation": "2004-01-02",
+        "derniere_observation": "2023-11-30",
+        "n": 5013,
+        "derniere_maturite": "2023-12-29",
+        "unite": "labels mûrs",
+        "sha256_train": "0914cf42cb251dbb107a75c55893603bbcf2ceaaa7c80255fdbcfc17b698fc57"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|20|2024-01-02|garch_filtre_depuis_train|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "20",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2004-01-02",
+        "premiere_observation": "2004-01-02",
+        "derniere_observation": "2023-12-29",
+        "n": 5033,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "52a8d98363f4025388c5ea84091aec11b0510ab2a88f6ad1349475529c776d35"
+      },
+      "cut": "2024-01-02",
+      "n_origins": 252,
+      "origins_sha256": "02883e4ef508f8265ebb1644b53e08ccf86f954586875b86701c924238f69e57",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|5|2025-01-02|vix_variance|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "5",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2020-01-02",
+        "premiere_observation": "2020-01-02",
+        "derniere_observation": "2024-12-02",
+        "n": 1238,
+        "derniere_maturite": "2024-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "05cf6cf0fdd4aba6852ddd81d18dcf67b4a2fda38ae6a4f039699c767a1a05b3"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|5|2025-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "5",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2020-01-02",
+        "premiere_observation": "2020-01-02",
+        "derniere_observation": "2024-12-02",
+        "n": 1238,
+        "derniere_maturite": "2024-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "05cf6cf0fdd4aba6852ddd81d18dcf67b4a2fda38ae6a4f039699c767a1a05b3"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|5|2025-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "5",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2020-01-02",
+        "premiere_observation": "2020-01-02",
+        "derniere_observation": "2024-12-02",
+        "n": 1238,
+        "derniere_maturite": "2024-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "05cf6cf0fdd4aba6852ddd81d18dcf67b4a2fda38ae6a4f039699c767a1a05b3"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|5|2025-01-02|garch_filtre_depuis_train|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "5",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2020-01-02",
+        "premiere_observation": "2020-01-02",
+        "derniere_observation": "2024-12-31",
+        "n": 1258,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "5d9e6b851efacc64d597ab3ee6e30af771bc2710720a5cf32e302fa9e6073f9b"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|10|2025-01-02|vix_variance|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "10",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2015-01-02",
+        "premiere_observation": "2015-01-02",
+        "derniere_observation": "2024-12-02",
+        "n": 2496,
+        "derniere_maturite": "2024-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "15f405fdcd2baffd091bdab8b8912f9863a150f36dd7a2dc64dccffda263e49a"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|10|2025-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "10",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2015-01-02",
+        "premiere_observation": "2015-01-02",
+        "derniere_observation": "2024-12-02",
+        "n": 2496,
+        "derniere_maturite": "2024-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "15f405fdcd2baffd091bdab8b8912f9863a150f36dd7a2dc64dccffda263e49a"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|10|2025-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "10",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2015-01-02",
+        "premiere_observation": "2015-01-02",
+        "derniere_observation": "2024-12-02",
+        "n": 2496,
+        "derniere_maturite": "2024-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "15f405fdcd2baffd091bdab8b8912f9863a150f36dd7a2dc64dccffda263e49a"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|10|2025-01-02|garch_filtre_depuis_train|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "10",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2015-01-02",
+        "premiere_observation": "2015-01-02",
+        "derniere_observation": "2024-12-31",
+        "n": 2516,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "d4c0c100af851245f6f894e275e5d494d7e1cbd07f82d342c034cbdf7b7bfa4d"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|croissante|2025-01-02|vix_variance|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "croissante",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2000-01-03",
+        "premiere_observation": "2000-03-29",
+        "derniere_observation": "2024-12-02",
+        "n": 6209,
+        "derniere_maturite": "2024-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "4f1c4f95a0eb4ccb700bf4640ca1b089673820039016661f7eb72cc94f127118"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|croissante|2025-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "croissante",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2000-01-03",
+        "premiere_observation": "2000-03-29",
+        "derniere_observation": "2024-12-02",
+        "n": 6209,
+        "derniere_maturite": "2024-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "4f1c4f95a0eb4ccb700bf4640ca1b089673820039016661f7eb72cc94f127118"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|croissante|2025-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "croissante",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2000-01-03",
+        "premiere_observation": "2000-03-29",
+        "derniere_observation": "2024-12-02",
+        "n": 6209,
+        "derniere_maturite": "2024-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "4f1c4f95a0eb4ccb700bf4640ca1b089673820039016661f7eb72cc94f127118"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|croissante|2025-01-02|garch_filtre_depuis_train|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "croissante",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2000-01-03",
+        "premiere_observation": "2000-01-04",
+        "derniere_observation": "2024-12-31",
+        "n": 6288,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "e96bfe3a8175b1ae4a2920b44f580e105cab813a9f4833a63317b53e13e55d11"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|15|2025-01-02|vix_variance|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "15",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2010-01-02",
+        "premiere_observation": "2010-01-04",
+        "derniere_observation": "2024-12-02",
+        "n": 3754,
+        "derniere_maturite": "2024-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "5f27a17e593986f48ef56ee93c5513f5d87284d7c406b2e979b8012549659032"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|15|2025-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "15",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2010-01-02",
+        "premiere_observation": "2010-01-04",
+        "derniere_observation": "2024-12-02",
+        "n": 3754,
+        "derniere_maturite": "2024-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "5f27a17e593986f48ef56ee93c5513f5d87284d7c406b2e979b8012549659032"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|15|2025-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "15",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2010-01-02",
+        "premiere_observation": "2010-01-04",
+        "derniere_observation": "2024-12-02",
+        "n": 3754,
+        "derniere_maturite": "2024-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "5f27a17e593986f48ef56ee93c5513f5d87284d7c406b2e979b8012549659032"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|15|2025-01-02|garch_filtre_depuis_train|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "15",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2010-01-02",
+        "premiere_observation": "2010-01-04",
+        "derniere_observation": "2024-12-31",
+        "n": 3774,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "9760859ce6b01132de5c53c6ca81f619743619e11819cfdf24e5d1a256bc4f07"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|20|2025-01-02|vix_variance|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "20",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2005-01-02",
+        "premiere_observation": "2005-01-03",
+        "derniere_observation": "2024-12-02",
+        "n": 5013,
+        "derniere_maturite": "2024-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "5685b17e335a00c9843e6d6cacfea157b58a1e9ffd0f594cd652ae867e937ba6"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|20|2025-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "20",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2005-01-02",
+        "premiere_observation": "2005-01-03",
+        "derniere_observation": "2024-12-02",
+        "n": 5013,
+        "derniere_maturite": "2024-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "5685b17e335a00c9843e6d6cacfea157b58a1e9ffd0f594cd652ae867e937ba6"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|20|2025-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "20",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2005-01-02",
+        "premiere_observation": "2005-01-03",
+        "derniere_observation": "2024-12-02",
+        "n": 5013,
+        "derniere_maturite": "2024-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "5685b17e335a00c9843e6d6cacfea157b58a1e9ffd0f594cd652ae867e937ba6"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|20|2025-01-02|garch_filtre_depuis_train|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "20",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2005-01-02",
+        "premiere_observation": "2005-01-03",
+        "derniere_observation": "2024-12-31",
+        "n": 5033,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "6c1c1097db2d8b9d58a099ad732113b85510888691d5e0ed12c48af30909797c"
+      },
+      "cut": "2025-01-02",
+      "n_origins": 250,
+      "origins_sha256": "dabb02e2dceb582cdbcb91a2c8d2dde48d4cd53679019f0758db3b0c0fd07584",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|5|2026-01-02|vix_variance|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "5",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2021-01-02",
+        "premiere_observation": "2021-01-04",
+        "derniere_observation": "2025-12-02",
+        "n": 1235,
+        "derniere_maturite": "2025-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "8432fa09854006463786b29b4a5397c6fd2d9ef83937aae893ac1af746423ac3"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|5|2026-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "5",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2021-01-02",
+        "premiere_observation": "2021-01-04",
+        "derniere_observation": "2025-12-02",
+        "n": 1235,
+        "derniere_maturite": "2025-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "8432fa09854006463786b29b4a5397c6fd2d9ef83937aae893ac1af746423ac3"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|5|2026-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "5",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2021-01-02",
+        "premiere_observation": "2021-01-04",
+        "derniere_observation": "2025-12-02",
+        "n": 1235,
+        "derniere_maturite": "2025-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "8432fa09854006463786b29b4a5397c6fd2d9ef83937aae893ac1af746423ac3"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|5|2026-01-02|garch_filtre_depuis_train|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "5",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2021-01-02",
+        "premiere_observation": "2021-01-04",
+        "derniere_observation": "2025-12-31",
+        "n": 1255,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "7e6d5ab8d8be848a28f94d3983da4b784b6070b17f3f374b636fc2a0419b9117"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|10|2026-01-02|vix_variance|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "10",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2016-01-02",
+        "premiere_observation": "2016-01-04",
+        "derniere_observation": "2025-12-02",
+        "n": 2494,
+        "derniere_maturite": "2025-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "445c7f1b678a56ff462e942b02e4ada97111dfd78c0a517f9bbaa80c2f0a5b96"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|10|2026-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "10",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2016-01-02",
+        "premiere_observation": "2016-01-04",
+        "derniere_observation": "2025-12-02",
+        "n": 2494,
+        "derniere_maturite": "2025-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "445c7f1b678a56ff462e942b02e4ada97111dfd78c0a517f9bbaa80c2f0a5b96"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|10|2026-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "10",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2016-01-02",
+        "premiere_observation": "2016-01-04",
+        "derniere_observation": "2025-12-02",
+        "n": 2494,
+        "derniere_maturite": "2025-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "445c7f1b678a56ff462e942b02e4ada97111dfd78c0a517f9bbaa80c2f0a5b96"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|10|2026-01-02|garch_filtre_depuis_train|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "10",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2016-01-02",
+        "premiere_observation": "2016-01-04",
+        "derniere_observation": "2025-12-31",
+        "n": 2514,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "d168ae5dd444a337da7336beaf503da5d3c5baa2d1df0d780e6ad6c02f362468"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|croissante|2026-01-02|vix_variance|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "croissante",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2000-01-03",
+        "premiere_observation": "2000-03-29",
+        "derniere_observation": "2025-12-02",
+        "n": 6459,
+        "derniere_maturite": "2025-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "d1748a4bd29d59f2c41069d2f25d0a714666926a90fdc3a7fe648c7fcf1ce987"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|croissante|2026-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "croissante",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2000-01-03",
+        "premiere_observation": "2000-03-29",
+        "derniere_observation": "2025-12-02",
+        "n": 6459,
+        "derniere_maturite": "2025-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "d1748a4bd29d59f2c41069d2f25d0a714666926a90fdc3a7fe648c7fcf1ce987"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|croissante|2026-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "croissante",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2000-01-03",
+        "premiere_observation": "2000-03-29",
+        "derniere_observation": "2025-12-02",
+        "n": 6459,
+        "derniere_maturite": "2025-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "d1748a4bd29d59f2c41069d2f25d0a714666926a90fdc3a7fe648c7fcf1ce987"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|croissante|2026-01-02|garch_filtre_depuis_train|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "croissante",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2000-01-03",
+        "premiere_observation": "2000-01-04",
+        "derniere_observation": "2025-12-31",
+        "n": 6538,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "d7b482b333173b6229670179c86d1dcc61365c4a8d7555c23062cac1e283bbe9"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|15|2026-01-02|vix_variance|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "15",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2011-01-02",
+        "premiere_observation": "2011-01-03",
+        "derniere_observation": "2025-12-02",
+        "n": 3752,
+        "derniere_maturite": "2025-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "c7215d629de16a91d5b565194bb64e60532bfe8a90a4585a91c5cd3cdf1a5618"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|15|2026-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "15",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2011-01-02",
+        "premiere_observation": "2011-01-03",
+        "derniere_observation": "2025-12-02",
+        "n": 3752,
+        "derniere_maturite": "2025-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "c7215d629de16a91d5b565194bb64e60532bfe8a90a4585a91c5cd3cdf1a5618"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|15|2026-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "15",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2011-01-02",
+        "premiere_observation": "2011-01-03",
+        "derniere_observation": "2025-12-02",
+        "n": 3752,
+        "derniere_maturite": "2025-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "c7215d629de16a91d5b565194bb64e60532bfe8a90a4585a91c5cd3cdf1a5618"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|15|2026-01-02|garch_filtre_depuis_train|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "15",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2011-01-02",
+        "premiere_observation": "2011-01-03",
+        "derniere_observation": "2025-12-31",
+        "n": 3772,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "b60618cafae55bb52f5301c1921a206f6138333701c17df94a64dd319e8dd62e"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|vix_calibrated|20|2026-01-02|vix_variance|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "vix_calibrated",
+      "window": "20",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "vix_variance",
+      "support": {
+        "debut_theorique": "2006-01-02",
+        "premiere_observation": "2006-01-03",
+        "derniere_observation": "2025-12-02",
+        "n": 5011,
+        "derniere_maturite": "2025-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "61aa8302f3a8f046a93cc11a4dc9a155250cc6a9cedc1878d229c27cdf5eb5e2"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|ridge_direct_h1_vix|20|2026-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "ridge_direct_h1_vix",
+      "window": "20",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2006-01-02",
+        "premiere_observation": "2006-01-03",
+        "derniere_observation": "2025-12-02",
+        "n": 5011,
+        "derniere_maturite": "2025-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "61aa8302f3a8f046a93cc11a4dc9a155250cc6a9cedc1878d229c27cdf5eb5e2"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|har_vix|20|2026-01-02|direct|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "har_vix",
+      "window": "20",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "direct",
+      "support": {
+        "debut_theorique": "2006-01-02",
+        "premiere_observation": "2006-01-03",
+        "derniere_observation": "2025-12-02",
+        "n": 5011,
+        "derniere_maturite": "2025-12-31",
+        "unite": "labels mûrs",
+        "sha256_train": "61aa8302f3a8f046a93cc11a4dc9a155250cc6a9cedc1878d229c27cdf5eb5e2"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    },
+    {
+      "key": "98ccc43fe87a6764128bcd8910ea2dda933b9f75e7e0b1cf5f1abe5f3fbbf242|20261206_profondeur_spx_vix_reconstruit_etendu|etendu|garch|20|2026-01-02|garch_filtre_depuis_train|annuelle|evaluation",
+      "stage": "etendu",
+      "model": "garch",
+      "window": "20",
+      "frequency": "annuelle",
+      "phase": "evaluation",
+      "anchor": "garch_filtre_depuis_train",
+      "support": {
+        "debut_theorique": "2006-01-02",
+        "premiere_observation": "2006-01-03",
+        "derniere_observation": "2025-12-31",
+        "n": 5031,
+        "derniere_maturite": null,
+        "unite": "rendements de vraisemblance",
+        "sha256_train": "c206e634a7ecc46d28652d3b3368d598e91c9f925b24d4826f75dbd5a7da59bf"
+      },
+      "cut": "2026-01-02",
+      "n_origins": 209,
+      "origins_sha256": "c06d3c83f082dd34f63fb1fb904c6db8052b37bc8a8d77e6efcffaf75383dcd7",
+      "etat": "NON_COMMENCE",
+      "ajustements_attendus": 1
+    }
+  ],
+  "fixes": [
+    "rv20",
+    "ewma",
+    "vix_raw"
+  ],
+  "contrastes": [
+    "etendu:vix_calibrated:5>10",
+    "etendu:vix_calibrated:5>croissante",
+    "etendu:vix_calibrated:10>croissante",
+    "etendu:vix_calibrated:5>15",
+    "etendu:vix_calibrated:10>15",
+    "etendu:vix_calibrated:5>20",
+    "etendu:vix_calibrated:10>20",
+    "etendu:ridge_direct_h1_vix:5>10",
+    "etendu:ridge_direct_h1_vix:5>croissante",
+    "etendu:ridge_direct_h1_vix:10>croissante",
+    "etendu:ridge_direct_h1_vix:5>15",
+    "etendu:ridge_direct_h1_vix:10>15",
+    "etendu:ridge_direct_h1_vix:5>20",
+    "etendu:ridge_direct_h1_vix:10>20",
+    "etendu:har_vix:5>10",
+    "etendu:har_vix:5>croissante",
+    "etendu:har_vix:10>croissante",
+    "etendu:har_vix:5>15",
+    "etendu:har_vix:10>15",
+    "etendu:har_vix:5>20",
+    "etendu:har_vix:10>20",
+    "etendu:garch:5>10",
+    "etendu:garch:5>croissante",
+    "etendu:garch:10>croissante",
+    "etendu:garch:5>15",
+    "etendu:garch:10>15",
+    "etendu:garch:5>20",
+    "etendu:garch:10>20"
+  ],
+  "previsions_combinees": []
+}

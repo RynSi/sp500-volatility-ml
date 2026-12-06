@@ -1,0 +1,1 @@
+{"etat": "VALIDE", "archive": "results/runs/20261206_refonte_v2/cli_vix_reconstruit", "compteurs": {"attendus": 80, "nouveaux_valides": 80, "reutilisations": 0, "facteurs_analytiques": 20, "garch_valides_incluant_ancres": 20, "estimateurs_fits_sans_facteurs": 60, "echecs": 0, "bloques": 0}}

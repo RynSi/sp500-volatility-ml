@@ -1,0 +1,3629 @@
+{
+  "etat": "VALIDE",
+  "cles": {
+    "n_daily": 711,
+    "n_main": 35,
+    "daily_sha256": "37253a88a04872420163b4369238f15bf7debc2d89526c19500ca6e1149dd80d",
+    "main_sha256": "5249d6c2eb86292058dd1357d1b0ac199b3513be68d387e9d36cea3f768e742f"
+  },
+  "validation": {
+    "n": 12,
+    "origines_sha256": "b764033b527cd2808f3151733ea6c06434b1e7adee515f266f9b52fb1db22c6c",
+    "choix": {
+      "ridge_h0": null,
+      "ridge_h0_vix": null,
+      "ridge_no_signed": null,
+      "ridge_h1": null,
+      "ridge_h1_vix": null,
+      "ridge_direct_h1_vix": null,
+      "ols_h1_vix": null,
+      "rf_h1_vix": null,
+      "hgb_h1_vix": null,
+      "ewma_calibrated": null,
+      "vix_calibrated": null,
+      "garch": null,
+      "ridge_direct_h1": null,
+      "har_prix": null,
+      "har_vix": null,
+      "ridge_qlike_prix": null,
+      "ridge_qlike_vix": null,
+      "ridge_no_signed_vix": null,
+      "ols_h1": null,
+      "rf_h1": null,
+      "hgb_h1": null,
+      "xgb_h1": null,
+      "xgb_h1_vix": null,
+      "ridge_direct_commun": null,
+      "ridge_direct_prix_commun": null,
+      "ridge_ewma_prix_commun": null,
+      "ridge_ewma_vix_commun": null,
+      "ridge_garch_prix": null,
+      "ridge_garch_vix": null
+    },
+    "scores": {
+      "vix_calibrated:5": {
+        "QLIKE": 0.19865935673507837,
+        "MAE": 6.455748035823386e-05,
+        "RMSE": 7.338117961959991e-05,
+        "R2": -8.023494389499609,
+        "R2_vs_EWMA": -17.986125063521538,
+        "ann_MAE_pp": 5.134350661964433,
+        "calibration_ratio": 1.9601753992289535,
+        "moyenne_variance_prevue": 0.00013179257137397462,
+        "moyenne_variance_observee": 6.723509101574074e-05,
+        "erreur_signee_prevision_moins_observation": 6.455748035823386e-05,
+        "ecart_type_variance_prevue": 4.6811910116104214e-05,
+        "ecart_type_variance_observee": 2.4428528801136082e-05,
+        "sous_estimations": 0,
+        "pire_ratio_observation_prevision": null
+      },
+      "ridge_direct_h1_vix:5": {
+        "QLIKE": 0.2118182188034309,
+        "MAE": 6.474655301227755e-05,
+        "RMSE": 7.178475191630139e-05,
+        "R2": -7.635147942728812,
+        "R2_vs_EWMA": -17.169014320377002,
+        "ann_MAE_pp": 5.23316231814622,
+        "calibration_ratio": 1.9629875119395528,
+        "moyenne_variance_prevue": 0.0001319816440280183,
+        "moyenne_variance_observee": 6.723509101574074e-05,
+        "erreur_signee_prevision_moins_observation": 6.474655301227755e-05,
+        "ecart_type_variance_prevue": 3.8728762204246244e-05,
+        "ecart_type_variance_observee": 2.4428528801136082e-05,
+        "sous_estimations": 0,
+        "pire_ratio_observation_prevision": null
+      },
+      "har_vix:5": {
+        "QLIKE": 0.18923493791837184,
+        "MAE": 6.152897768895812e-05,
+        "RMSE": 7.101026175221308e-05,
+        "R2": -7.449822808252662,
+        "R2_vs_EWMA": -16.779076007269317,
+        "ann_MAE_pp": 4.911603089466438,
+        "calibration_ratio": 1.915131916376127,
+        "moyenne_variance_prevue": 0.00012876406870469887,
+        "moyenne_variance_observee": 6.723509101574074e-05,
+        "erreur_signee_prevision_moins_observation": 6.152897768895812e-05,
+        "ecart_type_variance_prevue": 4.5796218981050666e-05,
+        "ecart_type_variance_observee": 2.4428528801136082e-05,
+        "sous_estimations": 0,
+        "pire_ratio_observation_prevision": null
+      },
+      "garch:5": {
+        "QLIKE": 0.1377522245309099,
+        "MAE": 4.18119625546465e-05,
+        "RMSE": 4.694966790096669e-05,
+        "R2": -2.6937748857507113,
+        "R2_vs_EWMA": -6.7719859857137905,
+        "ann_MAE_pp": 3.6798029864189417,
+        "calibration_ratio": 1.6218770871427495,
+        "moyenne_variance_prevue": 0.00010904705357038724,
+        "moyenne_variance_observee": 6.723509101574074e-05,
+        "erreur_signee_prevision_moins_observation": 4.18119625546465e-05,
+        "ecart_type_variance_prevue": 2.2589364089129153e-05,
+        "ecart_type_variance_observee": 2.4428528801136082e-05,
+        "sous_estimations": 0,
+        "pire_ratio_observation_prevision": null
+      },
+      "vix_calibrated:10": {
+        "QLIKE": 0.10940125162881942,
+        "MAE": 3.906558777282421e-05,
+        "RMSE": 4.776376495046677e-05,
+        "R2": -2.8229839952604716,
+        "R2_vs_EWMA": -7.043851873429448,
+        "ann_MAE_pp": 3.305465068038471,
+        "calibration_ratio": 1.581029744775364,
+        "moyenne_variance_prevue": 0.00010630067878856494,
+        "moyenne_variance_observee": 6.723509101574074e-05,
+        "erreur_signee_prevision_moins_observation": 3.906558777282421e-05,
+        "ecart_type_variance_prevue": 3.7757346782550285e-05,
+        "ecart_type_variance_observee": 2.4428528801136082e-05,
+        "sous_estimations": 0,
+        "pire_ratio_observation_prevision": null
+      },
+      "ridge_direct_h1_vix:10": {
+        "QLIKE": 0.11195077819797371,
+        "MAE": 3.8595531370657875e-05,
+        "RMSE": 4.5415721492557455e-05,
+        "R2": -2.456350771052749,
+        "R2_vs_EWMA": -6.2724274178050035,
+        "ann_MAE_pp": 3.328101416936139,
+        "calibration_ratio": 1.5740385085761555,
+        "moyenne_variance_prevue": 0.00010583062238639861,
+        "moyenne_variance_observee": 6.723509101574074e-05,
+        "erreur_signee_prevision_moins_observation": 3.8595531370657875e-05,
+        "ecart_type_variance_prevue": 3.3030198307889906e-05,
+        "ecart_type_variance_observee": 2.4428528801136082e-05,
+        "sous_estimations": 0,
+        "pire_ratio_observation_prevision": null
+      },
+      "har_vix:10": {
+        "QLIKE": 0.10630036351110915,
+        "MAE": 3.791500419805044e-05,
+        "RMSE": 4.7708707854219736e-05,
+        "R2": -2.814175598899878,
+        "R2_vs_EWMA": -7.025318331135022,
+        "ann_MAE_pp": 3.201461769505476,
+        "calibration_ratio": 1.563916901505703,
+        "moyenne_variance_prevue": 0.00010515009521379119,
+        "moyenne_variance_observee": 6.723509101574074e-05,
+        "erreur_signee_prevision_moins_observation": 3.791500419805044e-05,
+        "ecart_type_variance_prevue": 3.844284834441883e-05,
+        "ecart_type_variance_observee": 2.4428528801136082e-05,
+        "sous_estimations": 0,
+        "pire_ratio_observation_prevision": null
+      },
+      "garch:10": {
+        "QLIKE": 0.05620958740322285,
+        "MAE": 2.3758468623212272e-05,
+        "RMSE": 2.5948642258557033e-05,
+        "R2": -0.12832614697648403,
+        "R2_vs_EWMA": -1.3740848516363822,
+        "ann_MAE_pp": 2.1971423097976768,
+        "calibration_ratio": 1.24168062923355,
+        "moyenne_variance_prevue": 8.348451011899997e-05,
+        "moyenne_variance_observee": 6.723509101574074e-05,
+        "erreur_signee_prevision_moins_observation": 1.6249419103259228e-05,
+        "ecart_type_variance_prevue": 1.886332386072329e-05,
+        "ecart_type_variance_observee": 2.4428528801136082e-05,
+        "sous_estimations": 2,
+        "pire_ratio_observation_prevision": 1.2975911957898276
+      },
+      "vix_calibrated:croissante": {
+        "QLIKE": 0.09016471287817607,
+        "MAE": 3.380015313699456e-05,
+        "RMSE": 4.1992904835304556e-05,
+        "R2": -1.9549981302408752,
+        "R2_vs_EWMA": -5.217542965229987,
+        "ann_MAE_pp": 2.8992086328283535,
+        "calibration_ratio": 1.4917318267260258,
+        "moyenne_variance_prevue": 0.00010029672514100153,
+        "moyenne_variance_observee": 6.723509101574074e-05,
+        "erreur_signee_prevision_moins_observation": 3.30616341252608e-05,
+        "ecart_type_variance_prevue": 3.56247794036692e-05,
+        "ecart_type_variance_observee": 2.4428528801136082e-05,
+        "sous_estimations": 1,
+        "pire_ratio_observation_prevision": 1.040587859342767
+      },
+      "ridge_direct_h1_vix:croissante": {
+        "QLIKE": 0.08578687373428624,
+        "MAE": 3.233127240166061e-05,
+        "RMSE": 4.191727436733759e-05,
+        "R2": -1.9443636367165746,
+        "R2_vs_EWMA": -5.195167174286455,
+        "ann_MAE_pp": 2.7753426205693206,
+        "calibration_ratio": 1.4782015447263444,
+        "moyenne_variance_prevue": 9.938701539928431e-05,
+        "moyenne_variance_observee": 6.723509101574074e-05,
+        "erreur_signee_prevision_moins_observation": 3.2151924383543564e-05,
+        "ecart_type_variance_prevue": 3.643864780374583e-05,
+        "ecart_type_variance_observee": 2.4428528801136082e-05,
+        "sous_estimations": 1,
+        "pire_ratio_observation_prevision": 1.0095628124629863
+      },
+      "har_vix:croissante": {
+        "QLIKE": 0.08464172289164208,
+        "MAE": 3.230265564533827e-05,
+        "RMSE": 4.2267401029894006e-05,
+        "R2": -1.9937564315204606,
+        "R2_vs_EWMA": -5.299093407174094,
+        "ann_MAE_pp": 2.738723945060234,
+        "calibration_ratio": 1.4645478593774743,
+        "moyenne_variance_prevue": 9.846900862215275e-05,
+        "moyenne_variance_observee": 6.723509101574074e-05,
+        "erreur_signee_prevision_moins_observation": 3.1233917606411994e-05,
+        "ecart_type_variance_prevue": 3.786800242688985e-05,
+        "ecart_type_variance_observee": 2.4428528801136082e-05,
+        "sous_estimations": 2,
+        "pire_ratio_observation_prevision": 1.0549075645682668
+      },
+      "garch:croissante": {
+        "QLIKE": 0.04518511392113983,
+        "MAE": 1.9810213148038653e-05,
+        "RMSE": 2.2400282908820217e-05,
+        "R2": 0.15916190099912597,
+        "R2_vs_EWMA": -0.7691879239578694,
+        "ann_MAE_pp": 1.8603831753257472,
+        "calibration_ratio": 1.2199686385938535,
+        "moyenne_variance_prevue": 8.202470245220705e-05,
+        "moyenne_variance_observee": 6.723509101574074e-05,
+        "erreur_signee_prevision_moins_observation": 1.4789611436466306e-05,
+        "ecart_type_variance_prevue": 1.8979297524358976e-05,
+        "ecart_type_variance_observee": 2.4428528801136082e-05,
+        "sous_estimations": 2,
+        "pire_ratio_observation_prevision": 1.1640831173302995
+      },
+      "vix_calibrated:15": {
+        "QLIKE": 0.10565864729727992,
+        "MAE": 3.7923972010659816e-05,
+        "RMSE": 4.6654437175791225e-05,
+        "R2": -2.6474662674054614,
+        "R2_vs_EWMA": -6.674549096913268,
+        "ann_MAE_pp": 3.2186808625110293,
+        "calibration_ratio": 1.5640502814487343,
+        "moyenne_variance_prevue": 0.00010515906302640056,
+        "moyenne_variance_observee": 6.723509101574074e-05,
+        "erreur_signee_prevision_moins_observation": 3.7923972010659816e-05,
+        "ecart_type_variance_prevue": 3.735185189093061e-05,
+        "ecart_type_variance_observee": 2.4428528801136082e-05,
+        "sous_estimations": 0,
+        "pire_ratio_observation_prevision": null
+      },
+      "ridge_direct_h1_vix:15": {
+        "QLIKE": 0.1043404602047901,
+        "MAE": 3.7803658069515205e-05,
+        "RMSE": 4.742650587268357e-05,
+        "R2": -2.769186558282815,
+        "R2_vs_EWMA": -6.930657935198235,
+        "ann_MAE_pp": 3.198693253011742,
+        "calibration_ratio": 1.5622608298494727,
+        "moyenne_variance_prevue": 0.00010503874908525595,
+        "moyenne_variance_observee": 6.723509101574074e-05,
+        "erreur_signee_prevision_moins_observation": 3.7803658069515205e-05,
+        "ecart_type_variance_prevue": 3.847492293914306e-05,
+        "ecart_type_variance_observee": 2.4428528801136082e-05,
+        "sous_estimations": 0,
+        "pire_ratio_observation_prevision": null
+      },
+      "har_vix:15": {
+        "QLIKE": 0.0983555374406695,
+        "MAE": 3.594754585503257e-05,
+        "RMSE": 4.707881894060576e-05,
+        "R2": -2.7141248068013546,
+        "R2_vs_EWMA": -6.814803782170771,
+        "ann_MAE_pp": 3.011661568610893,
+        "calibration_ratio": 1.5307476497748942,
+        "moyenne_variance_prevue": 0.00010291995755474624,
+        "moyenne_variance_observee": 6.723509101574074e-05,
+        "erreur_signee_prevision_moins_observation": 3.5684866539005494e-05,
+        "ecart_type_variance_prevue": 4.024600737413504e-05,
+        "ecart_type_variance_observee": 2.4428528801136082e-05,
+        "sous_estimations": 1,
+        "pire_ratio_observation_prevision": 1.014068535690725
+      },
+      "garch:15": {
+        "QLIKE": 0.06400263767858522,
+        "MAE": 2.4786812784621182e-05,
+        "RMSE": 2.850849977358271e-05,
+        "R2": -0.3619278544647391,
+        "R2_vs_EWMA": -1.865600781272832,
+        "ann_MAE_pp": 2.2886112995984034,
+        "calibration_ratio": 1.3241620343135387,
+        "moyenne_variance_prevue": 8.903015489665919e-05,
+        "moyenne_variance_observee": 6.723509101574074e-05,
+        "erreur_signee_prevision_moins_observation": 2.1795063880918463e-05,
+        "ecart_type_variance_prevue": 2.1561794768651162e-05,
+        "ecart_type_variance_observee": 2.4428528801136082e-05,
+        "sous_estimations": 2,
+        "pire_ratio_observation_prevision": 1.1060700935098662
+      }
+    }
+  },
+  "modeles": {
+    "ridge_h0": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ridge_h0_vix": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "log_vix_lag1"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ridge_no_signed": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ridge_h1": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ridge_h1_vix": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ridge_direct_h1_vix": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "direct",
+      "common_garch": false
+    },
+    "ols_h1_vix": {
+      "family": "ols",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "rf_h1_vix": {
+      "family": "rf",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "hgb_h1_vix": {
+      "family": "hgb",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ewma_calibrated": {
+      "family": "facteur",
+      "columns": [],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "vix_calibrated": {
+      "family": "facteur",
+      "columns": [
+        "log_vix_lag1"
+      ],
+      "offset": "vix_variance",
+      "common_garch": false
+    },
+    "garch": {
+      "family": "garch",
+      "columns": [],
+      "offset": "direct",
+      "common_garch": false
+    },
+    "ridge_direct_h1": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "direct",
+      "common_garch": false
+    },
+    "har_prix": {
+      "family": "ols",
+      "columns": [
+        "log_har1",
+        "log_har5",
+        "log_har22"
+      ],
+      "offset": "direct",
+      "common_garch": false
+    },
+    "har_vix": {
+      "family": "ols",
+      "columns": [
+        "log_har1",
+        "log_har5",
+        "log_har22",
+        "log_vix_lag1"
+      ],
+      "offset": "direct",
+      "common_garch": false
+    },
+    "ridge_qlike_prix": {
+      "family": "qlike",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ridge_qlike_vix": {
+      "family": "qlike",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ridge_no_signed_vix": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "log_vix_lag1"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ols_h1": {
+      "family": "ols",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "rf_h1": {
+      "family": "rf",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "hgb_h1": {
+      "family": "hgb",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "xgb_h1": {
+      "family": "xgb",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "xgb_h1_vix": {
+      "family": "xgb",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "ewma",
+      "common_garch": false
+    },
+    "ridge_direct_commun": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "direct",
+      "common_garch": true
+    },
+    "ridge_direct_prix_commun": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "direct",
+      "common_garch": true
+    },
+    "ridge_ewma_prix_commun": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "ewma",
+      "common_garch": true
+    },
+    "ridge_ewma_vix_commun": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "ewma",
+      "common_garch": true
+    },
+    "ridge_garch_prix": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5"
+      ],
+      "offset": "garch_anchor",
+      "common_garch": true
+    },
+    "ridge_garch_vix": {
+      "family": "ridge",
+      "columns": [
+        "log_rv5",
+        "log_rv20",
+        "log_rv60",
+        "downside20",
+        "signed5",
+        "log_vix_lag1"
+      ],
+      "offset": "garch_anchor",
+      "common_garch": true
+    }
+  },
+  "non_applicables": {
+    "RV20, EWMA brute, VIX brut": "Références causales sans paramètre estimé. Aucune fenêtre à régler.",
+    "GARCH univarié, facteurs EWMA/VIX": "Contrats de référence distincts, sans variante VIX appariée.",
+    "H4": "Mélange de modèles et politique historique. L’essai isole la combinaison de fenêtres d’un modèle.",
+    "H13": "Nouvel ancrage VIX et mémoires supplémentaires, hors ablation de l’architecture comparable H0/H1.",
+    "Courbe implicite": "Contrat à cinq maturités distinctes. Les deux CSV du lot ne couvrent que SPX et VIX.",
+    "A20": "Fonction algébrique historiquement contrôlée, sans comparaison empirique homologuée."
+  },
+  "scores": {
+    "principale": {
+      "scores": {
+        "vix_calibrated:5": {
+          "QLIKE": 0.26456481941496335,
+          "MAE": 7.172442922604547e-05,
+          "RMSE": 0.00013243694111278074,
+          "R2": 0.1342413544491593,
+          "R2_vs_EWMA": 0.5293605800052423,
+          "ann_MAE_pp": 5.057592493311315,
+          "calibration_ratio": 1.1532593567300067,
+          "moyenne_variance_prevue": 0.00011013884691907995,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": 1.4636611210911395e-05,
+          "ecart_type_variance_prevue": 6.600352193900658e-05,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 7,
+          "pire_ratio_observation_prevision": 3.972635372909288
+        },
+        "ridge_direct_h1_vix:5": {
+          "QLIKE": 0.25765031261919213,
+          "MAE": 7.365123585420077e-05,
+          "RMSE": 0.00013406648948071948,
+          "R2": 0.11280511428723738,
+          "R2_vs_EWMA": 0.5177075174704104,
+          "ann_MAE_pp": 5.133453864697842,
+          "calibration_ratio": 1.1978315891687912,
+          "moyenne_variance_prevue": 0.00011439559476748803,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": 1.8893359059319448e-05,
+          "ecart_type_variance_prevue": 8.696864486530056e-05,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 9,
+          "pire_ratio_observation_prevision": 3.193143184414175
+        },
+        "har_vix:5": {
+          "QLIKE": 0.27017462638539935,
+          "MAE": 7.411523103984294e-05,
+          "RMSE": 0.000140942123044829,
+          "R2": 0.019471609925831856,
+          "R2_vs_EWMA": 0.46697002084306605,
+          "ann_MAE_pp": 5.111836923717105,
+          "calibration_ratio": 1.1660845377106228,
+          "moyenne_variance_prevue": 0.00011136368037609067,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": 1.5861444667922105e-05,
+          "ecart_type_variance_prevue": 8.454200471345034e-05,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 8,
+          "pire_ratio_observation_prevision": 3.962949668381859
+        },
+        "garch:5": {
+          "QLIKE": 0.30721038771076303,
+          "MAE": 9.122053570863026e-05,
+          "RMSE": 0.0002267769607624007,
+          "R2": -1.5384956046562301,
+          "R2_vs_EWMA": -0.3799643875049139,
+          "ann_MAE_pp": 5.449571735975718,
+          "calibration_ratio": 1.2933197849390548,
+          "moyenne_variance_prevue": 0.0001235149309472875,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": 2.801269523911892e-05,
+          "ecart_type_variance_prevue": 0.00019649797140983583,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 11,
+          "pire_ratio_observation_prevision": 5.119243429492286
+        },
+        "vix_calibrated:10": {
+          "QLIKE": 0.2643900543780846,
+          "MAE": 7.027374457437188e-05,
+          "RMSE": 0.0001327793714468308,
+          "R2": 0.12975853738385412,
+          "R2_vs_EWMA": 0.5269236532307884,
+          "ann_MAE_pp": 4.968542293418717,
+          "calibration_ratio": 1.1247871506449476,
+          "moyenne_variance_prevue": 0.0001074196875824131,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": 1.1917451874244535e-05,
+          "ecart_type_variance_prevue": 6.0124345998336755e-05,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 9,
+          "pire_ratio_observation_prevision": 4.404433402569519
+        },
+        "ridge_direct_h1_vix:10": {
+          "QLIKE": 0.2504040095878021,
+          "MAE": 7.154528198549846e-05,
+          "RMSE": 0.0001352094255566092,
+          "R2": 0.0976137070535068,
+          "R2_vs_EWMA": 0.5094492400323167,
+          "ann_MAE_pp": 4.964939153254997,
+          "calibration_ratio": 1.1408089842891929,
+          "moyenne_variance_prevue": 0.00010894980851558287,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": 1.3447572807414311e-05,
+          "ecart_type_variance_prevue": 7.980482856701541e-05,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 9,
+          "pire_ratio_observation_prevision": 3.773075723159955
+        },
+        "har_vix:10": {
+          "QLIKE": 0.2630004394399756,
+          "MAE": 7.170840108861889e-05,
+          "RMSE": 0.0001367488595600278,
+          "R2": 0.07694839709566514,
+          "R2_vs_EWMA": 0.49821526675055716,
+          "ann_MAE_pp": 4.989766817469515,
+          "calibration_ratio": 1.1300156507499282,
+          "moyenne_variance_prevue": 0.00010791902103183913,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": 1.2416785323670595e-05,
+          "ecart_type_variance_prevue": 7.19643345674464e-05,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 9,
+          "pire_ratio_observation_prevision": 4.346663894136416
+        },
+        "garch:10": {
+          "QLIKE": 0.2952626601690478,
+          "MAE": 8.880941559241806e-05,
+          "RMSE": 0.00023948253013877599,
+          "R2": -1.8309110926204455,
+          "R2_vs_EWMA": -0.5389258444423723,
+          "ann_MAE_pp": 5.084574420459372,
+          "calibration_ratio": 1.2173835398806372,
+          "moyenne_variance_prevue": 0.00011626284977292525,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": 2.0760614064756716e-05,
+          "ecart_type_variance_prevue": 0.0002131056086142955,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 13,
+          "pire_ratio_observation_prevision": 5.435311336398321
+        },
+        "vix_calibrated:croissante": {
+          "QLIKE": 0.2579205640979899,
+          "MAE": 6.638963676047913e-05,
+          "RMSE": 0.00013230627859817315,
+          "R2": 0.13594882968139044,
+          "R2_vs_EWMA": 0.5302887892204577,
+          "ann_MAE_pp": 4.696515116734757,
+          "calibration_ratio": 1.0528752069757443,
+          "moyenne_variance_prevue": 0.0001005519361878843,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": 5.049700479715735e-06,
+          "ecart_type_variance_prevue": 5.5984937601368105e-05,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 9,
+          "pire_ratio_observation_prevision": 4.739187921308966
+        },
+        "ridge_direct_h1_vix:croissante": {
+          "QLIKE": 0.24123203902781196,
+          "MAE": 6.804924414041407e-05,
+          "RMSE": 0.00013247942837793563,
+          "R2": 0.13368577505959767,
+          "R2_vs_EWMA": 0.5290585586936354,
+          "ann_MAE_pp": 4.7337194851540785,
+          "calibration_ratio": 1.0679482287361703,
+          "moyenne_variance_prevue": 0.00010199144346488286,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": 6.489207756714316e-06,
+          "ecart_type_variance_prevue": 7.655262707469684e-05,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 10,
+          "pire_ratio_observation_prevision": 3.8011910035075456
+        },
+        "har_vix:croissante": {
+          "QLIKE": 0.2536326635185721,
+          "MAE": 6.773022973053386e-05,
+          "RMSE": 0.00013573811374154238,
+          "R2": 0.09054299143198952,
+          "R2_vs_EWMA": 0.5056054926829138,
+          "ann_MAE_pp": 4.699769282276653,
+          "calibration_ratio": 1.0579615242392535,
+          "moyenne_variance_prevue": 0.00010103769085807047,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": 5.535455149901923e-06,
+          "ecart_type_variance_prevue": 7.031191363713116e-05,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 10,
+          "pire_ratio_observation_prevision": 4.50981512774385
+        },
+        "garch:croissante": {
+          "QLIKE": 0.30737791100734696,
+          "MAE": 8.551746550821218e-05,
+          "RMSE": 0.00021718840878106907,
+          "R2": -1.3283691771720734,
+          "R2_vs_EWMA": -0.2657365014018618,
+          "ann_MAE_pp": 5.081892789882643,
+          "calibration_ratio": 1.1465610424907893,
+          "moyenne_variance_prevue": 0.00010949914293375884,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": 1.3996907225590279e-05,
+          "ecart_type_variance_prevue": 0.0001863547139544706,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 14,
+          "pire_ratio_observation_prevision": 5.610669734450085
+        },
+        "vix_calibrated:15": {
+          "QLIKE": 0.2591863753911152,
+          "MAE": 6.687685908364755e-05,
+          "RMSE": 0.0001324163866913099,
+          "R2": 0.13451006780094976,
+          "R2_vs_EWMA": 0.5295066566244958,
+          "ann_MAE_pp": 4.731293667150443,
+          "calibration_ratio": 1.058754271962217,
+          "moyenne_variance_prevue": 0.00010111340003796604,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": 5.611164329797468e-06,
+          "ecart_type_variance_prevue": 5.658968538666955e-05,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 9,
+          "pire_ratio_observation_prevision": 4.71455266085508
+        },
+        "ridge_direct_h1_vix:15": {
+          "QLIKE": 0.24256926866523085,
+          "MAE": 6.723737739979732e-05,
+          "RMSE": 0.00013141106456245638,
+          "R2": 0.1476020009385488,
+          "R2_vs_EWMA": 0.5366236283696286,
+          "ann_MAE_pp": 4.711904992665517,
+          "calibration_ratio": 1.0694016401718025,
+          "moyenne_variance_prevue": 0.00010213024750638954,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": 6.628011798220984e-06,
+          "ecart_type_variance_prevue": 6.919501684215367e-05,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 11,
+          "pire_ratio_observation_prevision": 4.01613071706804
+        },
+        "har_vix:15": {
+          "QLIKE": 0.2551661891907111,
+          "MAE": 6.676847366415761e-05,
+          "RMSE": 0.00013366731573034833,
+          "R2": 0.11808037270797356,
+          "R2_vs_EWMA": 0.5205752272833204,
+          "ann_MAE_pp": 4.684271717249019,
+          "calibration_ratio": 1.0530582167926785,
+          "moyenne_variance_prevue": 0.00010056941403455807,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": 5.067178326389511e-06,
+          "ecart_type_variance_prevue": 6.256633386421107e-05,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 10,
+          "pire_ratio_observation_prevision": 4.619329596822772
+        },
+        "garch:15": {
+          "QLIKE": 0.29902248270028653,
+          "MAE": 8.679112478219451e-05,
+          "RMSE": 0.0002291216548188411,
+          "R2": -1.591259033489664,
+          "R2_vs_EWMA": -0.4086473809358395,
+          "ann_MAE_pp": 5.046516260774929,
+          "calibration_ratio": 1.1854274516863637,
+          "moyenne_variance_prevue": 0.0001132109719058847,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": 1.7708736197716135e-05,
+          "ecart_type_variance_prevue": 0.00020058516756609035,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 13,
+          "pire_ratio_observation_prevision": 5.573845111964018
+        },
+        "rv20": {
+          "QLIKE": 0.5194783959311627,
+          "MAE": 8.491118934084564e-05,
+          "RMSE": 0.00018343522870114027,
+          "R2": -0.6609021433216093,
+          "R2_vs_EWMA": 0.09710861633546519,
+          "ann_MAE_pp": 5.636963426845597,
+          "calibration_ratio": 0.9537990067547824,
+          "moyenne_variance_prevue": 9.108993756131229e-05,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": -4.4122981468562935e-06,
+          "ecart_type_variance_prevue": 0.0001417236459886371,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 18,
+          "pire_ratio_observation_prevision": 5.983389358971992
+        },
+        "ewma": {
+          "QLIKE": 0.46260666998475325,
+          "MAE": 8.966973483911191e-05,
+          "RMSE": 0.00019304785980226368,
+          "R2": -0.8395370399710338,
+          "R2_vs_EWMA": 0.0,
+          "ann_MAE_pp": 5.7322736668845975,
+          "calibration_ratio": 1.0330570793716707,
+          "moyenne_variance_prevue": 9.865926069414549e-05,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": 3.1570249859769122e-06,
+          "ecart_type_variance_prevue": 0.00015270801462176654,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 16,
+          "pire_ratio_observation_prevision": 6.4648982521471225
+        },
+        "vix_raw": {
+          "QLIKE": 0.29527633669416115,
+          "MAE": 8.151525550246536e-05,
+          "RMSE": 0.00013650051534309606,
+          "R2": 0.08029798811017286,
+          "R2_vs_EWMA": 0.5000361548010421,
+          "ann_MAE_pp": 5.744904359655808,
+          "calibration_ratio": 1.3114748716004385,
+          "moyenne_variance_prevue": 0.0001252487823129252,
+          "moyenne_variance_observee": 9.550223570816857e-05,
+          "erreur_signee_prevision_moins_observation": 2.9746546604756615e-05,
+          "ecart_type_variance_prevue": 6.997463396613514e-05,
+          "ecart_type_variance_observee": 0.0001423346778527395,
+          "sous_estimations": 7,
+          "pire_ratio_observation_prevision": 3.7914920697961048
+        }
+      },
+      "contrastes": {
+        "etendu:vix_calibrated:5>10": {
+          "n": 35,
+          "gain": 0.00017476503687870857,
+          "gain_relatif": 0.0006605754962627663,
+          "mediane": 0.02870921001664062,
+          "favorables": 22,
+          "defavorables": 13,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": 0.010231927540901131
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.014778877110982127
+            },
+            "2026": {
+              "n": 10,
+              "gain": -0.030879175664282645
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": -0.04116381466659935
+            },
+            "calme": {
+              "n": 31,
+              "gain": 0.005508775321198458
+            }
+          },
+          "retrait_annee": {
+            "2024": -0.005072450182611251,
+            "2025": -0.008454937552364221,
+            "2026": 0.01259634131734325
+          },
+          "intervalles": {
+            "3": [
+              -0.031406918059014605,
+              0.02817226928362901
+            ],
+            "1": [
+              -0.030403922813728803,
+              0.028232928126969002
+            ],
+            "5": [
+              -0.029225251269722394,
+              0.028460028086357458
+            ]
+          }
+        },
+        "etendu:vix_calibrated:5>croissante": {
+          "n": 35,
+          "gain": 0.006644255316973384,
+          "gain_relatif": 0.025113903396777916,
+          "mediane": 0.03877534709257002,
+          "favorables": 21,
+          "defavorables": 14,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": 0.01360317968016278
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.019497948676451902
+            },
+            "2026": {
+              "n": 10,
+              "gain": -0.018416255286175964
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": -0.07981471604363993
+            },
+            "calme": {
+              "n": 31,
+              "gain": 0.01780025162156865
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.003013512170961526,
+            "2025": -0.0009511089409002855,
+            "2026": 0.016668459558233123
+          },
+          "intervalles": {
+            "3": [
+              -0.04230788735769349,
+              0.04656884105578615
+            ],
+            "1": [
+              -0.041682967883592,
+              0.04490952020383899
+            ],
+            "5": [
+              -0.0373158450417245,
+              0.04768883206123568
+            ]
+          }
+        },
+        "etendu:vix_calibrated:10>croissante": {
+          "n": 35,
+          "gain": 0.006469490280094676,
+          "gain_relatif": 0.02446949184723544,
+          "mediane": 0.021793723968921874,
+          "favorables": 26,
+          "defavorables": 9,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": 0.003371252139261649
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.004719071565469775
+            },
+            "2026": {
+              "n": 10,
+              "gain": 0.012462920378106679
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": -0.03865090137704058
+            },
+            "calme": {
+              "n": 31,
+              "gain": 0.012291476300370193
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.008085962353572777,
+            "2025": 0.007503828611463936,
+            "2026": 0.0040721182408898745
+          },
+          "intervalles": {
+            "3": [
+              -0.01567445367015943,
+              0.023002547255357532
+            ],
+            "1": [
+              -0.015122206430343753,
+              0.022576848722223656
+            ],
+            "5": [
+              -0.013835407473396592,
+              0.022855927085189916
+            ]
+          }
+        },
+        "etendu:vix_calibrated:5>15": {
+          "n": 35,
+          "gain": 0.005378444023848093,
+          "gain_relatif": 0.020329399939650092,
+          "mediane": 0.04389498954288307,
+          "favorables": 20,
+          "defavorables": 15,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": 0.013749039197796612
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.019329824371287947
+            },
+            "2026": {
+              "n": 10,
+              "gain": -0.022803064636561943
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": -0.0767911565342283
+            },
+            "calme": {
+              "n": 31,
+              "gain": 0.015980973128116013
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.0010111769765706047,
+            "2025": -0.002865553454184549,
+            "2026": 0.01665104748801211
+          },
+          "intervalles": {
+            "3": [
+              -0.04297177965135872,
+              0.04601684609493934
+            ],
+            "1": [
+              -0.04304049199553889,
+              0.04460365213565428
+            ],
+            "5": [
+              -0.03818533042552811,
+              0.04631030865438777
+            ]
+          }
+        },
+        "etendu:vix_calibrated:10>15": {
+          "n": 35,
+          "gain": 0.0052036789869693845,
+          "gain_relatif": 0.019681825775216148,
+          "mediane": 0.021021433897805863,
+          "favorables": 26,
+          "defavorables": 9,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": 0.003517111656895481
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.004550947260305822
+            },
+            "2026": {
+              "n": 10,
+              "gain": 0.008076111027720701
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": -0.03562734186762895
+            },
+            "calme": {
+              "n": 31,
+              "gain": 0.010472197806917556
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.0060836271591818555,
+            "2025": 0.005589384098179672,
+            "2026": 0.004054706170668858
+          },
+          "intervalles": {
+            "3": [
+              -0.01545769230664678,
+              0.02120668493111692
+            ],
+            "1": [
+              -0.015339164743072741,
+              0.020940005576301
+            ],
+            "5": [
+              -0.013351379023384777,
+              0.020445950779576314
+            ]
+          }
+        },
+        "etendu:ridge_direct_h1_vix:5>10": {
+          "n": 35,
+          "gain": 0.007246303031390061,
+          "gain_relatif": 0.02812456525950394,
+          "mediane": 0.02706885056204844,
+          "favorables": 21,
+          "defavorables": 14,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": 0.012259427182019556
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.021140750806978987
+            },
+            "2026": {
+              "n": 10,
+              "gain": -0.01683222805763094
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": -0.062493615813269454
+            },
+            "calme": {
+              "n": 31,
+              "gain": 0.016245002237152577
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.004630759996279019,
+            "2025": -0.0009640524723670325,
+            "2026": 0.01687771546699846
+          },
+          "intervalles": {
+            "3": [
+              -0.03177575978949914,
+              0.04134651232320513
+            ],
+            "1": [
+              -0.03287548858861909,
+              0.0446354666256225
+            ],
+            "5": [
+              -0.027631560325790838,
+              0.040460781756092516
+            ]
+          }
+        },
+        "etendu:ridge_direct_h1_vix:5>croissante": {
+          "n": 35,
+          "gain": 0.01641827359138021,
+          "gain_relatif": 0.06372308818288322,
+          "mediane": 0.0324224656234553,
+          "favorables": 21,
+          "defavorables": 14,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": 0.01582555048007428
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.03345510349724552
+            },
+            "2026": {
+              "n": 10,
+              "gain": -0.005018337552677577
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": -0.0515251662979766
+            },
+            "calme": {
+              "n": 31,
+              "gain": 0.02518516906097464
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.016727520432061566,
+            "2025": 0.006351055919732527,
+            "2026": 0.024992918049003325
+          },
+          "intervalles": {
+            "3": [
+              -0.0275502208513172,
+              0.055478502560332155
+            ],
+            "1": [
+              -0.03006550773131433,
+              0.05787908753306939
+            ],
+            "5": [
+              -0.02308433158147504,
+              0.05524511481566441
+            ]
+          }
+        },
+        "etendu:ridge_direct_h1_vix:10>croissante": {
+          "n": 35,
+          "gain": 0.00917197055999015,
+          "gain_relatif": 0.03662868887398575,
+          "mediane": 0.014260529249780163,
+          "favorables": 24,
+          "defavorables": 11,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": 0.003566123298054724
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.012314352690266536
+            },
+            "2026": {
+              "n": 10,
+              "gain": 0.011813890504953361
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": 0.010968449515292855
+            },
+            "calme": {
+              "n": 31,
+              "gain": 0.008940166823822059
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.012096760435782547,
+            "2025": 0.007315108392099559,
+            "2026": 0.008115202582004866
+          },
+          "intervalles": {
+            "3": [
+              -0.006356802513258659,
+              0.022773844764505516
+            ],
+            "1": [
+              -0.00824454378166436,
+              0.02503559831755883
+            ],
+            "5": [
+              -0.0030172047999769583,
+              0.020831994798846745
+            ]
+          }
+        },
+        "etendu:ridge_direct_h1_vix:5>15": {
+          "n": 35,
+          "gain": 0.015081043953961348,
+          "gain_relatif": 0.05853299303483156,
+          "mediane": 0.04108848982302482,
+          "favorables": 22,
+          "defavorables": 13,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": 0.01827889421592388
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.02801031168061102
+            },
+            "2026": {
+              "n": 10,
+              "gain": -0.00556442440503826
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": -0.06584375693535666
+            },
+            "calme": {
+              "n": 31,
+              "gain": 0.025522953746131415
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.013412600339024375,
+            "2025": 0.007441022115486543,
+            "2026": 0.023339231297561193
+          },
+          "intervalles": {
+            "3": [
+              -0.034771176066206194,
+              0.056503689498335924
+            ],
+            "1": [
+              -0.03829214936162234,
+              0.0611739536600126
+            ],
+            "5": [
+              -0.028100736804505748,
+              0.05449768374237435
+            ]
+          }
+        },
+        "etendu:ridge_direct_h1_vix:10>15": {
+          "n": 35,
+          "gain": 0.007834740922571288,
+          "gain_relatif": 0.03128840043523385,
+          "mediane": 0.011655935243018334,
+          "favorables": 25,
+          "defavorables": 10,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": 0.006019467033904324
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.006869560873632031
+            },
+            "2026": {
+              "n": 10,
+              "gain": 0.011267803652592678
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": -0.0033501411220872024
+            },
+            "calme": {
+              "n": 31,
+              "gain": 0.009277951508978834
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.008781840342745355,
+            "2025": 0.008405074587853577,
+            "2026": 0.006461515830562732
+          },
+          "intervalles": {
+            "3": [
+              -0.00639106576586232,
+              0.019424008147881453
+            ],
+            "1": [
+              -0.008568732346522705,
+              0.021387797798335374
+            ],
+            "5": [
+              -0.0038079494857322974,
+              0.017518950169069108
+            ]
+          }
+        },
+        "etendu:har_vix:5>10": {
+          "n": 35,
+          "gain": 0.007174186945423777,
+          "gain_relatif": 0.0265538886512234,
+          "mediane": 0.02017399496962513,
+          "favorables": 22,
+          "defavorables": 13,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": 0.006192800320041751
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.02465225750541786
+            },
+            "2026": {
+              "n": 10,
+              "gain": -0.014369640832110097
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": -0.02457885149677519
+            },
+            "calme": {
+              "n": 31,
+              "gain": 0.011271353196030096
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.0076862147499709215,
+            "2025": -0.0031537638400272712,
+            "2026": 0.015791718056437327
+          },
+          "intervalles": {
+            "3": [
+              -0.025827347423114103,
+              0.037450450132585855
+            ],
+            "1": [
+              -0.027308601256419526,
+              0.04121884044050779
+            ],
+            "5": [
+              -0.02327515146862155,
+              0.037933479482086696
+            ]
+          }
+        },
+        "etendu:har_vix:5>croissante": {
+          "n": 35,
+          "gain": 0.016541962866827253,
+          "gain_relatif": 0.0612269297385108,
+          "mediane": 0.05439623649611258,
+          "favorables": 21,
+          "defavorables": 14,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": 0.012230692341508864
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.03563900970518045
+            },
+            "2026": {
+              "n": 10,
+              "gain": -0.003110673392649832
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": -0.025588762466206727
+            },
+            "calme": {
+              "n": 31,
+              "gain": 0.02197818549044454
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.018791321401775977,
+            "2025": 0.005257344280527639,
+            "2026": 0.024403017370618087
+          },
+          "intervalles": {
+            "3": [
+              -0.025908044705965496,
+              0.05416585277639137
+            ],
+            "1": [
+              -0.0283609360077406,
+              0.05669850069356015
+            ],
+            "5": [
+              -0.022861207659249743,
+              0.054491288722993816
+            ]
+          }
+        },
+        "etendu:har_vix:10>croissante": {
+          "n": 35,
+          "gain": 0.009367775921403476,
+          "gain_relatif": 0.03561886033860212,
+          "mediane": 0.018809870310237065,
+          "favorables": 26,
+          "defavorables": 9,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": 0.006037892021467113
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.010986752199762587
+            },
+            "2026": {
+              "n": 10,
+              "gain": 0.011258967439460265
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": -0.0010099109694315378
+            },
+            "calme": {
+              "n": 31,
+              "gain": 0.010706832294414445
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.011105106651805056,
+            "2025": 0.00841110812055491,
+            "2026": 0.00861129931418076
+          },
+          "intervalles": {
+            "3": [
+              -0.007402903052156303,
+              0.023820374475384
+            ],
+            "1": [
+              -0.006793109661408548,
+              0.0229922052313306
+            ],
+            "5": [
+              -0.005459954589992459,
+              0.0214978155633082
+            ]
+          }
+        },
+        "etendu:har_vix:5>15": {
+          "n": 35,
+          "gain": 0.015008437194688255,
+          "gain_relatif": 0.05555087609625851,
+          "mediane": 0.04400975947318719,
+          "favorables": 22,
+          "defavorables": 13,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": 0.013081374488946659
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.03221347552754122
+            },
+            "2026": {
+              "n": 10,
+              "gain": -0.005045637391130686
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": -0.022923755311355876
+            },
+            "calme": {
+              "n": 31,
+              "gain": 0.019902913647081046
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.016013861215075174,
+            "2025": 0.004841823634366047,
+            "2026": 0.02303006702901583
+          },
+          "intervalles": {
+            "3": [
+              -0.029305092538796068,
+              0.05421634835596012
+            ],
+            "1": [
+              -0.034200094335432904,
+              0.05857291907650718
+            ],
+            "5": [
+              -0.023585829551101355,
+              0.05275380779245604
+            ]
+          }
+        },
+        "etendu:har_vix:10>15": {
+          "n": 35,
+          "gain": 0.007834250249264476,
+          "gain_relatif": 0.02978797398949777,
+          "mediane": 0.015064085736783639,
+          "favorables": 25,
+          "defavorables": 10,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": 0.006888574168904908
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.007561218022123361
+            },
+            "2026": {
+              "n": 10,
+              "gain": 0.009324003440979412
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": 0.0016550961854193136
+            },
+            "calme": {
+              "n": 31,
+              "gain": 0.00863156045105095
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.008327646465104253,
+            "2025": 0.007995587474393318,
+            "2026": 0.007238348972578503
+          },
+          "intervalles": {
+            "3": [
+              -0.009118190969250954,
+              0.02233374178370209
+            ],
+            "1": [
+              -0.011525717871728808,
+              0.023029921876638507
+            ],
+            "5": [
+              -0.005369210742916841,
+              0.018842013050683854
+            ]
+          }
+        },
+        "etendu:garch:5>10": {
+          "n": 35,
+          "gain": 0.011947727541715311,
+          "gain_relatif": 0.0388910271906692,
+          "mediane": 0.01784162719324267,
+          "favorables": 22,
+          "defavorables": 13,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": 0.02578231110113031
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.009070325336276684
+            },
+            "2026": {
+              "n": 10,
+              "gain": -0.0009131498625124746
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": -0.05402069401490439
+            },
+            "calme": {
+              "n": 31,
+              "gain": 0.020459781936117853
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.00472968394549879,
+            "2025": 0.013648010663110862,
+            "2026": 0.017092078503406424
+          },
+          "intervalles": {
+            "3": [
+              -0.028617965146716114,
+              0.04548138479037821
+            ],
+            "1": [
+              -0.021236704478446288,
+              0.04195195190392299
+            ],
+            "5": [
+              -0.0268517789014825,
+              0.04510205549534313
+            ]
+          }
+        },
+        "etendu:garch:5>croissante": {
+          "n": 35,
+          "gain": -0.00016752329658383962,
+          "gain_relatif": -0.0005453047920422597,
+          "mediane": 0.01855598315852114,
+          "favorables": 23,
+          "defavorables": 12,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": 0.0039038557054316136
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.009810512063431923
+            },
+            "2026": {
+              "n": 10,
+              "gain": -0.018024624067022876
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": -0.07703208916076021
+            },
+            "calme": {
+              "n": 31,
+              "gain": 0.009750485202019562
+            }
+          },
+          "retrait_annee": {
+            "2024": -0.0022917210367658153,
+            "2025": -0.006063635100229518,
+            "2026": 0.006975317011591775
+          },
+          "intervalles": {
+            "3": [
+              -0.0525824580857707,
+              0.048001601730033476
+            ],
+            "1": [
+              -0.050059624733837814,
+              0.04487172045599834
+            ],
+            "5": [
+              -0.051457024326059406,
+              0.04587847172793058
+            ]
+          }
+        },
+        "etendu:garch:10>croissante": {
+          "n": 35,
+          "gain": -0.01211525083829915,
+          "gain_relatif": -0.04103211300529082,
+          "mediane": -0.0006120448052584493,
+          "favorables": 17,
+          "defavorables": 18,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": -0.021878455395698698
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.0007401867271552393
+            },
+            "2026": {
+              "n": 10,
+              "gain": -0.017111474204510403
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": -0.023011395145855817
+            },
+            "calme": {
+              "n": 31,
+              "gain": -0.010709296734098291
+            }
+          },
+          "retrait_annee": {
+            "2024": -0.007021404982264605,
+            "2025": -0.01971164576334038,
+            "2026": -0.01011676149181465
+          },
+          "intervalles": {
+            "3": [
+              -0.031006117955682536,
+              0.00586816423628978
+            ],
+            "1": [
+              -0.034633391751222466,
+              0.00810017023514343
+            ],
+            "5": [
+              -0.02892072368877569,
+              0.004675614269613032
+            ]
+          }
+        },
+        "etendu:garch:5>15": {
+          "n": 35,
+          "gain": 0.008187905010476587,
+          "gain_relatif": 0.02665243539286001,
+          "mediane": 0.01886740831161382,
+          "favorables": 22,
+          "defavorables": 13,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": 0.01295745939732118
+            },
+            "2025": {
+              "n": 13,
+              "gain": 0.008165723709562102
+            },
+            "2026": {
+              "n": 10,
+              "gain": 0.002493275437451903
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": -0.0682678880701238
+            },
+            "calme": {
+              "n": 31,
+              "gain": 0.01805316863377986
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.005699441852122885,
+            "2025": 0.008201012142835145,
+            "2026": 0.010465756839686459
+          },
+          "intervalles": {
+            "3": [
+              -0.0388982530526304,
+              0.04736070549227733
+            ],
+            "1": [
+              -0.03194156605423971,
+              0.04294807727495017
+            ],
+            "5": [
+              -0.03681791479423136,
+              0.0476067644585039
+            ]
+          }
+        },
+        "etendu:garch:10>15": {
+          "n": 35,
+          "gain": -0.0037598225312387244,
+          "gain_relatif": -0.01273382326463529,
+          "mediane": 0.0010257811183711496,
+          "favorables": 19,
+          "defavorables": 16,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 12,
+              "gain": -0.012824851703809129
+            },
+            "2025": {
+              "n": 13,
+              "gain": -0.0009046016267145826
+            },
+            "2026": {
+              "n": 10,
+              "gain": 0.0034064252999643774
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 4,
+              "gain": -0.014247194055219403
+            },
+            "calme": {
+              "n": 31,
+              "gain": -0.0024066133023379916
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.0009697579066240957,
+            "2025": -0.005446998520275717,
+            "2026": -0.006626321663719965
+          },
+          "intervalles": {
+            "3": [
+              -0.01274851339130803,
+              0.004111142088377175
+            ],
+            "1": [
+              -0.013235034357907741,
+              0.004288268803002577
+            ],
+            "5": [
+              -0.0136602927480786,
+              0.004968382031070808
+            ]
+          }
+        }
+      }
+    },
+    "quotidienne": {
+      "scores": {
+        "vix_calibrated:5": {
+          "QLIKE": 0.3101344462629787,
+          "MAE": 7.46995778098853e-05,
+          "RMSE": 0.00014219174179726566,
+          "R2": 0.024888905336042044,
+          "R2_vs_EWMA": 0.26797836738220904,
+          "ann_MAE_pp": 5.2459731736298,
+          "calibration_ratio": 1.1875164320534384,
+          "moyenne_variance_prevue": 0.00011357598533830495,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": 1.7934373759161748e-05,
+          "ecart_type_variance_prevue": 7.902560109325156e-05,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 140,
+          "pire_ratio_observation_prevision": 8.651659484773347
+        },
+        "ridge_direct_h1_vix:5": {
+          "QLIKE": 0.3041434742536571,
+          "MAE": 7.419070811576133e-05,
+          "RMSE": 0.0001370180902668084,
+          "R2": 0.09455688725092726,
+          "R2_vs_EWMA": 0.3202785310677593,
+          "ann_MAE_pp": 5.270013053317968,
+          "calibration_ratio": 1.1995637165538084,
+          "moyenne_variance_prevue": 0.00011472820704307278,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": 1.9086595463929582e-05,
+          "ecart_type_variance_prevue": 7.639737244086986e-05,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 154,
+          "pire_ratio_observation_prevision": 6.793258398731285
+        },
+        "har_vix:5": {
+          "QLIKE": 0.3047057308740207,
+          "MAE": 7.37022601771935e-05,
+          "RMSE": 0.0001403323854718904,
+          "R2": 0.05022405749827141,
+          "R2_vs_EWMA": 0.28699761508629407,
+          "ann_MAE_pp": 5.1993165032690865,
+          "calibration_ratio": 1.1723692134387476,
+          "moyenne_variance_prevue": 0.00011212728093905432,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": 1.648566935991113e-05,
+          "ecart_type_variance_prevue": 7.678781381053697e-05,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 156,
+          "pire_ratio_observation_prevision": 7.137557370820869
+        },
+        "garch:5": {
+          "QLIKE": 0.32220876963414635,
+          "MAE": 7.456134157084074e-05,
+          "RMSE": 0.00015592031830124605,
+          "R2": -0.17249439366203245,
+          "R2_vs_EWMA": 0.1198015641700072,
+          "ann_MAE_pp": 5.162724320033445,
+          "calibration_ratio": 1.1415006812467323,
+          "moyenne_variance_prevue": 0.00010917496477312732,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": 1.3533353193984136e-05,
+          "ecart_type_variance_prevue": 0.000102771559643929,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 181,
+          "pire_ratio_observation_prevision": 8.019172321484346
+        },
+        "vix_calibrated:10": {
+          "QLIKE": 0.3110950835308285,
+          "MAE": 7.323453238455816e-05,
+          "RMSE": 0.0001413054917078651,
+          "R2": 0.03700633385843366,
+          "R2_vs_EWMA": 0.27707499222693743,
+          "ann_MAE_pp": 5.16285709384462,
+          "calibration_ratio": 1.1602189575661688,
+          "moyenne_variance_prevue": 0.00011096521088630194,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": 1.5323599307158742e-05,
+          "ecart_type_variance_prevue": 7.251642160949553e-05,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 139,
+          "pire_ratio_observation_prevision": 9.592035121634416
+        },
+        "ridge_direct_h1_vix:10": {
+          "QLIKE": 0.30312497096875235,
+          "MAE": 7.176814375504538e-05,
+          "RMSE": 0.00013868279548967524,
+          "R2": 0.07242181963855787,
+          "R2_vs_EWMA": 0.30366160565240874,
+          "ann_MAE_pp": 5.078987620329252,
+          "calibration_ratio": 1.1450271560782044,
+          "moyenne_variance_prevue": 0.00010951224250920261,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": 1.3870630930059414e-05,
+          "ecart_type_variance_prevue": 7.222003807337713e-05,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 155,
+          "pire_ratio_observation_prevision": 8.572092202664422
+        },
+        "har_vix:10": {
+          "QLIKE": 0.3027768974515243,
+          "MAE": 7.267613729820891e-05,
+          "RMSE": 0.00014117895465341139,
+          "R2": 0.038730255852796214,
+          "R2_vs_EWMA": 0.2783691506051209,
+          "ann_MAE_pp": 5.10870618324962,
+          "calibration_ratio": 1.1525666612045797,
+          "moyenne_variance_prevue": 0.00011023333292999836,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": 1.4591721350855176e-05,
+          "ecart_type_variance_prevue": 7.50706626665398e-05,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 142,
+          "pire_ratio_observation_prevision": 8.594408228918617
+        },
+        "garch:10": {
+          "QLIKE": 0.3113708553271592,
+          "MAE": 7.065593425662247e-05,
+          "RMSE": 0.0001594545580815486,
+          "R2": -0.22625058035489287,
+          "R2_vs_EWMA": 0.07944647872225574,
+          "ann_MAE_pp": 4.7973468289032954,
+          "calibration_ratio": 1.0539371179193613,
+          "moyenne_variance_prevue": 0.00010080024446088521,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": 5.158632881741993e-06,
+          "ecart_type_variance_prevue": 0.00011073097384898864,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 225,
+          "pire_ratio_observation_prevision": 9.141180952049082
+        },
+        "vix_calibrated:croissante": {
+          "QLIKE": 0.3061262332839434,
+          "MAE": 6.865117017050497e-05,
+          "RMSE": 0.00013988920915473173,
+          "R2": 0.05621345991742266,
+          "R2_vs_EWMA": 0.29149389470126763,
+          "ann_MAE_pp": 4.841912510486707,
+          "calibration_ratio": 1.0863472167002823,
+          "moyenne_variance_prevue": 0.00010389999853973171,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": 8.258386960588512e-06,
+          "ecart_type_variance_prevue": 6.758596968241356e-05,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 155,
+          "pire_ratio_observation_prevision": 10.321068077156308
+        },
+        "ridge_direct_h1_vix:croissante": {
+          "QLIKE": 0.2975461267045355,
+          "MAE": 6.745594272387719e-05,
+          "RMSE": 0.00013657982391622714,
+          "R2": 0.10033992808701087,
+          "R2_vs_EWMA": 0.32461989382887535,
+          "ann_MAE_pp": 4.778997376180935,
+          "calibration_ratio": 1.0689220454900505,
+          "moyenne_variance_prevue": 0.00010223342708314266,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": 6.591815503999465e-06,
+          "ecart_type_variance_prevue": 6.957547469453707e-05,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 181,
+          "pire_ratio_observation_prevision": 8.930192549468659
+        },
+        "har_vix:croissante": {
+          "QLIKE": 0.29894135919562037,
+          "MAE": 6.847287747271868e-05,
+          "RMSE": 0.0001406129532746141,
+          "R2": 0.046422469819795587,
+          "R2_vs_EWMA": 0.2841437408619457,
+          "ann_MAE_pp": 4.797571868252609,
+          "calibration_ratio": 1.0819258343326574,
+          "moyenne_variance_prevue": 0.00010347713040468447,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": 7.835518825541281e-06,
+          "ecart_type_variance_prevue": 7.432448260090457e-05,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 166,
+          "pire_ratio_observation_prevision": 9.511503678337487
+        },
+        "garch:croissante": {
+          "QLIKE": 0.31745417718430613,
+          "MAE": 7.07520535275262e-05,
+          "RMSE": 0.00015775137863535053,
+          "R2": -0.20019462126549104,
+          "R2_vs_EWMA": 0.09900684042506191,
+          "ann_MAE_pp": 4.784071472970256,
+          "calibration_ratio": 1.0127625875170472,
+          "moyenne_variance_prevue": 9.686224601719346e-05,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": 1.2206344380502606e-06,
+          "ecart_type_variance_prevue": 0.0001062764734682932,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 244,
+          "pire_ratio_observation_prevision": 8.678410210176123
+        },
+        "vix_calibrated:15": {
+          "QLIKE": 0.30681113675696553,
+          "MAE": 6.910102103963821e-05,
+          "RMSE": 0.00013999482626917897,
+          "R2": 0.05478779397655875,
+          "R2_vs_EWMA": 0.29042363889625233,
+          "ann_MAE_pp": 4.873159617384677,
+          "calibration_ratio": 1.0918725277663301,
+          "moyenne_variance_prevue": 0.0001044284481945646,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": 8.786836615421407e-06,
+          "ecart_type_variance_prevue": 6.811741904350061e-05,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 155,
+          "pire_ratio_observation_prevision": 10.267417071020894
+        },
+        "ridge_direct_h1_vix:15": {
+          "QLIKE": 0.30017854348989825,
+          "MAE": 6.731944700991271e-05,
+          "RMSE": 0.00013649485580796353,
+          "R2": 0.10145896066858706,
+          "R2_vs_EWMA": 0.325459958168006,
+          "ann_MAE_pp": 4.792397454370153,
+          "calibration_ratio": 1.073452696664839,
+          "moyenne_variance_prevue": 0.00010266674586300236,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": 7.025134283859175e-06,
+          "ecart_type_variance_prevue": 6.382624231291486e-05,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 168,
+          "pire_ratio_observation_prevision": 9.418501102631982
+        },
+        "har_vix:15": {
+          "QLIKE": 0.3011818953314708,
+          "MAE": 6.794279132915552e-05,
+          "RMSE": 0.0001392342796356145,
+          "R2": 0.06502996169973319,
+          "R2_vs_EWMA": 0.29811249443208976,
+          "ann_MAE_pp": 4.797560539923058,
+          "calibration_ratio": 1.0793811837063916,
+          "moyenne_variance_prevue": 0.00010323375591788252,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": 7.5921443387393355e-06,
+          "ecart_type_variance_prevue": 6.744035967855527e-05,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 157,
+          "pire_ratio_observation_prevision": 9.707836702425404
+        },
+        "garch:15": {
+          "QLIKE": 0.31240334218836663,
+          "MAE": 6.987851877693096e-05,
+          "RMSE": 0.00015728289540098382,
+          "R2": -0.19307663397765995,
+          "R2_vs_EWMA": 0.10435035533726422,
+          "ann_MAE_pp": 4.753453399221341,
+          "calibration_ratio": 1.0308597207404997,
+          "moyenne_variance_prevue": 9.859308500364691e-05,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": 2.951473424503725e-06,
+          "ecart_type_variance_prevue": 0.00010609553320763716,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 232,
+          "pire_ratio_observation_prevision": 9.159105140507506
+        },
+        "rv20": {
+          "QLIKE": 0.5221511682301972,
+          "MAE": 8.135791354400694e-05,
+          "RMSE": 0.00018137255040793723,
+          "R2": -0.5865306599812232,
+          "R2_vs_EWMA": -0.19101789557411264,
+          "ann_MAE_pp": 5.350463555443817,
+          "calibration_ratio": 0.9452005278740425,
+          "moyenne_variance_prevue": 9.040050175133029e-05,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": -5.241109827812911e-06,
+          "ecart_type_variance_prevue": 0.00014127320306078862,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 354,
+          "pire_ratio_observation_prevision": 10.614357526361639
+        },
+        "ewma": {
+          "QLIKE": 0.45749569085298913,
+          "MAE": 7.805348961638862e-05,
+          "RMSE": 0.00016619288098374107,
+          "R2": -0.33207961515679796,
+          "R2_vs_EWMA": 0.0,
+          "ann_MAE_pp": 5.2192068180005835,
+          "calibration_ratio": 0.9461440982916961,
+          "moyenne_variance_prevue": 9.049074634671309e-05,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": -5.15086523243009e-06,
+          "ecart_type_variance_prevue": 0.00011366438736011293,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 328,
+          "pire_ratio_observation_prevision": 10.32521260719713
+        },
+        "vix_raw": {
+          "QLIKE": 0.33932196163605394,
+          "MAE": 8.62477236575012e-05,
+          "RMSE": 0.0001474077342043632,
+          "R2": -0.04796285859664606,
+          "R2_vs_EWMA": 0.21328811981460194,
+          "ann_MAE_pp": 6.045933098764212,
+          "calibration_ratio": 1.352862695741854,
+          "moyenne_variance_prevue": 0.00012938996846605498,
+          "moyenne_variance_observee": 9.56416115791432e-05,
+          "erreur_signee_prevision_moins_observation": 3.374835688691177e-05,
+          "ecart_type_variance_prevue": 8.439413487432894e-05,
+          "ecart_type_variance_observee": 0.00014399497119881345,
+          "sous_estimations": 111,
+          "pire_ratio_observation_prevision": 8.257163129238295
+        }
+      },
+      "contrastes": {
+        "etendu:vix_calibrated:5>10": {
+          "n": 711,
+          "gain": -0.0009606372678498126,
+          "gain_relatif": -0.0030974865237486057,
+          "mediane": 0.022919612158422975,
+          "favorables": 444,
+          "defavorables": 267,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": 0.015300026051176654
+            },
+            "2025": {
+              "n": 250,
+              "gain": 0.00467678773266401
+            },
+            "2026": {
+              "n": 209,
+              "gain": -0.02731012725121405
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.02345580086061578
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.0016526156455955291
+            }
+          },
+          "retrait_annee": {
+            "2024": -0.009888060266531008,
+            "2025": -0.0040178091770221675,
+            "2026": 0.010009568721240083
+          },
+          "intervalles": {
+            "20": [
+              -0.03164790763928468,
+              0.026234855935370994
+            ],
+            "40": [
+              -0.03636084315086464,
+              0.030278645212861707
+            ]
+          }
+        },
+        "etendu:vix_calibrated:5>croissante": {
+          "n": 711,
+          "gain": 0.00400821297903531,
+          "gain_relatif": 0.012924114129639579,
+          "mediane": 0.03487616760193246,
+          "favorables": 436,
+          "defavorables": 275,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": 0.02297215831727511
+            },
+            "2025": {
+              "n": 250,
+              "gain": 0.0015641420696815302
+            },
+            "2026": {
+              "n": 209,
+              "gain": -0.015933875527653612
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.04235679049350669
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.009394414324354158
+            }
+          },
+          "retrait_annee": {
+            "2024": -0.006403364853723798,
+            "2025": 0.005333631042676188,
+            "2026": 0.012310795644170737
+          },
+          "intervalles": {
+            "20": [
+              -0.04590700599713732,
+              0.0416004766723993
+            ],
+            "40": [
+              -0.0531377502395053,
+              0.046868356099337934
+            ]
+          }
+        },
+        "etendu:vix_calibrated:10>croissante": {
+          "n": 711,
+          "gain": 0.00496885024688512,
+          "gain_relatif": 0.01597212720461628,
+          "mediane": 0.02513111442377025,
+          "favorables": 565,
+          "defavorables": 146,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": 0.0076721322660984565
+            },
+            "2025": {
+              "n": 250,
+              "gain": -0.0031126456629824873
+            },
+            "2026": {
+              "n": 209,
+              "gain": 0.011376251723560438
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.018900989632890906
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.007741798678758631
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.0034846954128072097,
+            "2025": 0.009351440219698358,
+            "2026": 0.002301226922930655
+          },
+          "intervalles": {
+            "20": [
+              -0.01729095571484581,
+              0.021171878018204308
+            ],
+            "40": [
+              -0.0207416724860491,
+              0.022873486885956775
+            ]
+          }
+        },
+        "etendu:vix_calibrated:5>15": {
+          "n": 711,
+          "gain": 0.00332330950601313,
+          "gain_relatif": 0.010715705869044703,
+          "mediane": 0.036397293629957694,
+          "favorables": 432,
+          "defavorables": 279,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": 0.023930815033401234
+            },
+            "2025": {
+              "n": 250,
+              "gain": 0.0019723696370796302
+            },
+            "2026": {
+              "n": 209,
+              "gain": -0.01990806095173055
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.04047017844840731
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.008410779064297453
+            }
+          },
+          "retrait_annee": {
+            "2024": -0.007990615097258772,
+            "2025": 0.004055923317799188,
+            "2026": 0.012995334258340674
+          },
+          "intervalles": {
+            "20": [
+              -0.04541887646740887,
+              0.041380930538364946
+            ],
+            "40": [
+              -0.052804981742733965,
+              0.04661260547106319
+            ]
+          }
+        },
+        "etendu:vix_calibrated:10>15": {
+          "n": 711,
+          "gain": 0.004283946773862943,
+          "gain_relatif": 0.01377053833587318,
+          "mediane": 0.018687075687738197,
+          "favorables": 565,
+          "defavorables": 146,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": 0.008630788982224583
+            },
+            "2025": {
+              "n": 250,
+              "gain": -0.00270441809558438
+            },
+            "2026": {
+              "n": 209,
+              "gain": 0.007402066299483497
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.017014377587791528
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.0067581634187019205
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.0018974451692722355,
+            "2025": 0.008073732494821358,
+            "2026": 0.0029857655371005984
+          },
+          "intervalles": {
+            "20": [
+              -0.016708916605115472,
+              0.019859450575452513
+            ],
+            "40": [
+              -0.019499366003856232,
+              0.02117966560886775
+            ]
+          }
+        },
+        "etendu:ridge_direct_h1_vix:5>10": {
+          "n": 711,
+          "gain": 0.0010185032849047125,
+          "gain_relatif": 0.0033487592900161185,
+          "mediane": 0.026330684838804297,
+          "favorables": 442,
+          "defavorables": 269,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": 0.028302247747739078
+            },
+            "2025": {
+              "n": 250,
+              "gain": -0.010031006954828968
+            },
+            "2026": {
+              "n": 209,
+              "gain": -0.018661525637108878
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.0539592384518691
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.007405242513352536
+            }
+          },
+          "retrait_annee": {
+            "2024": -0.013960807400572975,
+            "2025": 0.007010645497341634,
+            "2026": 0.009211981461599614
+          },
+          "intervalles": {
+            "20": [
+              -0.04650353525021852,
+              0.03879019394030564
+            ],
+            "40": [
+              -0.052504654952606866,
+              0.04309287014948805
+            ]
+          }
+        },
+        "etendu:ridge_direct_h1_vix:5>croissante": {
+          "n": 711,
+          "gain": 0.006597347549121542,
+          "gain_relatif": 0.02169156371120862,
+          "mediane": 0.041319262508967336,
+          "favorables": 453,
+          "defavorables": 258,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": 0.029393269669709496
+            },
+            "2025": {
+              "n": 250,
+              "gain": -0.003397016908768947
+            },
+            "2026": {
+              "n": 209,
+              "gain": -0.008933663263871485
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.04585642986860728
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.012690878991683446
+            }
+          },
+          "retrait_annee": {
+            "2024": -0.005918060673946354,
+            "2025": 0.012017284890710743,
+            "2026": 0.01306344567644334
+          },
+          "intervalles": {
+            "20": [
+              -0.050304378525598686,
+              0.04961993203986076
+            ],
+            "40": [
+              -0.0561047978214759,
+              0.053292770424991656
+            ]
+          }
+        },
+        "etendu:ridge_direct_h1_vix:10>croissante": {
+          "n": 711,
+          "gain": 0.005578844264216829,
+          "gain_relatif": 0.018404436448727694,
+          "mediane": 0.017652585605738125,
+          "favorables": 501,
+          "defavorables": 210,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": 0.001091021921970416
+            },
+            "2025": {
+              "n": 250,
+              "gain": 0.0066339900460600275
+            },
+            "2026": {
+              "n": 209,
+              "gain": 0.009727862373237387
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": 0.00810280858326182
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.005285636478330911
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.008042746726626623,
+            "2025": 0.005006639393369108,
+            "2026": 0.0038514642148437285
+          },
+          "intervalles": {
+            "20": [
+              -0.01320691776641131,
+              0.0212575996535175
+            ],
+            "40": [
+              -0.012716314782335118,
+              0.022114134021025956
+            ]
+          }
+        },
+        "etendu:ridge_direct_h1_vix:5>15": {
+          "n": 711,
+          "gain": 0.003964930763758793,
+          "gain_relatif": 0.013036382823890616,
+          "mediane": 0.03890804422377081,
+          "favorables": 445,
+          "defavorables": 266,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": 0.03643478259220071
+            },
+            "2025": {
+              "n": 250,
+              "gain": -0.018122641828446355
+            },
+            "2026": {
+              "n": 209,
+              "gain": -0.008764779823399464
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.055281099028382644
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.010847515072422006
+            }
+          },
+          "retrait_annee": {
+            "2024": -0.013861654553817162,
+            "2025": 0.015943007006820154,
+            "2026": 0.009264750510205156
+          },
+          "intervalles": {
+            "20": [
+              -0.06224163785607122,
+              0.0522451845165268
+            ],
+            "40": [
+              -0.07075165984975947,
+              0.05644742259788033
+            ]
+          }
+        },
+        "etendu:ridge_direct_h1_vix:10>15": {
+          "n": 711,
+          "gain": 0.002946427478854079,
+          "gain_relatif": 0.009720174057048607,
+          "mediane": 0.012950834792611055,
+          "favorables": 541,
+          "defavorables": 170,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": 0.008132534844461633
+            },
+            "2025": {
+              "n": 250,
+              "gain": -0.00809163487361739
+            },
+            "2026": {
+              "n": 209,
+              "gain": 0.00989674581370941
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.0013218605765135446
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.0034422725590694697
+            }
+          },
+          "retrait_annee": {
+            "2024": 9.915284675581526e-05,
+            "2025": 0.008932361509478522,
+            "2026": 5.27690486055462e-05
+          },
+          "intervalles": {
+            "20": [
+              -0.019614548578574875,
+              0.018620848254333928
+            ],
+            "40": [
+              -0.021258364129447087,
+              0.018961104537324552
+            ]
+          }
+        },
+        "etendu:har_vix:5>10": {
+          "n": 711,
+          "gain": 0.0019288334224963964,
+          "gain_relatif": 0.006330151444686363,
+          "mediane": 0.01713822587345759,
+          "favorables": 428,
+          "defavorables": 283,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": 0.019771365067710885
+            },
+            "2025": {
+              "n": 250,
+              "gain": -0.005414005969670054
+            },
+            "2026": {
+              "n": 209,
+              "gain": -0.010801349001199483
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.040596128757093466
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.006868938919026461
+            }
+          },
+          "retrait_annee": {
+            "2024": -0.007867066304288026,
+            "2025": 0.005910850446447831,
+            "2026": 0.007228849610847869
+          },
+          "intervalles": {
+            "20": [
+              -0.03831236368845022,
+              0.038430238601652233
+            ],
+            "40": [
+              -0.04218873003076355,
+              0.04141689116519271
+            ]
+          }
+        },
+        "etendu:har_vix:5>croissante": {
+          "n": 711,
+          "gain": 0.005764371678400362,
+          "gain_relatif": 0.01891783151523204,
+          "mediane": 0.031221866097484785,
+          "favorables": 445,
+          "defavorables": 266,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": 0.025175382334039084
+            },
+            "2025": {
+              "n": 250,
+              "gain": -0.008695586205836058
+            },
+            "2026": {
+              "n": 209,
+              "gain": -0.00034369154725445234
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.04648425179898515
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.011834070481110768
+            }
+          },
+          "retrait_annee": {
+            "2024": -0.004892653779597376,
+            "2025": 0.013605997429070867,
+            "2026": 0.008307370112985733
+          },
+          "intervalles": {
+            "20": [
+              -0.05297020945971768,
+              0.05145527670315055
+            ],
+            "40": [
+              -0.05909554785826083,
+              0.05559194994021155
+            ]
+          }
+        },
+        "etendu:har_vix:10>croissante": {
+          "n": 711,
+          "gain": 0.003835538255903965,
+          "gain_relatif": 0.012667869603618119,
+          "mediane": 0.023022654404417864,
+          "favorables": 554,
+          "defavorables": 157,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": 0.005404017266328206
+            },
+            "2025": {
+              "n": 250,
+              "gain": -0.003281580236166002
+            },
+            "2026": {
+              "n": 209,
+              "gain": 0.010457657453945033
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.005888123041891686
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.004965131562084307
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.0029744125246906573,
+            "2025": 0.007695146982623036,
+            "2026": 0.0010785205021378625
+          },
+          "intervalles": {
+            "20": [
+              -0.018396245895347982,
+              0.020816272785000756
+            ],
+            "40": [
+              -0.021163217173240604,
+              0.02225194385091167
+            ]
+          }
+        },
+        "etendu:har_vix:5>15": {
+          "n": 711,
+          "gain": 0.0035238355425499424,
+          "gain_relatif": 0.01156471698921494,
+          "mediane": 0.02907181833556738,
+          "favorables": 443,
+          "defavorables": 268,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": 0.030129747235118003
+            },
+            "2025": {
+              "n": 250,
+              "gain": -0.01989189876679371
+            },
+            "2026": {
+              "n": 209,
+              "gain": -0.0005467681377909129
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.046134386593988816
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.009292608600797773
+            }
+          },
+          "retrait_annee": {
+            "2024": -0.01108333166121292,
+            "2025": 0.01622217302050203,
+            "2026": 0.005218568947313361
+          },
+          "intervalles": {
+            "20": [
+              -0.0610378194797817,
+              0.05315303570525841
+            ],
+            "40": [
+              -0.06766781802488946,
+              0.05696975123151806
+            ]
+          }
+        },
+        "etendu:har_vix:10>15": {
+          "n": 711,
+          "gain": 0.0015950021200535416,
+          "gain_relatif": 0.005267912226721021,
+          "mediane": 0.015762983286057963,
+          "favorables": 556,
+          "defavorables": 155,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": 0.010358382167407122
+            },
+            "2025": {
+              "n": 250,
+              "gain": -0.014477892797123663
+            },
+            "2026": {
+              "n": 209,
+              "gain": 0.010254580863408571
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.0055382578368953425
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.002423669681771311
+            }
+          },
+          "retrait_annee": {
+            "2024": -0.0032162653569248905,
+            "2025": 0.0103113225740542,
+            "2026": -0.0020102806635345053
+          },
+          "intervalles": {
+            "20": [
+              -0.027427175711548984,
+              0.02047410641063833
+            ],
+            "40": [
+              -0.029801550119171495,
+              0.021215940563330385
+            ]
+          }
+        },
+        "etendu:garch:5>10": {
+          "n": 711,
+          "gain": 0.010837914306987197,
+          "gain_relatif": 0.03363631076613204,
+          "mediane": 0.02336570505180746,
+          "favorables": 458,
+          "defavorables": 253,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": 0.026762121681831657
+            },
+            "2025": {
+              "n": 250,
+              "gain": 0.008371630570200182
+            },
+            "2026": {
+              "n": 209,
+              "gain": -0.005412465234946063
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.012820995566711601
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.013586359096082502
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.0020952122188372954,
+            "2025": 0.012175378372489913,
+            "2026": 0.017603510570461396
+          },
+          "intervalles": {
+            "20": [
+              -0.021904031083756884,
+              0.038118100306863606
+            ],
+            "40": [
+              -0.028740877116059545,
+              0.04240607625221257
+            ]
+          }
+        },
+        "etendu:garch:5>croissante": {
+          "n": 711,
+          "gain": 0.004754592449840231,
+          "gain_relatif": 0.014756247805541911,
+          "mediane": 0.021627236914877335,
+          "favorables": 434,
+          "defavorables": 277,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": 0.023931951451342116
+            },
+            "2025": {
+              "n": 250,
+              "gain": 0.006909790554642079
+            },
+            "2026": {
+              "n": 209,
+              "gain": -0.02094633575388676
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.060984937490734206
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.01239152371452234
+            }
+          },
+          "retrait_annee": {
+            "2024": -0.0057741536686313965,
+            "2025": 0.0035858299201212205,
+            "2026": 0.015454779690037316
+          },
+          "intervalles": {
+            "20": [
+              -0.033677323571817595,
+              0.040156176894281026
+            ],
+            "40": [
+              -0.041224198144818786,
+              0.045801475666710105
+            ]
+          }
+        },
+        "etendu:garch:10>croissante": {
+          "n": 711,
+          "gain": -0.006083321857146967,
+          "gain_relatif": -0.019537223067185222,
+          "mediane": 0.004277580196421216,
+          "favorables": 393,
+          "defavorables": 318,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": -0.0028301702304895362
+            },
+            "2025": {
+              "n": 250,
+              "gain": -0.001461840015558101
+            },
+            "2026": {
+              "n": 209,
+              "gain": -0.015533870518940694
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.04816394192402261
+            },
+            "calme": {
+              "n": 637,
+              "gain": -0.0011948353815601559
+            }
+          },
+          "retrait_annee": {
+            "2024": -0.007869365887468694,
+            "2025": -0.008589548452368694,
+            "2026": -0.0021487308804240806
+          },
+          "intervalles": {
+            "20": [
+              -0.025196101265514165,
+              0.010892581895845722
+            ],
+            "40": [
+              -0.024239593005759653,
+              0.009156714330405739
+            ]
+          }
+        },
+        "etendu:garch:5>15": {
+          "n": 711,
+          "gain": 0.00980542744577971,
+          "gain_relatif": 0.030431907414914045,
+          "mediane": 0.02494814405625334,
+          "favorables": 462,
+          "defavorables": 249,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": 0.023846953005449072
+            },
+            "2025": {
+              "n": 250,
+              "gain": 0.005695633046349989
+            },
+            "2026": {
+              "n": 209,
+              "gain": -0.002209002416321973
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.024945889653556007
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.01384247213235874
+            }
+          },
+          "retrait_annee": {
+            "2024": 0.0020963545894906476,
+            "2025": 0.012034166274103848,
+            "2026": 0.014807451033786188
+          },
+          "intervalles": {
+            "20": [
+              -0.027627775944279207,
+              0.04103232354956763
+            ],
+            "40": [
+              -0.03541343829746993,
+              0.045450191877538855
+            ]
+          }
+        },
+        "etendu:garch:10>15": {
+          "n": 711,
+          "gain": -0.0010324868612074857,
+          "gain_relatif": -0.003315939316551145,
+          "mediane": 0.00231568928945336,
+          "favorables": 424,
+          "defavorables": 287,
+          "egalites": 0,
+          "annees": {
+            "2024": {
+              "n": 252,
+              "gain": -0.002915168676382582
+            },
+            "2025": {
+              "n": 250,
+              "gain": -0.002675997523850186
+            },
+            "2026": {
+              "n": 209,
+              "gain": 0.0032034628186240898
+            }
+          },
+          "regimes": {
+            "stress": {
+              "n": 74,
+              "gain": -0.012124894086844407
+            },
+            "calme": {
+              "n": 637,
+              "gain": 0.0002561130362762382
+            }
+          },
+          "retrait_annee": {
+            "2024": 1.1423706533512398e-06,
+            "2025": -0.00014121209838606488,
+            "2026": -0.0027960595366752134
+          },
+          "intervalles": {
+            "20": [
+              -0.00757890456596387,
+              0.004493414355192899
+            ],
+            "40": [
+              -0.008246766024359302,
+              0.004712196821443593
+            ]
+          }
+        }
+      }
+    }
+  },
+  "completude": [
+    {
+      "objet": "ajustements",
+      "attendus": 64,
+      "valides": 64,
+      "manquants": [],
+      "inattendus": [],
+      "doublons": 0
+    },
+    {
+      "objet": "prévisions par calendrier exact et positivité",
+      "attendus": 64,
+      "valides": 64,
+      "manquants": [],
+      "inattendus": [],
+      "doublons": 0
+    },
+    {
+      "objet": "métriques de validation",
+      "attendus": 16,
+      "valides": 16,
+      "manquants": [],
+      "inattendus": [],
+      "doublons": 0
+    },
+    {
+      "objet": "métriques principale",
+      "attendus": 19,
+      "valides": 19,
+      "manquants": [],
+      "inattendus": [],
+      "doublons": 0
+    },
+    {
+      "objet": "métriques quotidienne",
+      "attendus": 19,
+      "valides": 19,
+      "manquants": [],
+      "inattendus": [],
+      "doublons": 0
+    },
+    {
+      "objet": "contrastes appariés principale",
+      "attendus": 20,
+      "valides": 20,
+      "manquants": [],
+      "inattendus": [],
+      "doublons": 0
+    },
+    {
+      "objet": "contrastes appariés quotidienne",
+      "attendus": 20,
+      "valides": 20,
+      "manquants": [],
+      "inattendus": [],
+      "doublons": 0
+    }
+  ],
+  "compteurs": {
+    "attendus": 64,
+    "nouveaux_valides": 64,
+    "reutilisations": 0,
+    "facteurs_analytiques": 16,
+    "garch_valides_incluant_ancres": 16,
+    "estimateurs_fits_sans_facteurs": 48,
+    "echecs": 0,
+    "bloques": 0
+  },
+  "decisions": {},
+  "secondes_experience": 1.6338487919420004,
+  "reutilisation_interlot": {},
+  "provenance": {
+    "capture": {
+      "sha256": {
+        "SPX_History.csv": "3d3d75c9b34838c37e9be1cf71ae8c3eeb1af2dd3c3e11f8d1e5c266d53c901d",
+        "VIX_History.csv": "768a06929407201bd6e943863f641ff3572bce7ef07453bd6728ef6bc95cb0c6"
+      },
+      "start": "2011-10-06",
+      "end": "2026-11-30",
+      "sessions": 3809,
+      "vix_hors_xnys": 34,
+      "manifest_sha256": "12042084ea94f914ea32f555df65eba5cc0ed08fb6f927737e5b359dabfcc50b"
+    },
+    "sources_sha256": {
+      "run.py": "53db9e7fcb681e31a3caf8df06a2a378f704b8858a557dc300199dcc87c60851",
+      "configs/profondeur.json": "4caf39b47bdc925a34e263f3b78b3c3749e1c21397d4363ed379108b2237d59a",
+      "configs/experiment.json": "a636e9e00ddc07e5c81a2e3351805ab4717b88a7622cee91d3c831b38a610dc8",
+      "results/protocole.json": "3f515c2c5b00ed98268771d87f640c66b92c62e75585cf92f093a567f3819a7b",
+      "src/course_research/model_studies.py": "bdb546dad1ef6178b99470db46a25060646708dfcd7f5455b82977fed9cb3a6f",
+      "src/course_research/garch_box.py": "c4f5e1744a5e6707c8e472bad180bf58e17a990ae440ef32f03836a7e9331d00",
+      "src/course_research/qlike_ridge.py": "da0f8c673909fd3d38e0a6c581aee7ef315a9be34cc9ea3115401db278989e1e",
+      "src/course_research/depth.py": "64fb9188532225f947a5c0f1e21317b620074104585f34cd3471ba4ab69c183b",
+      "src/course_research/depth_stats.py": "874d58c3a867e5751a899df64640a70eb91fb7591d63f021c66d47064807b501",
+      "src/course_research/depth_input.py": "99e983dc3da5a873c46470e6f7f34a65499cc73930ad6152472055f6c3bf291a",
+      "src/course_research/depth_qlike.py": "5672250b09289f26340ad90597fd0b77a860bb7d27cc76a7d70cb8a9cec134e9",
+      "src/course_research/depth_reuse.py": "c58ec35d17974bad0fc3c5e3fecb3e9ad94f2c2c1c2f8391a704d158ae9bc038",
+      "src/course_research/evidence.py": "fb46d5eca3f3460f44cc1261909988540575e38e66c3181adec7f47425bc8afe",
+      "src/volatility_ml/data.py": "9e3f42d9f856552ca7482a1e73d43fa4362c0bc2337915a6d182150ac73dbde3",
+      "src/volatility_ml/models.py": "39f3efaefe107133667d2e61a94d1fd0911c8e616ca82a91214f5f43d17976b6",
+      "src/volatility_ml/pipeline.py": "a0fd342692e99377ce1056b6e41719f0b4647a1e73c96f95ad1f403679950153",
+      "src/volatility_ml/garch.py": "fc25715297c52ca8f22791bc684f3ae882a328d9e3caab051ad4ef747836f575"
+    },
+    "environnement": {
+      "python": "3.11.16",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pandas": "3.0.2",
+      "scikit-learn": "1.9.0",
+      "xgboost": "2.1.1",
+      "exchange-calendars": "4.13.2",
+      "threads_numeriques": 1
+    },
+    "diagnostic_etendu": {
+      "plage_spx": {
+        "premiere_cloture": "2003-09-22",
+        "derniere_cloture": "2026-11-30",
+        "seances": 5835,
+        "premier_rendement": "2003-09-23",
+        "sha256_csv": "3d3d75c9b34838c37e9be1cf71ae8c3eeb1af2dd3c3e11f8d1e5c266d53c901d"
+      },
+      "controles_xnys": {
+        "1990-01-02": {
+          "SPX": {
+            "manquantes": [
+              "1999-12-31"
+            ],
+            "hors_xnys": 0,
+            "seances": 9296
+          },
+          "CLOSE": {
+            "manquantes": [
+              "1991-03-01",
+              "1997-01-31",
+              "1997-11-26",
+              "1999-12-31"
+            ],
+            "hors_xnys": 35,
+            "seances": 9296
+          }
+        },
+        "2003-09-22": {
+          "SPX": {
+            "manquantes": [],
+            "hors_xnys": 0,
+            "seances": 5835
+          },
+          "CLOSE": {
+            "manquantes": [],
+            "hors_xnys": 35,
+            "seances": 5835
+          }
+        },
+        "2009-01-02": {
+          "SPX": {
+            "manquantes": [],
+            "hors_xnys": 0,
+            "seances": 4505
+          },
+          "CLOSE": {
+            "manquantes": [],
+            "hors_xnys": 34,
+            "seances": 4505
+          }
+        },
+        "2011-10-06": {
+          "SPX": {
+            "manquantes": [],
+            "hors_xnys": 0,
+            "seances": 3809
+          },
+          "CLOSE": {
+            "manquantes": [],
+            "hors_xnys": 34,
+            "seances": 3809
+          }
+        },
+        "2014-10-06": {
+          "SPX": {
+            "manquantes": [],
+            "hors_xnys": 0,
+            "seances": 3056
+          },
+          "CLOSE": {
+            "manquantes": [],
+            "hors_xnys": 34,
+            "seances": 3056
+          }
+        }
+      },
+      "premiere_origine_complete": "2003-12-16",
+      "vix_hors_xnys": 35,
+      "fenetres": {
+        "15": {
+          "etat": "IMPLEMENTE",
+          "supports": {
+            "2023-01-03": {
+              "ridge": {
+                "debut_theorique": "2008-01-03",
+                "premiere_observation": "2008-01-03",
+                "derniere_observation": "2022-12-01",
+                "n": 3756,
+                "derniere_maturite": "2022-12-30",
+                "unite": "labels mûrs",
+                "sha256_train": "1db6b5327920db904f5a2cdac57176d9820322baf575c5f429a1eb7e62b0b0f6"
+              },
+              "garch": {
+                "debut_theorique": "2008-01-03",
+                "premiere_observation": "2008-01-03",
+                "derniere_observation": "2022-12-30",
+                "n": 3776,
+                "derniere_maturite": null,
+                "unite": "rendements de vraisemblance",
+                "sha256_train": "5f2feeaa3a5c6e82fa12e6919a2d48aaacde2f422ed5b63ce3811782651e489f"
+              }
+            },
+            "2024-01-02": {
+              "ridge": {
+                "debut_theorique": "2009-01-02",
+                "premiere_observation": "2009-01-02",
+                "derniere_observation": "2023-11-30",
+                "n": 3754,
+                "derniere_maturite": "2023-12-29",
+                "unite": "labels mûrs",
+                "sha256_train": "62c31e0efd9ea351f44909fe467b309391eb1c17b20a009344214ecf0ca6e1d1"
+              },
+              "garch": {
+                "debut_theorique": "2009-01-02",
+                "premiere_observation": "2009-01-02",
+                "derniere_observation": "2023-12-29",
+                "n": 3774,
+                "derniere_maturite": null,
+                "unite": "rendements de vraisemblance",
+                "sha256_train": "3c0b88188d40b98a883d93a786ee4212cc7ca747ef7324713b2c34e5684844b5"
+              }
+            },
+            "2025-01-02": {
+              "ridge": {
+                "debut_theorique": "2010-01-02",
+                "premiere_observation": "2010-01-04",
+                "derniere_observation": "2024-12-02",
+                "n": 3754,
+                "derniere_maturite": "2024-12-31",
+                "unite": "labels mûrs",
+                "sha256_train": "5f27a17e593986f48ef56ee93c5513f5d87284d7c406b2e979b8012549659032"
+              },
+              "garch": {
+                "debut_theorique": "2010-01-02",
+                "premiere_observation": "2010-01-04",
+                "derniere_observation": "2024-12-31",
+                "n": 3774,
+                "derniere_maturite": null,
+                "unite": "rendements de vraisemblance",
+                "sha256_train": "9760859ce6b01132de5c53c6ca81f619743619e11819cfdf24e5d1a256bc4f07"
+              }
+            },
+            "2026-01-02": {
+              "ridge": {
+                "debut_theorique": "2011-01-02",
+                "premiere_observation": "2011-01-03",
+                "derniere_observation": "2025-12-02",
+                "n": 3752,
+                "derniere_maturite": "2025-12-31",
+                "unite": "labels mûrs",
+                "sha256_train": "c7215d629de16a91d5b565194bb64e60532bfe8a90a4585a91c5cd3cdf1a5618"
+              },
+              "garch": {
+                "debut_theorique": "2011-01-02",
+                "premiere_observation": "2011-01-03",
+                "derniere_observation": "2025-12-31",
+                "n": 3772,
+                "derniere_maturite": null,
+                "unite": "rendements de vraisemblance",
+                "sha256_train": "b60618cafae55bb52f5301c1921a206f6138333701c17df94a64dd319e8dd62e"
+              }
+            }
+          },
+          "complet": true
+        },
+        "20": {
+          "etat": "BLOQUE",
+          "supports": {
+            "2023-01-03": {
+              "ridge": {
+                "debut_theorique": "2003-01-03",
+                "motif": "historique ou warm-up incomplet"
+              },
+              "garch": {
+                "debut_theorique": "2003-01-03",
+                "motif": "historique ou warm-up incomplet"
+              }
+            },
+            "2024-01-02": {
+              "ridge": {
+                "debut_theorique": "2004-01-02",
+                "premiere_observation": "2004-01-02",
+                "derniere_observation": "2023-11-30",
+                "n": 5013,
+                "derniere_maturite": "2023-12-29",
+                "unite": "labels mûrs",
+                "sha256_train": "0914cf42cb251dbb107a75c55893603bbcf2ceaaa7c80255fdbcfc17b698fc57"
+              },
+              "garch": {
+                "debut_theorique": "2004-01-02",
+                "premiere_observation": "2004-01-02",
+                "derniere_observation": "2023-12-29",
+                "n": 5033,
+                "derniere_maturite": null,
+                "unite": "rendements de vraisemblance",
+                "sha256_train": "52a8d98363f4025388c5ea84091aec11b0510ab2a88f6ad1349475529c776d35"
+              }
+            },
+            "2025-01-02": {
+              "ridge": {
+                "debut_theorique": "2005-01-02",
+                "premiere_observation": "2005-01-03",
+                "derniere_observation": "2024-12-02",
+                "n": 5013,
+                "derniere_maturite": "2024-12-31",
+                "unite": "labels mûrs",
+                "sha256_train": "5685b17e335a00c9843e6d6cacfea157b58a1e9ffd0f594cd652ae867e937ba6"
+              },
+              "garch": {
+                "debut_theorique": "2005-01-02",
+                "premiere_observation": "2005-01-03",
+                "derniere_observation": "2024-12-31",
+                "n": 5033,
+                "derniere_maturite": null,
+                "unite": "rendements de vraisemblance",
+                "sha256_train": "6c1c1097db2d8b9d58a099ad732113b85510888691d5e0ed12c48af30909797c"
+              }
+            },
+            "2026-01-02": {
+              "ridge": {
+                "debut_theorique": "2006-01-02",
+                "premiere_observation": "2006-01-03",
+                "derniere_observation": "2025-12-02",
+                "n": 5011,
+                "derniere_maturite": "2025-12-31",
+                "unite": "labels mûrs",
+                "sha256_train": "61aa8302f3a8f046a93cc11a4dc9a155250cc6a9cedc1878d229c27cdf5eb5e2"
+              },
+              "garch": {
+                "debut_theorique": "2006-01-02",
+                "premiere_observation": "2006-01-03",
+                "derniere_observation": "2025-12-31",
+                "n": 5031,
+                "derniere_maturite": null,
+                "unite": "rendements de vraisemblance",
+                "sha256_train": "c206e634a7ecc46d28652d3b3368d598e91c9f925b24d4826f75dbd5a7da59bf"
+              }
+            }
+          },
+          "complet": false
+        }
+      },
+      "convention": "Série officielle composite VIXMO jusqu’au 3 octobre 2014 puis VIXWE. Aucun VIX reconstruit avant le lancement SPX de septembre 2003. Les scores étendus sont descriptifs et ne séparent pas profondeur et composition VIX."
+    },
+    "sources_stables": true,
+    "captures_stables": true
+  }
+}

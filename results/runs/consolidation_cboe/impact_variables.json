@@ -1,0 +1,56 @@
+{
+  "r": {
+    "n": 2511,
+    "changed": 50,
+    "maximum_absolute": 0.0028295460586900134,
+    "mean_absolute": 2.326043000215421e-06
+  },
+  "ewma": {
+    "n": 2511,
+    "changed": 935,
+    "maximum_absolute": 2.3066146417038405e-06,
+    "mean_absolute": 2.0778262443871582e-08
+  },
+  "log_rv5": {
+    "n": 2507,
+    "changed": 301,
+    "maximum_absolute": 1.1220583096921626,
+    "mean_absolute": 0.0013896566124400821
+  },
+  "log_rv20": {
+    "n": 2492,
+    "changed": 126,
+    "maximum_absolute": 0.07402919920011719,
+    "mean_absolute": 0.0004830205983554278
+  },
+  "log_rv60": {
+    "n": 2452,
+    "changed": 248,
+    "maximum_absolute": 0.019605934537963776,
+    "mean_absolute": 0.0003023367726403618
+  },
+  "downside20": {
+    "n": 2492,
+    "changed": 144,
+    "maximum_absolute": 0.014865662704503069,
+    "mean_absolute": 5.4588299248213855e-05
+  },
+  "signed5": {
+    "n": 2452,
+    "changed": 920,
+    "maximum_absolute": 0.04477599918647529,
+    "mean_absolute": 4.584893070079719e-05
+  },
+  "log_vix_lag1": {
+    "n": 2511,
+    "changed": 0,
+    "maximum_absolute": 0.0,
+    "mean_absolute": 0.0
+  },
+  "y": {
+    "n": 2492,
+    "changed": 128,
+    "maximum_absolute": 1.944389041807823e-06,
+    "mean_absolute": 2.0920227530789753e-08
+  }
+}

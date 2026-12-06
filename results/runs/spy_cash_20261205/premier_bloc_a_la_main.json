@@ -1,0 +1,14 @@
+{
+  "vix_calibrated": {
+    "target_weight": 0.5846355060851226,
+    "opening_fee": 0.0002922323283449657,
+    "terminal_before_next_order": 0.9676198774993661,
+    "net_block": -0.032380122500633934
+  },
+  "ridge_direct_h1_vix": {
+    "target_weight": 0.5876765336274541,
+    "opening_fee": 0.0002937519512493658,
+    "terminal_before_next_order": 0.9674512955385193,
+    "net_block": -0.032548704461480726
+  }
+}
