@@ -1,6 +1,6 @@
 # Prévision de la volatilité du S&P 500 à 20 séances
 
-[Notebook](projet.ipynb) · [Présentation](presentation/SP500_volatilite_ML.pdf) · [Résultats](results/cboe_principal.json)
+[Notebook](projet_local.ipynb) · [Présentation](presentation/SP500_volatilite_ML.pdf) · [Résultats](results/cboe_principal.json)
 
 ## 1. Project Information
 
