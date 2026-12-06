@@ -135,7 +135,7 @@ MAE et RMSE mesurent les erreurs absolues et quadratiques ; R² et R² relatif �
 
 ## 9. Installation
 
-Cloner le dépôt complet. Le notebook est consultable sur GitHub sans les données originales. Pour l'exécuter localement dans un environnement Python 3.11 compatible :
+
 
 ```bash
 python -m pip install -r requirements.txt
@@ -144,11 +144,11 @@ python run.py
 
 Avec `DOSSIER_DONNEES = None`, le notebook consulte les résultats archivés sans réentraîner les modèles.
 
-La reproduction exacte nécessite les captures originales autorisées dans `data/licencie/` et l'environnement Conda/OpenBLAS de référence (`environment.yml`, builds Apple Silicon). Une fois ces entrées disponibles :
+
 
 ```bash
 python run.py --consolider-cboe data/licencie --sortie-consolidation reproduction_cboe
-python -m pytest -o pythonpath=src -q
+
 ```
 
-Le dossier de sortie doit être neuf. Les données sous licence ne sont pas redistribuées. Le registre de consolidation documente 123 tests réussis, sans assimiler ces tests à une preuve suffisante de reproduction sur données de marché.
+
