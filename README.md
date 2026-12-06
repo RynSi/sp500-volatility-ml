@@ -7,7 +7,7 @@
 - **Project Title:** Prévision de la volatilité du S&P 500 à 20 séances
 - **Group Name:** S&P 500 Volatility
 - **Group Members:** Rayan Setti, Omar Fakhir, Sophie Zhou, Julia Nguyen
-- **Course Name:** AI In Finance
+- **Course Name:** ML
 - **Instructor:** Nicolas De Roux et Mohamed El Fakir
 - **Submission Date:** 6 décembre 2026
 
