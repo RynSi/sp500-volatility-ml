@@ -1,8 +1,0 @@
-[20261206_profondeur_spx_r1] ancres / validation: 12 contrats
-[20261206_profondeur_spx_r1] principale / validation: 116 contrats
-[20261206_profondeur_spx_r1] ancres / evaluation: 3 contrats
-[20261206_profondeur_spx_r1] principale / evaluation: 348 contrats
-[20261206_profondeur_spx_r1] recence / evaluation: 87 contrats
-[20261206_profondeur_spx_r1] courbe / evaluation: 36 contrats
-[20261206_profondeur_spx_r1] frequence / evaluation: 288 contrats
-{"etat": "VALIDE", "archive": "results/runs/20261206_profondeur_spx_r1", "compteurs": {"attendus": 890, "nouveaux_valides": 1, "reutilisations": 889, "facteurs_analytiques": 0, "garch_valides_incluant_ancres": 0, "estimateurs_fits_sans_facteurs": 1, "echecs": 0, "bloques": 0}}

@@ -1,3 +1,0 @@
-[20261206_profondeur_spx_etendu] etendu / validation: 16 contrats
-[20261206_profondeur_spx_etendu] etendu / evaluation: 48 contrats
-{"etat": "VALIDE", "archive": "results/runs/20261206_profondeur_spx_etendu", "compteurs": {"attendus": 64, "nouveaux_valides": 64, "reutilisations": 0, "facteurs_analytiques": 16, "garch_valides_incluant_ancres": 16, "estimateurs_fits_sans_facteurs": 48, "echecs": 0, "bloques": 0}}

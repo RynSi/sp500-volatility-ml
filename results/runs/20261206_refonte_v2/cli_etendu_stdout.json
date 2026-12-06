@@ -1,1 +1,0 @@
-{"etat": "VALIDE", "archive": "results/runs/20261206_refonte_v2/cli_etendu", "compteurs": {"attendus": 64, "nouveaux_valides": 64, "reutilisations": 0, "facteurs_analytiques": 16, "garch_valides_incluant_ancres": 16, "estimateurs_fits_sans_facteurs": 48, "echecs": 0, "bloques": 0}}
