@@ -1,0 +1,11 @@
+{
+  "debut_panel": "2000-01-03",
+  "fenetres_inference": ["5", "10", "15", "20"],
+  "premiere_publication_vix_spx": "2003-09-22",
+  "premiere_valeur_vix_reconstruite": "1990-01-02",
+  "transition_options_hebdomadaires": "2014-10-06",
+  "alpha_descriptif": 0.05,
+  "puissance_indicative": 0.8,
+  "blocs_inference": {"principale": [3, 1, 5], "quotidienne": [20, 40]},
+  "reference_objectif_exposition": "configs/portfolio.json"
+}

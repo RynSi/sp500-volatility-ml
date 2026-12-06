@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-05",
+  "scope": "spx_forecasts_spy_bnd_gld_educational_portfolio",
+  "authorization": "Confirmation écrite de l’utilisateur dans le chat du 5 décembre 2026, pour le backtest local : « tout est autorisé pour le backtest ».",
+  "scope_limit": "Raccordement, calcul local et restitution à l'utilisateur. Aucune diffusion publique attribuée à cette confirmation.",
+  "first_session": "2020-12-31",
+  "last_session": "2026-11-16",
+  "required_sessions": 1476,
+  "config_sha256": "9092d9cd5115ff4fd9667ed583ab7cd7470d5c3ff7f5787865c55383b3c75c0e",
+  "forecasts_sha256": "1a397e42a112acfcf0e8a1d7fe3f406a05ab91a568863abcd2fac1b9fe383f8d",
+  "overlap_tolerance_abs": "1E-8",
+  "controls": {
+    "SPY": {
+      "source_snapshot_sha256": "cb3997d6886791a6b836137986a6b30d6a02afe9c6f6f3ca7a0c149f1f8d0353",
+      "response_sha256": "91be8d2a0117fc5459e16830997ff533c7a3fc2ec2b716cfd406dd95be44df40",
+      "rows_snapshot_used": 1440,
+      "rows_api_used": 36,
+      "rows_final": 1476,
+      "common_sessions_checked": 18,
+      "exception_verified": [],
+      "splits_in_export": 0,
+      "distributions_in_export": 23
+    },
+    "BND": {
+      "source_snapshot_sha256": "07d1404635d9fef6d256721e9e54e13278a34f08ff8f729d162e6a87afbcbdb6",
+      "response_sha256": "f80b43819e3641c3d06275a4438e4f246ba64f2ec84950922c06c4b1a03c67db",
+      "rows_snapshot_used": 1440,
+      "rows_api_used": 36,
+      "rows_final": 1476,
+      "common_sessions_checked": 18,
+      "exception_verified": [
+        {
+          "date": "2026-09-01",
+          "field": "divCash",
+          "resolution": "conservation de la précision Vanguard dans la capture"
+        }
+      ],
+      "splits_in_export": 0,
+      "distributions_in_export": 70
+    },
+    "GLD": {
+      "source_snapshot_sha256": "327a5ba44c9d1874af1eebfb73dd7b46b0c25db3940357b20f0e12e98fe8b583",
+      "response_sha256": "dc0312d2ee0d160cc98acd70d803491aeb9f6a2c0dfd41e49640ee43cfd1512d",
+      "rows_snapshot_used": 1440,
+      "rows_api_used": 36,
+      "rows_final": 1476,
+      "common_sessions_checked": 18,
+      "exception_verified": [],
+      "splits_in_export": 0,
+      "distributions_in_export": 0
+    }
+  }
+}

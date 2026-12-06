@@ -1,0 +1,22 @@
+{
+  "assets": ["SPY", "BND", "GLD"],
+  "currency": "USD",
+  "exchange": "XNYS",
+  "first_input": "2020-12-31",
+  "last_input": "2026-11-16",
+  "origins": 61,
+  "warmup": 252,
+  "stride": 20,
+  "lag": 2,
+  "ewma_decay": 0.94,
+  "minimum_weights": [0.30, 0.20, 0.05],
+  "maximum_weights": [0.70, 0.60, 0.20],
+  "fixed_weights": [0.60, 0.30, 0.10],
+  "verified_bnd_distribution": {"ex_date": "2026-09-01", "per_share_usd": 0.252886},
+  "weight_atol": 1e-8,
+  "fee_bps": 5,
+  "cost_checks_bps": [0, 10],
+  "annualization": 252,
+  "gamma": 3,
+  "bootstrap": {"block_origins": 3, "draws": 4000, "seed": 20261203}
+}

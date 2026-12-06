@@ -1,0 +1,12 @@
+{
+  "status": "PAIRED",
+  "source_spy_sha256": "f3965be9bfdf484a1d9f06926b69e831406e7683cc4d5be217673096029d4ca9",
+  "multi_source_receipt_sha256": "a798fa36debb2ea59033e182c9b3fb7f32705c874937f3ed888829028ee13e54",
+  "nyfed_sofrai_sha256": "2896ddce9712b62543a0d8555da6b277575fb650935501f6e27ace40f5b8354b",
+  "nyfed_sofr_sha256": "e9bdbd3278826806d552432c3372d4b2fe40d3ee08dd8a9416411925543a8286",
+  "fixings": 1465,
+  "sessions": 1475,
+  "factors": 1474,
+  "missing_fixing_sessions_bridged": 11,
+  "max_index_reconciliation_error": 9.665933164981766e-09
+}

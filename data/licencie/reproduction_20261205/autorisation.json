@@ -1,0 +1,9 @@
+{
+  "scope": "historical_spx_educational_ml",
+  "permission_reference": "Confirmation écrite de l’utilisateur le 5 décembre 2026 pour exécuter le devoir sur les données réelles disponibles, en local. Aucun droit tiers établi par ce reçu.",
+  "sha256": {
+    "SP500.csv": "b3f93f1861f9440198e64868adedc78f2cbc0a8f3ef97211bfbf79ce61ae8b2c",
+    "VIX_History.csv": "acccc015bd21c0e497543fa9c0707a65a08fbc1165463ea63fdb9c9d50cd699e",
+    "VIXCLS_crosscheck.csv": "06832a4b21a295afa3ae7644487290860b5d83a26bf9a99154e976a3e66c20ba"
+  }
+}

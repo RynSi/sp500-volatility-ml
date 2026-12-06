@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "asset": "SPY",
+  "currency": "USD",
+  "exchange": "XNYS",
+  "execution_lag_sessions": 2,
+  "annualization_sessions": 252,
+  "static_calibration_sessions": 252,
+  "limits": {"minimum": 0.0, "maximum": 1.0},
+  "primary": {"volatility_target": 0.10, "fee_bps": 5, "stride": 20, "gamma": 3},
+  "sensitivity": {
+    "volatility_target": [0.08, 0.12],
+    "fee_bps": [0, 10],
+    "stride": [10],
+    "maximum": [0.75],
+    "gamma": [1, 5]
+  },
+  "bootstrap": {"block_sessions": 20, "draws": 2000, "seed": 20261203},
+  "tail_probability": 0.05,
+  "illustration_capital_eur_at_constant_fx": 100000000
+}

@@ -1,0 +1,14 @@
+{
+  "date_capture": "2026-12-05",
+  "source": "Cboe SPX et VIX",
+  "urls": {
+    "SPX_History.csv": "https://cdn.cboe.com/api/global/us_indices/daily_prices/SPX_History.csv",
+    "VIX_History.csv": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv"
+  },
+  "sha256": {
+    "SPX_History.csv": "3d3d75c9b34838c37e9be1cf71ae8c3eeb1af2dd3c3e11f8d1e5c266d53c901d",
+    "VIX_History.csv": "768a06929407201bd6e943863f641ff3572bce7ef07453bd6728ef6bc95cb0c6"
+  },
+  "usage": "Analyse locale personnelle et non commerciale du SPX et du VIX. Copie conservée hors Git. Aucun export de prix ni de prévisions datées.",
+  "conditions": "https://www.cboe.com/terms/"
+}

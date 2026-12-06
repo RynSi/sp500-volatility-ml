@@ -1,0 +1,12 @@
+# Numerical builds used for the Cboe consolidation, Apple Silicon.
+name: sp500-volatilite
+channels:
+  - defaults
+dependencies:
+  - python=3.11.16=h478e877_0
+  - numpy=2.4.6=py311heca761d_0
+  - numpy-base=2.4.6=py311h23175f9_0
+  - scipy=1.17.1=py311h079a9ef_1
+  - libopenblas=0.3.31=h7813bb4_3
+  - llvm-openmp=22.1.2=h4714345_1
+  - pip

@@ -1,0 +1,32 @@
+{
+  "scope": "spx_forecasts_spy_bnd_gld_educational_portfolio",
+  "price_contract": "USD_raw_EOD_open_close_divCash_splitFactor",
+  "config_sha256": "9092d9cd5115ff4fd9667ed583ab7cd7470d5c3ff7f5787865c55383b3c75c0e",
+  "rights": {
+    "forecasts": "Confirmation écrite de l’utilisateur dans le chat du 5 décembre 2026, pour le backtest local : « tout est autorisé pour le backtest ».",
+    "market_data": "Confirmation écrite de l’utilisateur dans le chat du 5 décembre 2026, pour le backtest local : « tout est autorisé pour le backtest ».",
+    "derived_aggregates": "Restitution locale sous la confirmation écrite de l’utilisateur."
+  },
+  "forecasts": {
+    "path": "predictions_local.csv",
+    "sha256": "1a397e42a112acfcf0e8a1d7fe3f406a05ab91a568863abcd2fac1b9fe383f8d",
+    "source": "Export historique attesté du devoir SPX, repris sans recalcul."
+  },
+  "prices": {
+    "SPY": {
+      "path": "SPY.csv",
+      "sha256": "f3965be9bfdf484a1d9f06926b69e831406e7683cc4d5be217673096029d4ca9",
+      "source": "Tiingo EOD brut USD SPY. Capture du laboratoire, puis complément API jusqu'au 16 novembre 2026."
+    },
+    "BND": {
+      "path": "BND.csv",
+      "sha256": "9dfa0080c03d26162ae863b30a4c8865d8851fe77db2f22278ba3426d20d88c9",
+      "source": "Tiingo EOD brut USD BND. Capture du laboratoire, puis complément API jusqu'au 16 novembre 2026."
+    },
+    "GLD": {
+      "path": "GLD.csv",
+      "sha256": "c8c409d26d51c5ec425e849903171331a7e3462a311737b2cb632940d9d3fb45",
+      "source": "Tiingo EOD brut USD GLD. Capture du laboratoire, puis complément API jusqu'au 16 novembre 2026."
+    }
+  }
+}
