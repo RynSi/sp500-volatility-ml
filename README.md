@@ -33,7 +33,7 @@ Comparer les performances hors échantillon de modèles économétriques et de M
 - **Number of samples:** 2 512 séances du 01/12/2016 au 30/11/2026, dont 1 200 observations complètes pour le développement. L'étude de profondeur utilise 3 809 séances depuis octobre 2011 et des historiques étendus.
 - **Number of features:** Six variables principales, selon la spécification.
 - **Target variable:** Y20, proxy de la variance quotidienne future.
-- **Data source:** Cboe ([SPX](https://cdn.cboe.com/api/global/us_indices/daily_prices/SPX_History.csv) et [VIX](https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv)). Les applications économiques utilisent les ETF SPY, BND et GLD (Tiingo) et les taux SOFR (Fed de New York). Les anciens résultats FRED restent archivés séparément.
+- **Data source:** Cboe ([SPX](https://cdn.cboe.com/api/global/us_indices/daily_prices/SPX_History.csv) et [VIX](https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv)). Les applications économiques utilisent les ETF SPY, BND et GLD (Tiingo) et les taux SOFR (Fed de New York). 
 
 ### Feature Description
 
