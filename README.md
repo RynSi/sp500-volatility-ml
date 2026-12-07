@@ -141,9 +141,6 @@ python -m pip install -r requirements.txt
 python run.py
 ```
 
-Avec `DOSSIER_DONNEES = None`, le notebook consulte les résultats archivés sans réentraîner les modèles.
-
-
 
 ```bash
 python run.py --consolider-cboe data/licencie --sortie-consolidation reproduction_cboe
