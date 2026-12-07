@@ -125,8 +125,8 @@ MAE et RMSE mesurent les erreurs absolues et quadratiques ; R² et R² relatif �
 
 | Chemin | Contenu |
 |---|---|
-| `projet.ipynb` | Notebook principal |
-| `run.py`, `sync_notebook.py` | Exécution et synchronisation |
+| `projet_local.ipynb` | Notebook principal |
+| `run.py` | Exécution |
 | `src/`, `configs/` | Modèles, expériences et paramètres |
 | `data/`, `results/` | Manifestes, résultats archivés et preuves |
 | `presentation/` | Présentation finale |
