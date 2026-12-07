@@ -130,7 +130,6 @@ MAE et RMSE mesurent les erreurs absolues et quadratiques ; R² et R² relatif �
 | `src/`, `configs/` | Modèles, expériences et paramètres |
 | `data/`, `results/` | Manifestes, résultats archivés et preuves |
 | `presentation/` | Présentation finale |
-| `tests/` | Tests automatisés |
 | `requirements.txt`, `environment.yml` | Dépendances et environnement |
 
 ## 9. Installation
